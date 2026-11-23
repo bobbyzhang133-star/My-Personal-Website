@@ -1,0 +1,799 @@
+{
+  "release": "23eef35c0762",
+  "scope": "Exact v12 wind player/assets and current lighting module/fields; standalone inspection wrapper plus integrated local evidence. The main app snapshot differs.",
+  "player": {
+    "frames": 216,
+    "fps": 12,
+    "loopSeconds": 18,
+    "pages": 6,
+    "cellsPerPage": 36,
+    "columns": 6,
+    "rows": 6,
+    "frameSize": [
+      628,
+      304
+    ]
+  },
+  "canonical": {
+    "path": "public/portfolio/assets/room/master/studio-environment-v2.webp",
+    "sha256": "3d4ee3b4a80627ce5689209387a6468702f82c698a121aa5c782761e484a97b0",
+    "copied": false,
+    "resolution": "Scoped server serves this existing tracked asset at /assets/room/master/studio-environment-v2.webp"
+  },
+  "files": [
+    {
+      "originalPath": "public/portfolio/assets/js/scenes/window-wind.js",
+      "path": "source/assets/js/scenes/window-wind.js",
+      "bytes": 9034,
+      "sha256": "5d8b4c09a4e8993c4da058784dc3ac59530c555e2d735d99455c419a1210f602",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/js/scenes/room-lighting.js",
+      "path": "source/assets/js/scenes/room-lighting.js",
+      "bytes": 5638,
+      "sha256": "7e71b53132551365b09bb11acf67ac9e79eb75d27f0374237e621edd6d70f7c2",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/js/scenes/room-master.js",
+      "path": "source/assets/js/scenes/room-master.js",
+      "bytes": 3465,
+      "sha256": "336f831e0aae5c41c4141c3b941d0a83394ed4c9a9d5e17b881ae77fcfc2a363",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/js/scenes/room-guitar-registration.js",
+      "path": "source/assets/js/scenes/room-guitar-registration.js",
+      "bytes": 6953,
+      "sha256": "a029323f5ca906f2b6dfcf993fbe4b93635202baa09d2ef8f2af2d1a85c0e563",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/js/scenes/cinema-camera-registration.js",
+      "path": "source/assets/js/scenes/cinema-camera-registration.js",
+      "bytes": 4437,
+      "sha256": "daab72ebf305e5f946cd20babb9bc9a9d69da7a6123c20bcd4eb285363565835",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/js/utils.js",
+      "path": "source/assets/js/utils.js",
+      "bytes": 1241,
+      "sha256": "6b1674c09eb3d4c2d00b52c0d9f483add8ee66ef9d08b405cf799a8c2c9d2086",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "scripts/build-window-canopy-v12.mjs",
+      "path": "source/scripts/build-window-canopy-v12.mjs",
+      "bytes": 31407,
+      "sha256": "4697eb07e2002913cfd6b44699a1f5e33376a861a4eda9dcb934a1b43e91eb3e",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v12/foliage-frames-02.webp",
+      "path": "source/assets/room/window-foliage-v12/foliage-frames-02.webp",
+      "bytes": 3769680,
+      "sha256": "2bf04bab95573e0da4fc822f8a441b00e2e6dfa234fec5859454d3178bcda120",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v12/foliage-frames-03.webp",
+      "path": "source/assets/room/window-foliage-v12/foliage-frames-03.webp",
+      "bytes": 3800360,
+      "sha256": "7022ef7db3e6ede5332bd390806537f8718f7905c378d3f2c3a32daa418775e0",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v12/foliage-frames-04.webp",
+      "path": "source/assets/room/window-foliage-v12/foliage-frames-04.webp",
+      "bytes": 3778636,
+      "sha256": "b932c55f76187b014706c26af39d8cc3562541149305c7fadd8e213e4dff021c",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v12/foliage-frames-05.webp",
+      "path": "source/assets/room/window-foliage-v12/foliage-frames-05.webp",
+      "bytes": 3854230,
+      "sha256": "3bca584d1b89ca3c8e9f189c37284ab8794944f2cfae322b087be6ddd503ece1",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v12/foliage-frames-06.webp",
+      "path": "source/assets/room/window-foliage-v12/foliage-frames-06.webp",
+      "bytes": 3775964,
+      "sha256": "ce264a67ae936a7ed627409b97963380c23875ce703b637cef5bb86c29884553",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v12/foliage-frames.webp",
+      "path": "source/assets/room/window-foliage-v12/foliage-frames.webp",
+      "bytes": 3738320,
+      "sha256": "b9990805d8070ef622abd35e220c55681a2741113b81042ada547acd85b8316d",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v12/foliage-rig.json",
+      "path": "source/assets/room/window-foliage-v12/foliage-rig.json",
+      "bytes": 9886,
+      "sha256": "34129a0528d6c4a97c83b130438bceb698f143c37167f8257e4d121c84660a9d",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v12/foliage-still.webp",
+      "path": "source/assets/room/window-foliage-v12/foliage-still.webp",
+      "bytes": 165988,
+      "sha256": "96a741ed97346030db1f59dcdea4c48350cc7879a0bc3253d70fd02025bf90ea",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v12/provenance.json",
+      "path": "source/assets/room/window-foliage-v12/provenance.json",
+      "bytes": 229207,
+      "sha256": "25584d56f5bfcadfb6c4d15332fbdb6ee2d82b8c2ad161c95151615b2d28d9cf",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/lighting-v1/films-contact.svg",
+      "path": "source/assets/room/lighting-v1/films-contact.svg",
+      "bytes": 762,
+      "sha256": "7990496005d5308f27cec8e65d0ef019af1a8400edd05bf04eb1522b886e0973",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/lighting-v1/music-contact.svg",
+      "path": "source/assets/room/lighting-v1/music-contact.svg",
+      "bytes": 678,
+      "sha256": "4d58e3ce07e4bada2e4527a140e84b494520f774fe8125a2298b2886a3f7597e",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/lighting-v1/room-shade.svg",
+      "path": "source/assets/room/lighting-v1/room-shade.svg",
+      "bytes": 1376,
+      "sha256": "416330f292123ac2e84cc1ae4a91467c01025ef4d6004aeb38f85bc3991a289d",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/lighting-v1/window-bounce.svg",
+      "path": "source/assets/room/lighting-v1/window-bounce.svg",
+      "bytes": 1833,
+      "sha256": "e939e2c16cae10bb5f6286540cf3578768e79e4955345c360a58903c8b77ef70",
+      "exactCopy": true,
+      "kind": "source"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/full-room-desktop.webm",
+      "path": "evidence/full-room-desktop.webm",
+      "bytes": 8100552,
+      "sha256": "feaaca90bfe4e6f41fc28d9a1fe4000a391218085252e1c3dc08fdb136ae2266",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/full-room-portrait.webm",
+      "path": "evidence/full-room-portrait.webm",
+      "bytes": 2818334,
+      "sha256": "537b55063aeb61e581bb562eb4d8d038a5fa6f0b93e6478859a449cd155e8e25",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/desktop.png",
+      "path": "evidence/desktop.png",
+      "bytes": 1016833,
+      "sha256": "3ea2deb18ecf5491ca52ad64c9dd09c44584ad3e7562f76474037964162f2376",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/portrait.png",
+      "path": "evidence/portrait.png",
+      "bytes": 350916,
+      "sha256": "cd08183d3c65db36d8085a6056c882c50381d6745b8129c76c4bd23e9a2b39a3",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/landscape.png",
+      "path": "evidence/landscape.png",
+      "bytes": 417521,
+      "sha256": "9a3a47fc8b0dec866d4ba3ecc332a4f75bc8661072dbc7b0185ced67c761aa83",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/late-gust.png",
+      "path": "evidence/late-gust.png",
+      "bytes": 862321,
+      "sha256": "04c0706006762cb529b040c5d4a7e3389cc25c1f60281683f72067c14bc8632a",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/playback.json",
+      "path": "evidence/playback.json",
+      "bytes": 3289,
+      "sha256": "22359fb6797e00b1f6bedef74414aff6546b2efa64e303bcb39654f08e83f0ea",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/route-regressions.json",
+      "path": "evidence/route-regressions.json",
+      "bytes": 8442,
+      "sha256": "3ac7a3f2d7a2782de9937fbb7df7554968dacbd8cfae5d9c8d94061839b20d93",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/perception.md",
+      "path": "evidence/perception.md",
+      "bytes": 1981,
+      "sha256": "4220ae43590b93ad553f7774e27e1484f6d189d14b5586db5d80014201983f65",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/node-tests.log",
+      "path": "evidence/node-tests.log",
+      "bytes": 17829,
+      "sha256": "99ac6b968e361d46c4fa065077c56f4ed42b36569ebe34647af8b1693b4dc0f8",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/build.log",
+      "path": "evidence/build.log",
+      "bytes": 1648,
+      "sha256": "fb63a263e236f6aec68a63ae0ba17f461fed48447957ccbcf14fa00fed003dd8",
+      "exactCopy": false,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-qa/capture-evidence.json",
+      "path": "evidence/capture-evidence.json",
+      "bytes": 3549,
+      "sha256": "263e23576f9b7293165ab9798a5443033e1947a7fd7d2062d3cb78637b8dcf48",
+      "exactCopy": false,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12/canonical-rest-bend-recovery.png",
+      "path": "evidence/canonical-rest-bend-recovery.png",
+      "bytes": 513841,
+      "sha256": "75364c21c07409a7c4f13136b59c4293f50d1269596170519a527a94ff5c9114",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12/key-pose-contact-sheet.png",
+      "path": "evidence/key-pose-contact-sheet.png",
+      "bytes": 421969,
+      "sha256": "0bd1e60139532aa18579dda3f31f2b1ec8a1970ca49588be7f2a132e3e723384",
+      "exactCopy": true,
+      "kind": "evidence"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/receipt.json",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/receipt.json",
+      "bytes": 1908,
+      "sha256": "78cb8e25032d16cdc1069c4af360eaa7f2d97888126b32dff4bfdcd838498046",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/targeted-correction.json",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/targeted-correction.json",
+      "bytes": 1518,
+      "sha256": "240ff7f6818901dda56a67d76842c92e6b95a1e208de19009943163324e469f6",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/components-model.json",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/components-model.json",
+      "bytes": 4562903,
+      "sha256": "db93637c548446c8f6b5fac313043aa8673cf39552a7030cbc2104ef524a9229",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/fixed-mask.png",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/fixed-mask.png",
+      "bytes": 1797,
+      "sha256": "07501f8aca546dda932e392b2d4b5914feb8a155f5a52fe5b8f0059a25b00f10",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/foliage-mask.png",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/foliage-mask.png",
+      "bytes": 3160,
+      "sha256": "d4407a4d24d4e06e6eed0a878d322c2137488d539b63adb8c10cf60578b898e7",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/rest-composite-96.png",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/rest-composite-96.png",
+      "bytes": 214153,
+      "sha256": "cfd0c9a1fc1f5a23fbf47951f5f3fe434da8e767e060a3da8d8d478ecf5df222",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/canonical-native.png",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/canonical-native.png",
+      "bytes": 281397,
+      "sha256": "60867d5a2e78c43193a7d962f7eab03db3cab787fae2e4d4cf5ea4336f3cea6a",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/house-base-visible-mask.png",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/house-base-visible-mask.png",
+      "bytes": 731,
+      "sha256": "2f028cee799069b9ea5b9760f133e975d6bcc47c538e621a582c6353dd302e37",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/hidden-house-fill.png",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/hidden-house-fill.png",
+      "bytes": 882,
+      "sha256": "84cbb0f50c09fd86ea7ca47e9457a7d4481c01325e4510ca260867b162973aed",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/hidden-support-fill.png",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/hidden-support-fill.png",
+      "bytes": 1194,
+      "sha256": "734238fe2aa6fa84a6c361943f41b4202594fc3ecfa777117926e3a362443019",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/support-geometry-v2.json",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/support-geometry-v2.json",
+      "bytes": 18014,
+      "sha256": "d3eab5af4fb1e795dc9dfe48777463c841c5ba50edaf9a8c9feb4a410a8532ed",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    },
+    {
+      "originalPath": "artifacts/window-canopy-v12-extraction/cottage-fringe-geometry-v3.json",
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/cottage-fringe-geometry-v3.json",
+      "bytes": 4927,
+      "sha256": "5c1bd361ed57af34f80b028701e7c8a445e0113428e9217ddd091ad193615f8b",
+      "exactCopy": true,
+      "kind": "authoring-input"
+    }
+  ],
+  "evidence": [
+    {
+      "title": "full-room-desktop.webm",
+      "path": "evidence/full-room-desktop.webm"
+    },
+    {
+      "title": "full-room-portrait.webm",
+      "path": "evidence/full-room-portrait.webm"
+    },
+    {
+      "title": "desktop.png",
+      "path": "evidence/desktop.png"
+    },
+    {
+      "title": "portrait.png",
+      "path": "evidence/portrait.png"
+    },
+    {
+      "title": "landscape.png",
+      "path": "evidence/landscape.png"
+    },
+    {
+      "title": "late-gust.png",
+      "path": "evidence/late-gust.png"
+    },
+    {
+      "title": "playback.json",
+      "path": "evidence/playback.json"
+    },
+    {
+      "title": "route-regressions.json",
+      "path": "evidence/route-regressions.json"
+    },
+    {
+      "title": "perception.md",
+      "path": "evidence/perception.md"
+    },
+    {
+      "title": "node-tests.log",
+      "path": "evidence/node-tests.log"
+    },
+    {
+      "title": "build.log",
+      "path": "evidence/build.log"
+    },
+    {
+      "title": "capture-evidence.json",
+      "path": "evidence/capture-evidence.json"
+    },
+    {
+      "title": "canonical-rest-bend-recovery.png",
+      "path": "evidence/canonical-rest-bend-recovery.png"
+    },
+    {
+      "title": "key-pose-contact-sheet.png",
+      "path": "evidence/key-pose-contact-sheet.png"
+    },
+    {
+      "title": "native-six-moments.png",
+      "path": "evidence/native-six-moments.png"
+    },
+    {
+      "title": "full-room-comparison.png",
+      "path": "evidence/full-room-comparison.png"
+    },
+    {
+      "title": "harness-desktop.png",
+      "path": "evidence/harness-desktop.png"
+    },
+    {
+      "title": "harness-portrait.png",
+      "path": "evidence/harness-portrait.png"
+    }
+  ],
+  "authoringLimit": "Exact builder and native contour model/masks are included for inspection. Generated clean-plate input is identified by hash in provenance but not bundled; review copies are not a complete run-in-place authoring reproducer.",
+  "privacy": "Allowlisted source/assets and focused QA only. No credentials, private decks, raw builds, profiles, or third-party reference media.",
+  "redactions": [
+    {
+      "path": "evidence/capture-evidence.json",
+      "change": "Local absolute workspace prefix removed; paths are repo-relative. No visual evidence or test result changed."
+    },
+    {
+      "path": "evidence/build.log",
+      "change": "Removed terminal blank lines to satisfy whitespace checks; build output otherwise unchanged."
+    }
+  ],
+  "helperReceiptNote": "Exact extraction receipts preserve their earlier candidate/pending status. Later integrated playback/route checks and perception.md describe final local v12 validation.",
+  "generatedEvidence": [
+    {
+      "path": "evidence/native-six-moments.png",
+      "inputs": [
+        "artifacts/window-canopy-v12/whole-cel-000.png",
+        "artifacts/window-canopy-v12/whole-cel-036.png",
+        "artifacts/window-canopy-v12/whole-cel-072.png",
+        "artifacts/window-canopy-v12/whole-cel-108.png",
+        "artifacts/window-canopy-v12/whole-cel-144.png",
+        "artifacts/window-canopy-v12/whole-cel-168.png"
+      ],
+      "layout": "row-major 2 columns; native 628x304 cells; no artwork retouching"
+    },
+    {
+      "path": "evidence/full-room-comparison.png",
+      "inputs": [
+        "artifacts/window-canopy-v12-qa/desktop.png",
+        "artifacts/window-canopy-v12/full-room-bend.png",
+        "artifacts/window-canopy-v12/full-room-recovery.png",
+        "artifacts/window-canopy-v12-qa/late-gust.png"
+      ],
+      "layout": "row-major 2x2; scaled to 640x360 per panel; no artwork retouching"
+    }
+  ],
+  "status": "ready-for-root-scoped-stage",
+  "harnessReceipt": "harness-check.json",
+  "packetFiles": [
+    {
+      "path": "README.md",
+      "bytes": 5310,
+      "sha256": "cb1cd6b206b69e3e1925dc6a3c2077cbd77de73217ea0b4baf945bc2e2378ed4"
+    },
+    {
+      "path": "chat-check.md",
+      "bytes": 2082,
+      "sha256": "e1e0c50c4673a67311a2b0067369d0ca45f0e63ea0a8274dc01d8be122e84c35"
+    },
+    {
+      "path": "evidence/build.log",
+      "bytes": 1648,
+      "sha256": "fb63a263e236f6aec68a63ae0ba17f461fed48447957ccbcf14fa00fed003dd8"
+    },
+    {
+      "path": "evidence/canonical-rest-bend-recovery.png",
+      "bytes": 513841,
+      "sha256": "75364c21c07409a7c4f13136b59c4293f50d1269596170519a527a94ff5c9114"
+    },
+    {
+      "path": "evidence/capture-evidence.json",
+      "bytes": 3549,
+      "sha256": "263e23576f9b7293165ab9798a5443033e1947a7fd7d2062d3cb78637b8dcf48"
+    },
+    {
+      "path": "evidence/desktop.png",
+      "bytes": 1016833,
+      "sha256": "3ea2deb18ecf5491ca52ad64c9dd09c44584ad3e7562f76474037964162f2376"
+    },
+    {
+      "path": "evidence/full-room-comparison.png",
+      "bytes": 3582707,
+      "sha256": "92266594f1c28b57fc79befececcc49ca54e08f336c437a57c63bb434f667b27"
+    },
+    {
+      "path": "evidence/full-room-desktop.webm",
+      "bytes": 8100552,
+      "sha256": "feaaca90bfe4e6f41fc28d9a1fe4000a391218085252e1c3dc08fdb136ae2266"
+    },
+    {
+      "path": "evidence/full-room-portrait.webm",
+      "bytes": 2818334,
+      "sha256": "537b55063aeb61e581bb562eb4d8d038a5fa6f0b93e6478859a449cd155e8e25"
+    },
+    {
+      "path": "evidence/harness-desktop.png",
+      "bytes": 421961,
+      "sha256": "50ff55da38ab29251cc759d3f88c217b01d825493ca778152e33aad136977f9a"
+    },
+    {
+      "path": "evidence/harness-portrait.png",
+      "bytes": 163413,
+      "sha256": "38c36646bccfce39597e61aba597871bde272331eb412f26d8f57b4b8d3539ea"
+    },
+    {
+      "path": "evidence/key-pose-contact-sheet.png",
+      "bytes": 421969,
+      "sha256": "0bd1e60139532aa18579dda3f31f2b1ec8a1970ca49588be7f2a132e3e723384"
+    },
+    {
+      "path": "evidence/landscape.png",
+      "bytes": 417521,
+      "sha256": "9a3a47fc8b0dec866d4ba3ecc332a4f75bc8661072dbc7b0185ced67c761aa83"
+    },
+    {
+      "path": "evidence/late-gust.png",
+      "bytes": 862321,
+      "sha256": "04c0706006762cb529b040c5d4a7e3389cc25c1f60281683f72067c14bc8632a"
+    },
+    {
+      "path": "evidence/native-six-moments.png",
+      "bytes": 765914,
+      "sha256": "5dbbf3e0e5b3cbde40a1e555b9a7e821d3f27827acaa02da5c6a6a7ab45fd5d7"
+    },
+    {
+      "path": "evidence/node-tests.log",
+      "bytes": 17829,
+      "sha256": "99ac6b968e361d46c4fa065077c56f4ed42b36569ebe34647af8b1693b4dc0f8"
+    },
+    {
+      "path": "evidence/perception.md",
+      "bytes": 1981,
+      "sha256": "4220ae43590b93ad553f7774e27e1484f6d189d14b5586db5d80014201983f65"
+    },
+    {
+      "path": "evidence/playback.json",
+      "bytes": 3289,
+      "sha256": "22359fb6797e00b1f6bedef74414aff6546b2efa64e303bcb39654f08e83f0ea"
+    },
+    {
+      "path": "evidence/portrait.png",
+      "bytes": 350916,
+      "sha256": "cd08183d3c65db36d8085a6056c882c50381d6745b8129c76c4bd23e9a2b39a3"
+    },
+    {
+      "path": "evidence/route-regressions.json",
+      "bytes": 8442,
+      "sha256": "3ac7a3f2d7a2782de9937fbb7df7554968dacbd8cfae5d9c8d94061839b20d93"
+    },
+    {
+      "path": "harness-check.json",
+      "bytes": 1744,
+      "sha256": "9c3df941a8c0e5e7c65f236c007e5712ccb33831aa9c00399c9b32c166227609"
+    },
+    {
+      "path": "index.html",
+      "bytes": 11094,
+      "sha256": "25bf2d83ce0069a3b33abd7f2920e69c4c6cf38f73822f94a3ae325a9e872232"
+    },
+    {
+      "path": "integration-excerpts.md",
+      "bytes": 2838,
+      "sha256": "7e4d52b9ceca19cb5ad4d9ac7d7990bdaec1235475121636c14e4f370e63a630"
+    },
+    {
+      "path": "review.js",
+      "bytes": 4280,
+      "sha256": "a9a45d1659b1d8b601c1ffcc640d09f86ab0b9bb67b57d98b161431850ad06c7"
+    },
+    {
+      "path": "serve-review.py",
+      "bytes": 2194,
+      "sha256": "135268edc472cd8f5d4241d3966d69e564539d0fd5741b941af2abc76b5094f9"
+    },
+    {
+      "path": "source/README.md",
+      "bytes": 1102,
+      "sha256": "bd5e3ec902b5f1fae2fa0c47a053f40edd5df67aa2664400a723db38daf97edd"
+    },
+    {
+      "path": "source/assets/js/scenes/cinema-camera-registration.js",
+      "bytes": 4437,
+      "sha256": "daab72ebf305e5f946cd20babb9bc9a9d69da7a6123c20bcd4eb285363565835"
+    },
+    {
+      "path": "source/assets/js/scenes/room-guitar-registration.js",
+      "bytes": 6953,
+      "sha256": "a029323f5ca906f2b6dfcf993fbe4b93635202baa09d2ef8f2af2d1a85c0e563"
+    },
+    {
+      "path": "source/assets/js/scenes/room-lighting.js",
+      "bytes": 5638,
+      "sha256": "7e71b53132551365b09bb11acf67ac9e79eb75d27f0374237e621edd6d70f7c2"
+    },
+    {
+      "path": "source/assets/js/scenes/room-master.js",
+      "bytes": 3465,
+      "sha256": "336f831e0aae5c41c4141c3b941d0a83394ed4c9a9d5e17b881ae77fcfc2a363"
+    },
+    {
+      "path": "source/assets/js/scenes/window-wind.js",
+      "bytes": 9034,
+      "sha256": "5d8b4c09a4e8993c4da058784dc3ac59530c555e2d735d99455c419a1210f602"
+    },
+    {
+      "path": "source/assets/js/utils.js",
+      "bytes": 1241,
+      "sha256": "6b1674c09eb3d4c2d00b52c0d9f483add8ee66ef9d08b405cf799a8c2c9d2086"
+    },
+    {
+      "path": "source/assets/room/lighting-v1/films-contact.svg",
+      "bytes": 762,
+      "sha256": "7990496005d5308f27cec8e65d0ef019af1a8400edd05bf04eb1522b886e0973"
+    },
+    {
+      "path": "source/assets/room/lighting-v1/music-contact.svg",
+      "bytes": 678,
+      "sha256": "4d58e3ce07e4bada2e4527a140e84b494520f774fe8125a2298b2886a3f7597e"
+    },
+    {
+      "path": "source/assets/room/lighting-v1/room-shade.svg",
+      "bytes": 1376,
+      "sha256": "416330f292123ac2e84cc1ae4a91467c01025ef4d6004aeb38f85bc3991a289d"
+    },
+    {
+      "path": "source/assets/room/lighting-v1/window-bounce.svg",
+      "bytes": 1833,
+      "sha256": "e939e2c16cae10bb5f6286540cf3578768e79e4955345c360a58903c8b77ef70"
+    },
+    {
+      "path": "source/assets/room/window-foliage-v12/foliage-frames-02.webp",
+      "bytes": 3769680,
+      "sha256": "2bf04bab95573e0da4fc822f8a441b00e2e6dfa234fec5859454d3178bcda120"
+    },
+    {
+      "path": "source/assets/room/window-foliage-v12/foliage-frames-03.webp",
+      "bytes": 3800360,
+      "sha256": "7022ef7db3e6ede5332bd390806537f8718f7905c378d3f2c3a32daa418775e0"
+    },
+    {
+      "path": "source/assets/room/window-foliage-v12/foliage-frames-04.webp",
+      "bytes": 3778636,
+      "sha256": "b932c55f76187b014706c26af39d8cc3562541149305c7fadd8e213e4dff021c"
+    },
+    {
+      "path": "source/assets/room/window-foliage-v12/foliage-frames-05.webp",
+      "bytes": 3854230,
+      "sha256": "3bca584d1b89ca3c8e9f189c37284ab8794944f2cfae322b087be6ddd503ece1"
+    },
+    {
+      "path": "source/assets/room/window-foliage-v12/foliage-frames-06.webp",
+      "bytes": 3775964,
+      "sha256": "ce264a67ae936a7ed627409b97963380c23875ce703b637cef5bb86c29884553"
+    },
+    {
+      "path": "source/assets/room/window-foliage-v12/foliage-frames.webp",
+      "bytes": 3738320,
+      "sha256": "b9990805d8070ef622abd35e220c55681a2741113b81042ada547acd85b8316d"
+    },
+    {
+      "path": "source/assets/room/window-foliage-v12/foliage-rig.json",
+      "bytes": 9886,
+      "sha256": "34129a0528d6c4a97c83b130438bceb698f143c37167f8257e4d121c84660a9d"
+    },
+    {
+      "path": "source/assets/room/window-foliage-v12/foliage-still.webp",
+      "bytes": 165988,
+      "sha256": "96a741ed97346030db1f59dcdea4c48350cc7879a0bc3253d70fd02025bf90ea"
+    },
+    {
+      "path": "source/assets/room/window-foliage-v12/provenance.json",
+      "bytes": 229207,
+      "sha256": "25584d56f5bfcadfb6c4d15332fbdb6ee2d82b8c2ad161c95151615b2d28d9cf"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/canonical-native.png",
+      "bytes": 281397,
+      "sha256": "60867d5a2e78c43193a7d962f7eab03db3cab787fae2e4d4cf5ea4336f3cea6a"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/components-model.json",
+      "bytes": 4562903,
+      "sha256": "db93637c548446c8f6b5fac313043aa8673cf39552a7030cbc2104ef524a9229"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/cottage-fringe-geometry-v3.json",
+      "bytes": 4927,
+      "sha256": "5c1bd361ed57af34f80b028701e7c8a445e0113428e9217ddd091ad193615f8b"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/fixed-mask.png",
+      "bytes": 1797,
+      "sha256": "07501f8aca546dda932e392b2d4b5914feb8a155f5a52fe5b8f0059a25b00f10"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/foliage-mask.png",
+      "bytes": 3160,
+      "sha256": "d4407a4d24d4e06e6eed0a878d322c2137488d539b63adb8c10cf60578b898e7"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/hidden-house-fill.png",
+      "bytes": 882,
+      "sha256": "84cbb0f50c09fd86ea7ca47e9457a7d4481c01325e4510ca260867b162973aed"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/hidden-support-fill.png",
+      "bytes": 1194,
+      "sha256": "734238fe2aa6fa84a6c361943f41b4202594fc3ecfa777117926e3a362443019"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/house-base-visible-mask.png",
+      "bytes": 731,
+      "sha256": "2f028cee799069b9ea5b9760f133e975d6bcc47c538e621a582c6353dd302e37"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/receipt.json",
+      "bytes": 1908,
+      "sha256": "78cb8e25032d16cdc1069c4af360eaa7f2d97888126b32dff4bfdcd838498046"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/rest-composite-96.png",
+      "bytes": 214153,
+      "sha256": "cfd0c9a1fc1f5a23fbf47951f5f3fe434da8e767e060a3da8d8d478ecf5df222"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/support-geometry-v2.json",
+      "bytes": 18014,
+      "sha256": "d3eab5af4fb1e795dc9dfe48777463c841c5ba50edaf9a8c9feb4a410a8532ed"
+    },
+    {
+      "path": "source/authoring-inputs/window-canopy-v12-extraction/targeted-correction.json",
+      "bytes": 1518,
+      "sha256": "240ff7f6818901dda56a67d76842c92e6b95a1e208de19009943163324e469f6"
+    },
+    {
+      "path": "source/scripts/build-window-canopy-v12.mjs",
+      "bytes": 31407,
+      "sha256": "4697eb07e2002913cfd6b44699a1f5e33376a861a4eda9dcb934a1b43e91eb3e"
+    }
+  ],
+  "packetBytesExcludingManifest": 47785343
+}

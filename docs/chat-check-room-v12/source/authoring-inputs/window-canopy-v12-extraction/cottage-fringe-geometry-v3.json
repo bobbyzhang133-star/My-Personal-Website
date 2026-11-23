@@ -1,0 +1,292 @@
+{
+  "revision": 3,
+  "status": "provisional native cottage semantic masks; root visual acceptance required",
+  "planes": [
+    {
+      "id": "roof",
+      "color": "#918d8e",
+      "points": [
+        [
+          192,
+          171
+        ],
+        [
+          194,
+          162
+        ],
+        [
+          201,
+          157
+        ],
+        [
+          209,
+          151
+        ],
+        [
+          218,
+          149
+        ],
+        [
+          227,
+          142
+        ],
+        [
+          234,
+          139
+        ],
+        [
+          240,
+          133
+        ],
+        [
+          246,
+          130
+        ],
+        [
+          250,
+          132
+        ],
+        [
+          256,
+          134
+        ],
+        [
+          260,
+          139
+        ],
+        [
+          265,
+          143
+        ],
+        [
+          271,
+          148
+        ],
+        [
+          276,
+          152
+        ],
+        [
+          281,
+          157
+        ],
+        [
+          287,
+          161
+        ],
+        [
+          292,
+          163
+        ],
+        [
+          292,
+          171
+        ]
+      ]
+    },
+    {
+      "id": "chimney",
+      "color": "#9c8c83",
+      "points": [
+        [
+          245,
+          121
+        ],
+        [
+          250,
+          121
+        ],
+        [
+          250,
+          126
+        ],
+        [
+          256,
+          128
+        ],
+        [
+          256,
+          134
+        ],
+        [
+          249,
+          134
+        ],
+        [
+          244,
+          132
+        ]
+      ]
+    },
+    {
+      "id": "front-wall",
+      "color": "#c99b8e",
+      "points": [
+        [
+          217,
+          171
+        ],
+        [
+          275,
+          171
+        ],
+        [
+          275,
+          227
+        ],
+        [
+          264,
+          229
+        ],
+        [
+          252,
+          226
+        ],
+        [
+          235,
+          226
+        ],
+        [
+          222,
+          221
+        ],
+        [
+          217,
+          215
+        ]
+      ]
+    },
+    {
+      "id": "shadow-side-wall",
+      "color": "#a09899",
+      "points": [
+        [
+          193,
+          178
+        ],
+        [
+          217,
+          172
+        ],
+        [
+          217,
+          211
+        ],
+        [
+          207,
+          211
+        ],
+        [
+          193,
+          202
+        ]
+      ]
+    }
+  ],
+  "windowGuards": [
+    [
+      223,
+      184,
+      6,
+      8
+    ],
+    [
+      236,
+      185,
+      7,
+      8
+    ],
+    [
+      245,
+      174,
+      13,
+      17
+    ],
+    [
+      249,
+      194,
+      6,
+      15
+    ],
+    [
+      220,
+      173,
+      15,
+      9
+    ]
+  ],
+  "foregroundLayerDomain": [
+    [
+      166,
+      138
+    ],
+    [
+      198,
+      139
+    ],
+    [
+      212,
+      150
+    ],
+    [
+      217,
+      167
+    ],
+    [
+      235,
+      175
+    ],
+    [
+      258,
+      189
+    ],
+    [
+      278,
+      201
+    ],
+    [
+      301,
+      222
+    ],
+    [
+      306,
+      247
+    ],
+    [
+      270,
+      265
+    ],
+    [
+      166,
+      265
+    ]
+  ],
+  "provenance": {
+    "house-base-visible.png": "Exact canonical source RGBA of observed building inside manually authored planes, excluding source foliage; window interiors protected by small source-native rectangles.",
+    "hidden-house-fill.png": "Inferred source-compatible roof/wall/side-plane paint only where source leaves formerly occluded the authored building plane.",
+    "fixed-mask-v3.png": "V2 final top matte minus entire old cottage guard; building is a lower depth base, not a top matte.",
+    "added-source-fringe-mask.png": "New source pixels actually traced and drawn, including released cottage leaves, saturated gold core colors, and constrained one-pixel antialias color bands.",
+    "antialias-fringe-mask.png": "At most one Chebyshev pixel from a core source foliage pixel, RGB Euclidean distance <=72. Real sampled source colors are quantized and traced; no unpainted clearing."
+  },
+  "counts": {
+    "fixedPixels": 53809,
+    "visibleHousePixels": 5061,
+    "hiddenHousePaintPixels": 1427,
+    "sourceForegroundHouseLeafPixels": 1427,
+    "newSourceGeometryPixels": 8477,
+    "onePixelFringePixels": 3965,
+    "selectionPixels": 101118
+  },
+  "layerOrder": [
+    "registered background underpainting",
+    "background canopy components",
+    "hidden-house-fill then exact house-base-visible",
+    "foreground canopy components",
+    "top fixed canonical window/indoor/support matte"
+  ],
+  "notes": [
+    "Foreground component.layer derives from source foreground domain; source-foreground-leaf-mask identifies actual source leaves over the house.",
+    "True wall boundary is x274/275; source forest x278,y190-220 is excluded from building planes and final fixed matte.",
+    "Full house-base geometry stays fixed; foreground motion may legitimately occlude it."
+  ]
+}

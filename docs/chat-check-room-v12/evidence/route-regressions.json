@@ -1,0 +1,332 @@
+{
+  "date": "2026-11-22",
+  "preview": "http://127.0.0.1:4174/?v=23eef35c0762",
+  "release": "23eef35c0762",
+  "candidate": "v12",
+  "tool": "Playwright MCP",
+  "isolatedContext": "v12-route-regressions",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "groups": [
+    {
+      "id": "direct-games",
+      "status": "pass",
+      "steps": [
+        "Direct /games/one-last-bird.html",
+        "Visible ← Characters → category",
+        "Visible Room button → Room"
+      ],
+      "checks": {
+        "settled": true,
+        "objects": [
+          "Games",
+          "Films",
+          "Research",
+          "Music",
+          "AI"
+        ],
+        "releaseCurrent": true,
+        "v12PagedAtlasRequested": true,
+        "windPlaying": true,
+        "windSource": "atlas",
+        "brokenVisibleImages": []
+      }
+    },
+    {
+      "id": "direct-films",
+      "status": "pass",
+      "steps": [
+        "Direct /films/air-dynamics.html",
+        "Visible ← Back to films → category",
+        "Visible Room button → Room"
+      ],
+      "checks": {
+        "settled": true,
+        "objects": [
+          "Games",
+          "Films",
+          "Research",
+          "Music",
+          "AI"
+        ],
+        "releaseCurrent": true,
+        "v12PagedAtlasRequested": true,
+        "windPlaying": true,
+        "windSource": "atlas",
+        "brokenVisibleImages": []
+      }
+    },
+    {
+      "id": "direct-research",
+      "status": "pass",
+      "steps": [
+        "Direct /research/gamification.html",
+        "Visible ← Back to Field Notes → category",
+        "Visible Room button → Room"
+      ],
+      "checks": {
+        "settled": true,
+        "objects": [
+          "Games",
+          "Films",
+          "Research",
+          "Music",
+          "AI"
+        ],
+        "releaseCurrent": true,
+        "v12PagedAtlasRequested": true,
+        "windPlaying": true,
+        "windSource": "atlas",
+        "brokenVisibleImages": []
+      }
+    },
+    {
+      "id": "direct-music",
+      "status": "pass",
+      "steps": [
+        "Direct /music/that-girl.html",
+        "Visible ← Back to music → category",
+        "Visible Room button → Room"
+      ],
+      "checks": {
+        "settled": true,
+        "objects": [
+          "Games",
+          "Films",
+          "Research",
+          "Music",
+          "AI"
+        ],
+        "releaseCurrent": true,
+        "v12PagedAtlasRequested": true,
+        "windPlaying": true,
+        "windSource": "atlas",
+        "brokenVisibleImages": []
+      }
+    },
+    {
+      "id": "direct-ai",
+      "status": "pass",
+      "steps": [
+        "Direct /ai/game-builder-free.html",
+        "Visible ← Back to AI → category",
+        "Visible Room button → Room"
+      ],
+      "checks": {
+        "settled": true,
+        "objects": [
+          "Games",
+          "Films",
+          "Research",
+          "Music",
+          "AI"
+        ],
+        "releaseCurrent": true,
+        "v12PagedAtlasRequested": true,
+        "windPlaying": true,
+        "windSource": "atlas",
+        "brokenVisibleImages": []
+      }
+    },
+    {
+      "id": "normal-games-detail-return",
+      "status": "pass",
+      "steps": [
+        "Room Games object",
+        "Open One Last Bird detail",
+        "Characters category link",
+        "Room button"
+      ],
+      "checks": {
+        "settled": true,
+        "objects": [
+          "Games",
+          "Films",
+          "Research",
+          "Music",
+          "AI"
+        ],
+        "releaseCurrent": true,
+        "v12PagedAtlasRequested": true,
+        "windPlaying": true,
+        "windSource": "atlas",
+        "brokenVisibleImages": []
+      }
+    },
+    {
+      "id": "films-back-forward",
+      "status": "pass",
+      "steps": [
+        "Room Films object",
+        "Room button",
+        "Supported page.goBack → Films",
+        "Supported page.goForward → Room"
+      ],
+      "backURL": "http://127.0.0.1:4174/films/",
+      "checks": {
+        "settled": true,
+        "objects": [
+          "Games",
+          "Films",
+          "Research",
+          "Music",
+          "AI"
+        ],
+        "releaseCurrent": true,
+        "v12PagedAtlasRequested": true,
+        "windPlaying": true,
+        "windSource": "atlas",
+        "brokenVisibleImages": []
+      }
+    },
+    {
+      "id": "keyboard-research-return",
+      "status": "pass",
+      "steps": [
+        "Films focus, Tab → Research",
+        "Enter → Research",
+        "Shift+Tab → Room",
+        "Enter → Room"
+      ],
+      "focused": {
+        "tag": "A",
+        "name": "Research"
+      },
+      "returnFocus": {
+        "tag": "BUTTON",
+        "text": "↙ Room",
+        "label": null
+      },
+      "checks": {
+        "settled": true,
+        "objects": [
+          "Games",
+          "Films",
+          "Research",
+          "Music",
+          "AI"
+        ],
+        "releaseCurrent": true,
+        "v12PagedAtlasRequested": true,
+        "windPlaying": true,
+        "windSource": "atlas",
+        "brokenVisibleImages": []
+      }
+    },
+    {
+      "id": "professional-projects-menu-return",
+      "status": "pass",
+      "steps": [
+        "Room Menu → Projects Mission Board",
+        "Projects Player Menu → Return to Room button"
+      ],
+      "checks": {
+        "settled": true,
+        "objects": [
+          "Games",
+          "Films",
+          "Research",
+          "Music",
+          "AI"
+        ],
+        "releaseCurrent": true,
+        "v12PagedAtlasRequested": true,
+        "windPlaying": true,
+        "windSource": "atlas",
+        "brokenVisibleImages": []
+      }
+    }
+  ],
+  "diagnostics": {
+    "unexpectedPageErrors": [],
+    "unexpectedConsoleErrors": [],
+    "failedRequests": [],
+    "httpErrors": [],
+    "knownSeparate": [
+      {
+        "type": "known_games_view_transition",
+        "count": 2
+      },
+      {
+        "type": "known_navigation_favicon404_console",
+        "count": 7,
+        "note": "Same generic404 diagnostic as known favicon baseline; no failed asset requests, listener HTTP errors, or broken visible images."
+      },
+      {
+        "type": "HEAD_projects_count_placeholder",
+        "actualText": "${projects.length} primary showcase items across five creative paths."
+      }
+    ],
+    "auditCorrections": []
+  },
+  "finalRoom": {
+    "url": "http://127.0.0.1:4174/",
+    "release": "http://127.0.0.1:4174/assets/js/site.js?v=23eef35c0762",
+    "shellState": "ROOM_IDLE",
+    "objects": [
+      "Games",
+      "Films",
+      "Research",
+      "Music",
+      "AI"
+    ],
+    "wind": {
+      "windowWind": "",
+      "windPlaying": "true",
+      "windTime": "200",
+      "windFrame": "2",
+      "windMode": "drawn",
+      "windSource": "atlas",
+      "windReady": "true"
+    },
+    "windResources": [
+      "http://127.0.0.1:4174/assets/room/window-foliage-v12/foliage-still.webp",
+      "http://127.0.0.1:4174/assets/room/window-foliage-v12/foliage-frames.webp"
+    ],
+    "brokenVisibleImages": []
+  },
+  "initialFreshRoom": {
+    "settled": true,
+    "objects": [
+      "Games",
+      "Films",
+      "Research",
+      "Music",
+      "AI"
+    ],
+    "releaseCurrent": true,
+    "v12PagedAtlasRequested": true,
+    "windPlaying": true,
+    "windSource": "atlas",
+    "brokenVisibleImages": []
+  },
+  "passed": 9,
+  "groupedChecks": 9,
+  "status": "pass",
+  "cleanup": {
+    "ownedContextClosed": true,
+    "rootPreviewPageUsed": false,
+    "runtimeEdited": false,
+    "gitMutated": false,
+    "published": false
+  },
+  "scope": "Final nine-group route audit with actual user actions; every Room return waited for ROOM_IDLE, windPlaying=true and windSource=atlas. Root/reviewer own normal-rate art review and paged-atlas seam/full216 checks.",
+  "assertions": {
+    "allFiveDirectFamiliesPassed": true,
+    "normalGamesFlowPassed": true,
+    "supportedFilmsBackForwardPassed": true,
+    "keyboardResearchPassed": true,
+    "professionalMenuReturnPassed": true,
+    "currentReleaseAndV12Assets": true,
+    "actualAtlasPlaybackOnEveryReturn": true,
+    "fiveVisibleObjectsOnEveryReturn": true,
+    "noBrokenVisibleImages": true,
+    "noUnexpectedApplicationFailures": true
+  },
+  "limits": [
+    "Desktop Chromium1280×720; physical devices and screen readers not tested.",
+    "Route audit confirms current v12 primary atlas/still requests and actual atlas playback. Other agents own all six page-seam/full216-frame checks and perceptual quality."
+  ]
+}

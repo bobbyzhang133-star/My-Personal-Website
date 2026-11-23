@@ -1,0 +1,167 @@
+{
+  "release": "/assets/js/site.js?v=23eef35c0762",
+  "loop": {
+    "foliageRegions": [
+      {
+        "name": "upper-left sprig",
+        "box": [
+          60,
+          24,
+          25,
+          26
+        ],
+        "changedPixels": 297
+      },
+      {
+        "name": "foliage beside laptop",
+        "box": [
+          466,
+          265,
+          52,
+          30
+        ],
+        "changedPixels": 1216
+      },
+      {
+        "name": "left crown",
+        "box": [
+          10,
+          93,
+          120,
+          67
+        ],
+        "changedPixels": 7518
+      },
+      {
+        "name": "near cottage",
+        "box": [
+          238,
+          210,
+          100,
+          70
+        ],
+        "changedPixels": 6310
+      },
+      {
+        "name": "right crown",
+        "box": [
+          473,
+          92,
+          130,
+          130
+        ],
+        "changedPixels": 11009
+      }
+    ],
+    "uniqueFrames": 216,
+    "maxHoldMs": 133,
+    "boundaries": [
+      {
+        "frame": 36,
+        "at": 2835,
+        "time": 3016
+      },
+      {
+        "frame": 72,
+        "at": 5835,
+        "time": 6016
+      },
+      {
+        "frame": 108,
+        "at": 8835,
+        "time": 9016
+      },
+      {
+        "frame": 144,
+        "at": 11835,
+        "time": 12016
+      },
+      {
+        "frame": 180,
+        "at": 14835,
+        "time": 15016
+      },
+      {
+        "frame": 0,
+        "at": 17835,
+        "time": 18016
+      }
+    ],
+    "changesPerSecond": 12
+  },
+  "menuHeld": true,
+  "ai": {
+    "windowWind": "",
+    "windPlaying": "false",
+    "windTime": "21382",
+    "windFrame": "40",
+    "windMode": "drawn",
+    "windSource": "atlas",
+    "windReady": "true",
+    "windCopy": "true"
+  },
+  "returned": {
+    "windowWind": "",
+    "windPlaying": "true",
+    "windTime": "21382",
+    "windFrame": "40",
+    "windMode": "drawn",
+    "windSource": "atlas",
+    "windReady": "true"
+  },
+  "handoff": {
+    "copies": [
+      {
+        "from": "1949d587",
+        "to": "1949d587",
+        "frame": "40",
+        "time": "21382"
+      }
+    ],
+    "firstReturn": {
+      "hash": "1949d587",
+      "time": "21382",
+      "source": "/assets/room/window-foliage-v12/foliage-frames-02.webp"
+    }
+  },
+  "responsive": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "registrationError": 0.015316169498930776,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "registrationError": 0.009478672985778758,
+      "overflow": false,
+      "brokenImages": []
+    }
+  ],
+  "reduced": {
+    "windowWind": "",
+    "windPlaying": "false",
+    "windTime": "0",
+    "windFrame": "0",
+    "windMode": "still",
+    "windSource": "still",
+    "windReady": "true"
+  },
+  "playbackErrors": [],
+  "failedRequests": [],
+  "pageRequests": [
+    "/assets/room/window-foliage-v12/foliage-frames.webp",
+    "/assets/room/window-foliage-v12/foliage-still.webp",
+    "/assets/room/window-foliage-v12/foliage-frames-02.webp",
+    "/assets/room/window-foliage-v12/foliage-frames-03.webp",
+    "/assets/room/window-foliage-v12/foliage-frames-04.webp",
+    "/assets/room/window-foliage-v12/foliage-frames-05.webp",
+    "/assets/room/window-foliage-v12/foliage-frames-06.webp"
+  ]
+}

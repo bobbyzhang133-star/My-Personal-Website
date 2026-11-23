@@ -1,0 +1,445 @@
+{
+  "version": 12,
+  "kind": "source-derived-native-canopy-contours",
+  "frameSize": [
+    628,
+    304
+  ],
+  "frames": 216,
+  "fps": 12,
+  "loopMs": 18000,
+  "sourceModel": "artifacts/window-canopy-v12-extraction/components-model.json",
+  "sourceModelSha256": "db93637c548446c8f6b5fac313043aa8673cf39552a7030cbc2104ef524a9229",
+  "sourceCanonical": "public/portfolio/assets/room/master/studio-environment-v2.webp",
+  "sourceCanonicalSha256": "3d4ee3b4a80627ce5689209387a6468702f82c698a121aa5c782761e484a97b0",
+  "canonicalCropRGBASha256": "1f30a825c72f88946c2097ba913cc75ca5a8e2f484c5eef8762999d0c90f345d",
+  "generator": "scripts/build-window-canopy-v12.mjs",
+  "generatorSha256": "4697eb07e2002913cfd6b44699a1f5e33376a861a4eda9dcb934a1b43e91eb3e",
+  "sourceBox": [
+    350,
+    0,
+    628,
+    304
+  ],
+  "palette": [
+    "#191532",
+    "#1d1714",
+    "#2d2727",
+    "#302b15",
+    "#352827",
+    "#393836",
+    "#393e45",
+    "#3b4627",
+    "#3c2e2e",
+    "#3c322c",
+    "#3e3130",
+    "#43322d",
+    "#433432",
+    "#4b3934",
+    "#4e2f1b",
+    "#4f3831",
+    "#524b32",
+    "#555550",
+    "#585d25",
+    "#5b6759",
+    "#5d6d63",
+    "#605e61",
+    "#666b65",
+    "#687567",
+    "#69755b",
+    "#6b4936",
+    "#6b7873",
+    "#6c6b55",
+    "#6d584f",
+    "#6f6f32",
+    "#737c75",
+    "#73896a",
+    "#747b67",
+    "#757b5a",
+    "#766a65",
+    "#79835a",
+    "#798567",
+    "#798575",
+    "#7b8237",
+    "#818085",
+    "#858a66",
+    "#858b77",
+    "#878959",
+    "#899368",
+    "#8d6b59",
+    "#906f51",
+    "#909573",
+    "#90ba96",
+    "#918d8e",
+    "#918e51",
+    "#956139",
+    "#979037",
+    "#979767",
+    "#989659",
+    "#99c39f",
+    "#9aa26a",
+    "#aa9655",
+    "#ab9569",
+    "#ab9892",
+    "#ad6f49",
+    "#ada7a2",
+    "#afa795",
+    "#b2ac69",
+    "#b3a956",
+    "#c67c4f",
+    "#c9a191",
+    "#ccb58e",
+    "#ccb755",
+    "#cdb56b",
+    "#cf8c55",
+    "#cf9869",
+    "#cfc458",
+    "#d3b03e",
+    "#d4c771",
+    "#d9c866",
+    "#dbc64c",
+    "#dbc757",
+    "#e3ca58",
+    "#e3d1a0",
+    "#e4cc51",
+    "#e6cb65",
+    "#e7985a",
+    "#eccf70",
+    "#ede4d5",
+    "#eeaa58",
+    "#eee5d8",
+    "#f0b06d",
+    "#f6d08c",
+    "#f6ead5",
+    "#f6ebd8",
+    "#f7e373",
+    "#fae9ca",
+    "#faf0ca",
+    "#fbe9b3",
+    "#fcedd4",
+    "#fdf2d9"
+  ],
+  "bones": [
+    {
+      "id": "left-upper",
+      "tree": "left-tree",
+      "root": [
+        43,
+        184
+      ],
+      "tip": [
+        48,
+        93
+      ],
+      "center": [
+        74,
+        130
+      ],
+      "radius": [
+        95,
+        110
+      ],
+      "gain": 10,
+      "phase": 0
+    },
+    {
+      "id": "left-lower",
+      "tree": "left-tree",
+      "root": [
+        47,
+        236
+      ],
+      "tip": [
+        104,
+        195
+      ],
+      "center": [
+        77,
+        231
+      ],
+      "radius": [
+        95,
+        95
+      ],
+      "gain": 8,
+      "phase": 0.025
+    },
+    {
+      "id": "upper-center",
+      "tree": "upper-tree",
+      "root": [
+        423,
+        109
+      ],
+      "tip": [
+        350,
+        12
+      ],
+      "center": [
+        386,
+        50
+      ],
+      "radius": [
+        110,
+        110
+      ],
+      "gain": 9,
+      "phase": 0.035
+    },
+    {
+      "id": "right-upper",
+      "tree": "right-tree",
+      "root": [
+        489,
+        116
+      ],
+      "tip": [
+        576,
+        28
+      ],
+      "center": [
+        549,
+        77
+      ],
+      "radius": [
+        115,
+        130
+      ],
+      "gain": 10,
+      "phase": 0.045
+    },
+    {
+      "id": "right-lower",
+      "tree": "right-tree",
+      "root": [
+        539,
+        210
+      ],
+      "tip": [
+        594,
+        158
+      ],
+      "center": [
+        554,
+        210
+      ],
+      "radius": [
+        115,
+        115
+      ],
+      "gain": 9,
+      "phase": 0.065
+    },
+    {
+      "id": "center-left-distant",
+      "tree": "distant-tree",
+      "root": [
+        201,
+        174
+      ],
+      "tip": [
+        196,
+        111
+      ],
+      "center": [
+        199,
+        144
+      ],
+      "radius": [
+        72,
+        80
+      ],
+      "gain": 4,
+      "phase": 0.055
+    },
+    {
+      "id": "center-under-cottage",
+      "tree": "center-tree",
+      "root": [
+        265,
+        285
+      ],
+      "tip": [
+        283,
+        223
+      ],
+      "center": [
+        263,
+        254
+      ],
+      "radius": [
+        135,
+        110
+      ],
+      "gain": 6,
+      "phase": 0.075
+    },
+    {
+      "id": "center-right",
+      "tree": "center-tree",
+      "root": [
+        418,
+        232
+      ],
+      "tip": [
+        372,
+        153
+      ],
+      "center": [
+        379,
+        222
+      ],
+      "radius": [
+        120,
+        145
+      ],
+      "gain": 7,
+      "phase": 0.08
+    },
+    {
+      "id": "right-bottom-understory",
+      "tree": "right-tree",
+      "root": [
+        500,
+        297
+      ],
+      "tip": [
+        483,
+        269
+      ],
+      "center": [
+        493,
+        280
+      ],
+      "radius": [
+        45,
+        40
+      ],
+      "gain": 4,
+      "phase": 0.09,
+      "localWeight": 5,
+      "anchorProvenance": "Inferred beneath fixed bottom sill; no exposed support is drawn."
+    },
+    {
+      "id": "left-backlit-sprig",
+      "tree": "left-tree",
+      "root": [
+        73,
+        53
+      ],
+      "tip": [
+        72,
+        29
+      ],
+      "center": [
+        72,
+        37
+      ],
+      "radius": [
+        20,
+        26
+      ],
+      "gain": 2.5,
+      "phase": 0.01,
+      "localWeight": 9
+    }
+  ],
+  "authoring": "Automatically traced native96-color source paint-plane contours, bound to ten related semantic tree/limb fields. This is source-derived/traced geometry, not hand-drawn leaves or independent pixel motion. Original decorative144-leaf overlay is absent.",
+  "topology": {
+    "semanticMasses": 10,
+    "sourcePaintPlanes": 22974,
+    "sourceVertices": 126638,
+    "sourceCoverageNativePixels": 103715,
+    "conformingNativeLatticeVertices": 107659,
+    "tessellation": "Every source contour segment subdivided at each integer native edge before nonlinear posing."
+  },
+  "motion": {
+    "phaseOffset": 0,
+    "timelineSeconds": 18,
+    "gusts": [
+      {
+        "id": "early-warm-push",
+        "center": 2.35,
+        "duration": 5.7,
+        "strength": 1.02,
+        "attack": 0.39,
+        "dy": 0.21,
+        "travel": 0.65,
+        "overshoot": 0.16
+      },
+      {
+        "id": "cross-breeze",
+        "center": 6.6,
+        "duration": 4.6,
+        "strength": -0.57,
+        "attack": 0.52,
+        "dy": -0.28,
+        "travel": -0.48,
+        "overshoot": 0.12
+      },
+      {
+        "id": "long-late-gust",
+        "center": 10.7,
+        "duration": 7,
+        "strength": 1.17,
+        "attack": 0.46,
+        "dy": 0.31,
+        "travel": 0.83,
+        "overshoot": 0.2
+      },
+      {
+        "id": "settling-return",
+        "center": 15.55,
+        "duration": 5,
+        "strength": -0.74,
+        "attack": 0.38,
+        "dy": 0.11,
+        "travel": -0.57,
+        "overshoot": 0.17
+      }
+    ],
+    "packing": "Six contiguous3-second pages; no per-page pose reset.",
+    "secondary": {
+      "cyclesPerLoop": [
+        2,
+        5,
+        11
+      ],
+      "localRollCycles": [
+        3,
+        7
+      ],
+      "localFlutterCycles": [
+        7,
+        11
+      ],
+      "note": "Integer cycles over the complete18-second loop, continuous spatially coherent plane response, no independent singleton-pixel noise."
+    },
+    "cause": "One continuous18-second timeline: four unequal traveling gusts, branch-delayed release/elastic overshoot, persistent multi-band breeze and local coherent cupping/roll. Shared continuous lattice prevents artificial extraction boundaries opening.",
+    "fixedSubjects": "Canonical final mask: window, indoor foreground and substantial original wood. Stationary house base is composited between background canopy and legitimate foreground leaf planes.",
+    "limitations": "Generated native drawing candidate. A coherent field can still read too rubbery; actual native and full-Room review must reject unsuitable deformation."
+  },
+  "underpainting": {
+    "source": "artifacts/window-frames-v2/window-clean-plate-generated.png",
+    "sourceSha256": "7220b5323dc5a4da500252330e015aefda7508c54f04630cb31bdcb2ca389d67",
+    "hiddenSupportFill": {
+      "source": "artifacts/window-canopy-v12-extraction/hidden-support-fill.png",
+      "sha256": "734238fe2aa6fa84a6c361943f41b4202594fc3ecfa777117926e3a362443019",
+      "geometry": "artifacts/window-canopy-v12-extraction/support-geometry-v2.json",
+      "note": "Separate inferred narrow connections behind original foliage only; observed source bark is fixed canonical, not color-selected."
+    },
+    "hiddenHouseFill": {
+      "source": "artifacts/window-canopy-v12-extraction/hidden-house-fill.png",
+      "sha256": "84cbb0f50c09fd86ea7ca47e9457a7d4481c01325e4510ca260867b162973aed",
+      "observedHouseMask": "artifacts/window-canopy-v12-extraction/house-base-visible-mask.png",
+      "maskSha256": "2f028cee799069b9ea5b9760f133e975d6bcc47c538e621a582c6353dd302e37",
+      "note": "Stationary observed house paint plus inferred occluded wall/roof, beneath legitimate moving foreground leaves."
+    },
+    "method": "Native green/cream texture from vetted clean-plate samples, mapped into the original source palette. Unsafe generated roof/wood/house texels are replaced from nearest vetted distant texture; no averaged bands or clear-only halo."
+  },
+  "fixedSubjects": {
+    "mask": "artifacts/window-canopy-v12-extraction/fixed-mask.png",
+    "maskSha256": "07501f8aca546dda932e392b2d4b5914feb8a155f5a52fe5b8f0059a25b00f10",
+    "source": "Full-tone authored source support silhouettes plus exact window/indoor foreground, not brown-only color selection or broad cottage guard. House has its own stationary base layer."
+  }
+}

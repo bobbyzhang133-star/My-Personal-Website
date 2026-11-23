@@ -1,0 +1,86 @@
+{
+  "version": 12,
+  "baseline": "v11 extractionv3",
+  "status": "first runnable botanical candidate; source/rest review pending",
+  "sprig": {
+    "polygon": [
+      [
+        68,
+        25
+      ],
+      [
+        76,
+        25
+      ],
+      [
+        78,
+        31
+      ],
+      [
+        83,
+        34
+      ],
+      [
+        80,
+        39
+      ],
+      [
+        85,
+        43
+      ],
+      [
+        82,
+        48
+      ],
+      [
+        87,
+        53
+      ],
+      [
+        59,
+        53
+      ],
+      [
+        61,
+        47
+      ],
+      [
+        58,
+        42
+      ],
+      [
+        64,
+        37
+      ],
+      [
+        63,
+        32
+      ],
+      [
+        68,
+        32
+      ]
+    ],
+    "root": [
+      73,
+      53
+    ],
+    "tip": [
+      72,
+      29
+    ],
+    "massId": "left-backlit-sprig",
+    "criteria": "warm source botanical core, constrained52RGB-distance1px sampled edge; cream haze may remain sky"
+  },
+  "rightLower": "Domain extends fromy264 to297, excluding exact laptop/window/source topmattes.",
+  "supportRelease": "Strong source gold leaf pixels only inside authored bark envelope; not global color-only wood protection. Existing all-tone true bark masks preserved.",
+  "counts": {
+    "upperLeftSprigPixels": 389,
+    "lowerRightStripSelectedPixels": 2009,
+    "lowerRightNewPixels": 1935,
+    "releasedBotanicalSupportPixels": 273,
+    "selectionPixels": 103715,
+    "fixedPixels": 53536,
+    "releasedLeafPixelsWithInferredSupportBehind": 224
+  }
+}

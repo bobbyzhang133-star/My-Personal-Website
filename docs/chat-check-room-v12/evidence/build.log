@@ -1,0 +1,56 @@
+
+> site-creator-vinext-starter@0.1.0 build
+> WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext build
+
+
+  vinext build  (Vite 8.0.13)
+
+(node:61901) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[1/5] analyze client references...
+[2K
+transforming...✓ 217 modules transformed.
+rendering chunks...
+✓ built in 1.68s
+[2/5] analyze server references...
+[2K
+transforming...✓ 74 modules transformed.
+rendering chunks...
+✓ built in 665ms
+[3/5] build rsc environment...
+[2K
+transforming...✓ 215 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 1.64s
+[4/5] build client environment...
+[2K
+transforming...✓ 115 modules transformed.
+rendering chunks...
+computing gzip size...
+[33m[PLUGIN_TIMINGS] [0mYour build spent significant time in plugins. Here is a breakdown:
+  - vinext:css-data-url (24%)
+  - alias (16%)
+  - vinext:og-inline-fetch-assets (15%)
+  - vite:prepare-out-dir (12%)
+  - vinext:jsx-in-js (12%)
+See https://rolldown.rs/options/checks#plugintimings for more details.
+
+✓ built in 6.35s
+[5/5] build ssr environment...
+[2K
+transforming...✓ 80 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 875ms
+[0m
+  Route (app)
+  ─ ? /
+
+  ? Unknown
+
+  ? Some routes could not be classified. vinext currently uses static analysis
+    and cannot detect dynamic API usage (headers(), cookies(), etc.) at build time.
+    Automatic classification will be improved in a future release.
+
+  Build complete. Run `vinext start` to start the production server.

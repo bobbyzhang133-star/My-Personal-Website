@@ -1,0 +1,38 @@
+{
+  "version": 12,
+  "status": "first runnable source mask correction; moving-key review pending",
+  "sourceDir": "artifacts/window-canopy-v12-extraction",
+  "model": "components-model.json",
+  "modelSha256": "db93637c548446c8f6b5fac313043aa8673cf39552a7030cbc2104ef524a9229",
+  "components": 22974,
+  "sourceFoliagePixels": 103715,
+  "sourceCoverageFraction": 0.5433,
+  "massAreas": {
+    "left-upper": 12999,
+    "left-lower": 6138,
+    "upper-center": 13756,
+    "right-upper": 17307,
+    "right-lower": 18505,
+    "center-left-distant": 3714,
+    "center-under-cottage": 14240,
+    "center-right": 16667,
+    "left-backlit-sprig": 389
+  },
+  "contourReconstructionMismatchPixels": 0,
+  "fixedFoliageOverlapPixels": 0,
+  "visibleHouseFoliageOverlapPixels": 0,
+  "fixedRestSourceMismatchPixels": 0,
+  "fixedMaskInputVsRenderedMismatchPixels": 0,
+  "houseInputsUnchangedFromV11": true,
+  "scope": "Botanical additions only: upper-left backlit sprig, omitted lower-right outdoorstrip, strong gold leaf occlusions inside authored support masks. Indoor fern/laptop geometry unchanged in this first runnable correction.",
+  "files": {
+    "components-model.json": "db93637c548446c8f6b5fac313043aa8673cf39552a7030cbc2104ef524a9229",
+    "fixed-mask.png": "07501f8aca546dda932e392b2d4b5914feb8a155f5a52fe5b8f0059a25b00f10",
+    "foliage-mask.png": "d4407a4d24d4e06e6eed0a878d322c2137488d539b63adb8c10cf60578b898e7",
+    "rest-composite-96.png": "cfd0c9a1fc1f5a23fbf47951f5f3fe434da8e767e060a3da8d8d478ecf5df222",
+    "house-base-visible-mask.png": "2f028cee799069b9ea5b9760f133e975d6bcc47c538e621a582c6353dd302e37",
+    "hidden-house-fill.png": "84cbb0f50c09fd86ea7ca47e9457a7d4481c01325e4510ca260867b162973aed",
+    "hidden-support-fill.png": "734238fe2aa6fa84a6c361943f41b4202594fc3ecfa777117926e3a362443019",
+    "canonical-native.png": "60867d5a2e78c43193a7d962f7eab03db3cab787fae2e4d4cf5ea4336f3cea6a"
+  }
+}

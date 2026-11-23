@@ -1,0 +1,123 @@
+{
+  "release": "23eef35c0762",
+  "verdict": "PASS for full-Room broad-canopy perceptual scope",
+  "recordings": [
+    {
+      "name": "desktop",
+      "path": "artifacts/window-canopy-v12-qa/full-room-desktop.webm",
+      "viewport": [
+        1280,
+        720
+      ],
+      "releaseScript": "http://127.0.0.1:4174/assets/js/site.js?v=23eef35c0762",
+      "reducedMotion": false,
+      "readyWind": {
+        "windowWind": "",
+        "windPlaying": "true",
+        "windTime": "516",
+        "windFrame": "6",
+        "windMode": "drawn",
+        "windSource": "atlas",
+        "windReady": "true"
+      },
+      "endWind": {
+        "windowWind": "",
+        "windPlaying": "true",
+        "windTime": "21015",
+        "windFrame": "36",
+        "windMode": "drawn",
+        "windSource": "atlas",
+        "windReady": "true"
+      },
+      "recordedMillisecondsAfterReady": 20717.5,
+      "allSixAtlasPagesRequested": true,
+      "ownedContextClosed": true
+    },
+    {
+      "name": "portrait",
+      "path": "artifacts/window-canopy-v12-qa/full-room-portrait.webm",
+      "viewport": [
+        390,
+        844
+      ],
+      "releaseScript": "http://127.0.0.1:4174/assets/js/site.js?v=23eef35c0762",
+      "reducedMotion": false,
+      "readyWind": {
+        "windowWind": "",
+        "windPlaying": "true",
+        "windTime": "500",
+        "windFrame": "6",
+        "windMode": "drawn",
+        "windSource": "atlas",
+        "windReady": "true"
+      },
+      "endWind": {
+        "windowWind": "",
+        "windPlaying": "true",
+        "windTime": "21015",
+        "windFrame": "36",
+        "windMode": "drawn",
+        "windSource": "atlas",
+        "windReady": "true"
+      },
+      "recordedMillisecondsAfterReady": 20722.19999998808,
+      "allSixAtlasPagesRequested": true,
+      "ownedContextClosed": true
+    }
+  ],
+  "replay": {
+    "desktop": {
+      "durationSeconds": 23.32,
+      "rate": 1,
+      "ended": true
+    },
+    "portrait": {
+      "durationSeconds": 23.24,
+      "rate": 1,
+      "ended": true
+    },
+    "inspection": "Full-viewport screenshots observed during normal-rate browser playback; not continuous human video viewing or inspection of every encoded frame.",
+    "lateInterval": [
+      {
+        "time": 13.5111,
+        "rate": 1,
+        "path": "artifacts/window-canopy-v12-qa/desktop-motion-samples/interval14-0.jpg"
+      },
+      {
+        "time": 14.067,
+        "rate": 1,
+        "path": "artifacts/window-canopy-v12-qa/desktop-motion-samples/interval14-1.jpg"
+      },
+      {
+        "time": 14.6007,
+        "rate": 1,
+        "path": "artifacts/window-canopy-v12-qa/desktop-motion-samples/interval14-2.jpg"
+      },
+      {
+        "time": 15.1468,
+        "rate": 1,
+        "path": "artifacts/window-canopy-v12-qa/desktop-motion-samples/interval14-3.jpg"
+      },
+      {
+        "time": 15.6808,
+        "rate": 1,
+        "path": "artifacts/window-canopy-v12-qa/desktop-motion-samples/interval14-4.jpg"
+      },
+      {
+        "time": 16.2166,
+        "rate": 1,
+        "path": "artifacts/window-canopy-v12-qa/desktop-motion-samples/interval14-5.jpg"
+      }
+    ]
+  },
+  "cleanup": {
+    "ownedContextsClosed": true,
+    "ownedReplayServerStopped": true,
+    "onlyOwnDuplicateCacheAndExcessPNGsDeleted": true
+  },
+  "limits": [
+    "Portrait responsive crop excludes most left and central canopy.",
+    "Exact native seams and every-frame anatomy are covered separately by root QA.",
+    "Additional desktop PNG capture encountered ENOSPC after primary WebMs were complete."
+  ]
+}

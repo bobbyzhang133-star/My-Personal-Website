@@ -1,0 +1,69 @@
+{
+  "release": "23eef35c0762",
+  "afterSeam": {
+    "wind": {
+      "windowWind": "",
+      "windTime": "3366",
+      "windFrame": "40",
+      "windMode": "drawn",
+      "windSource": "atlas",
+      "windReady": "true",
+      "windPlaying": "true"
+    },
+    "pages": [
+      "http://127.0.0.1:4190/assets/room/window-foliage-v12/foliage-frames.webp",
+      "http://127.0.0.1:4190/assets/room/window-foliage-v12/foliage-frames-02.webp"
+    ],
+    "broken": [],
+    "overflow": false
+  },
+  "pauseHeld": true,
+  "reduced": {
+    "windowWind": "",
+    "windTime": "0",
+    "windFrame": "0",
+    "windMode": "still",
+    "windSource": "still",
+    "windReady": "true",
+    "windPlaying": "false"
+  },
+  "lightingOff": true,
+  "portrait": {
+    "viewport": [
+      390,
+      844
+    ],
+    "overflow": false,
+    "broken": [],
+    "pauseHeight": 44,
+    "wind": {
+      "windowWind": "",
+      "windTime": "366",
+      "windFrame": "4",
+      "windMode": "drawn",
+      "windSource": "atlas",
+      "windReady": "true",
+      "windPlaying": "true"
+    },
+    "links": [
+      "http://127.0.0.1:4190/docs/chat-check-room-v12/README.md",
+      "http://127.0.0.1:4190/docs/chat-check-room-v12/manifest.json",
+      "http://127.0.0.1:4190/docs/chat-check-room-v12/integration-excerpts.md",
+      "http://127.0.0.1:4190/docs/chat-check-room-v12/chat-check.md"
+    ]
+  },
+  "issues": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "httpErrors": []
+  },
+  "status": "pass",
+  "tool": "Playwright MCP",
+  "scope": "Standalone packet wrapper, not whole-application revalidation",
+  "syntaxChecks": [
+    "node --check review.js passed",
+    "python3 -m py_compile serve-review.py passed"
+  ],
+  "ownedContextClosed": true
+}
