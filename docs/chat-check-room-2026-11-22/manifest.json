@@ -1,0 +1,282 @@
+{
+  "status": "final-evidence-attached",
+  "refreshed": "2026-11-23T01:49:07.704Z",
+  "baseCommit": "91df757",
+  "scope": "Exact current wind module/native assets and docs review harness; selected current local integration excerpts, not a complete local-application snapshot.",
+  "player": {
+    "box": [
+      350,
+      0,
+      628,
+      304
+    ],
+    "fps": 12,
+    "frames": 72,
+    "columns": 12,
+    "rows": 6,
+    "source": "/assets/room/window-foliage-v7/foliage-frames.webp",
+    "still": "/assets/room/window-foliage-v7/foliage-still.webp",
+    "panes": [
+      [
+        362,
+        0,
+        125,
+        49
+      ],
+      [
+        520,
+        0,
+        266,
+        49
+      ],
+      [
+        820,
+        0,
+        147,
+        49
+      ],
+      [
+        362,
+        78,
+        126,
+        214
+      ],
+      [
+        520,
+        78,
+        266,
+        215
+      ],
+      [
+        820,
+        78,
+        147,
+        214
+      ]
+    ],
+    "fixed": [
+      [
+        395,
+        214,
+        194,
+        122
+      ],
+      [
+        515,
+        90,
+        145,
+        176
+      ],
+      [
+        837,
+        259,
+        406,
+        257
+      ]
+    ]
+  },
+  "candidate": {
+    "version": "v7",
+    "decodedAtlasBytes": 54982656,
+    "decodedAtlasMiB": 52.435546875,
+    "expectedNativeV7": true
+  },
+  "sources": [
+    {
+      "originalPath": "public/portfolio/assets/js/scenes/window-wind.js",
+      "path": "source/assets/js/scenes/window-wind.js",
+      "bytes": 6896,
+      "sha256": "677936ac38c0b2626c815372a2515823d2ed51ac78ec7b54893ba45b01c51731",
+      "exactCopy": true
+    },
+    {
+      "originalPath": "public/portfolio/assets/js/utils.js",
+      "path": "source/assets/js/utils.js",
+      "bytes": 1241,
+      "sha256": "6b1674c09eb3d4c2d00b52c0d9f483add8ee66ef9d08b405cf799a8c2c9d2086",
+      "exactCopy": true
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/master/studio-environment-v2.webp",
+      "path": "source/assets/room/master/studio-environment-v2.webp",
+      "bytes": 894042,
+      "sha256": "3d4ee3b4a80627ce5689209387a6468702f82c698a121aa5c782761e484a97b0",
+      "exactCopy": true
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v6/foliage-rig.json",
+      "path": "source/assets/room/window-foliage-v6/foliage-rig.json",
+      "bytes": 65109,
+      "sha256": "1a3279321bb81aba0e869325dae96f277e6b1cfad1fc07d22fd8cc9cb2bf0dc7",
+      "exactCopy": true
+    },
+    {
+      "originalPath": "scripts/build-window-gust.mjs",
+      "path": "source/scripts/build-window-gust.mjs",
+      "bytes": 35785,
+      "sha256": "a113b9acee93fc78de01fca0377c1bcf37e9a8b2f0674cad0c79d5b520b8429e",
+      "exactCopy": true
+    },
+    {
+      "originalPath": "tests/window-wind.test.mjs",
+      "path": "source/tests/window-wind.test.mjs",
+      "bytes": 29527,
+      "sha256": "ed4f411f6c8f4747b50d60948ace10a237b1cb8d5166311975e472ff7a9ba0fd",
+      "exactCopy": true
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v7/foliage-frames.webp",
+      "path": "source/assets/room/window-foliage-v7/foliage-frames.webp",
+      "bytes": 4147798,
+      "sha256": "a59f8f415820843c770d7fc6c0334da13ea4478f5c0cdb8e5c708c375f13f355",
+      "exactCopy": true
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v7/foliage-still.webp",
+      "path": "source/assets/room/window-foliage-v7/foliage-still.webp",
+      "bytes": 202552,
+      "sha256": "57d713c79ee7b30ce3db167169e3663776372236967cede5c8de33df49ed1948",
+      "exactCopy": true
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v7/foliage-rig.json",
+      "path": "source/assets/room/window-foliage-v7/foliage-rig.json",
+      "bytes": 100878,
+      "sha256": "cb6d3d9d1af8fa39281bc9b74f93e7ad29f80c0da566cf3a668eb1cb4fbd3acd",
+      "exactCopy": true
+    },
+    {
+      "originalPath": "public/portfolio/assets/room/window-foliage-v7/provenance.json",
+      "path": "source/assets/room/window-foliage-v7/provenance.json",
+      "bytes": 52311,
+      "sha256": "9d12f6527f7388a2a36583a79233fe0efe3779cd55f63071c3bbb6d073e6001f",
+      "exactCopy": true
+    }
+  ],
+  "localIntegrationSources": [
+    {
+      "path": "public/portfolio/assets/js/scenes/room.js",
+      "sha256": "7b102ba2c4682b096069aa787ad30ed9b8d14afc7f5e9bd2da670975a2dc34a6"
+    },
+    {
+      "path": "public/portfolio/assets/js/scenes/camera-live.js",
+      "sha256": "71fca25f6e2628d10b9ede8e0deabfd06215e077eb5c7a1df1f5dea59e931097"
+    },
+    {
+      "path": "public/portfolio/assets/css/game-shell.css",
+      "sha256": "162135847e1a403c4bd0c2b5a8d99333210dcf79edda452e1566c5212507f647"
+    }
+  ],
+  "countedResearchExamples": 21,
+  "evidence": [
+    {
+      "title": "actual native cycle",
+      "path": "evidence/actual-native-cycle.png",
+      "bytes": 1298794,
+      "sha256": "3360ec0d6116fddcc123d1cf629eaa214af58669090e5c289308f1b3232629af"
+    },
+    {
+      "title": "actual window cycle",
+      "path": "evidence/actual-window-cycle.webm",
+      "bytes": 411082,
+      "sha256": "8bd3f5dca3895158673e8db94d8263949c36a235aac4958c56bd4fd8a959b6ac"
+    },
+    {
+      "title": "before v6 native",
+      "path": "evidence/before-v6-native.png",
+      "bytes": 284069,
+      "sha256": "36d6b1606c7a7b68942634cd7d143b2911a06f646bdb16fff372058e0440628f"
+    },
+    {
+      "title": "boundary right native",
+      "path": "evidence/boundary-right-native.png",
+      "bytes": 49821,
+      "sha256": "5fe3935afe952f88eabd437e4227306114d76c5ef15207717c10716413e1ab4d"
+    },
+    {
+      "title": "browser results",
+      "path": "evidence/browser-results.json",
+      "bytes": 9393,
+      "sha256": "d97476d440f98b346f3b10d3849d4800abcf934a906e0e7baaec7741c9724a8a"
+    },
+    {
+      "title": "computer edge",
+      "path": "evidence/computer-edge.png",
+      "bytes": 80522,
+      "sha256": "b5a556a91c58cba33f6a23ec40250feb71b9c591bd6c3ecc3bf65c1c89d707d7"
+    },
+    {
+      "title": "desktop",
+      "path": "evidence/desktop.png",
+      "bytes": 1050526,
+      "sha256": "c3b533c4f91fc6050570aa18ddf6c0aca397e77b1117a873b83eb7d20d9089b4"
+    },
+    {
+      "title": "handoff",
+      "path": "evidence/handoff.json",
+      "bytes": 1105,
+      "sha256": "06b3e544e4e0376d71f0218428f3ac361ff1c66921eba0bf226e2677c2beebc9"
+    },
+    {
+      "title": "landscape",
+      "path": "evidence/landscape.png",
+      "bytes": 430739,
+      "sha256": "fbe6b101d3df6843197387e13dfa6df957679fe5c7e9075c8b382d699a208360"
+    },
+    {
+      "title": "leaf form 6x",
+      "path": "evidence/leaf-form-6x.png",
+      "bytes": 1323,
+      "sha256": "fc90c1e45421243c8a5f2a0c1a4f7398e5909f755ed9466a21c87d79f0c4214c"
+    },
+    {
+      "title": "leaf form review",
+      "path": "evidence/leaf-form-review.json",
+      "bytes": 2391,
+      "sha256": "b72cf8b682e12eb772299f7b2159e30d8efce7734eaff5183ef2a390d9f91645"
+    },
+    {
+      "title": "normal playback review",
+      "path": "evidence/normal-playback-review.json",
+      "bytes": 424,
+      "sha256": "936f785a48552fe8bb53bec402fcd51f4fb9826914eb11d04a19a14adf5e0f3c"
+    },
+    {
+      "title": "normal playback samples",
+      "path": "evidence/normal-playback-samples.png",
+      "bytes": 1877723,
+      "sha256": "7691d51febd3fb8b5750ee35a9c464d811bab2b5eda138b1ea3e0bb9a34dfe6e"
+    },
+    {
+      "title": "pixel checks",
+      "path": "evidence/pixel-checks.json",
+      "bytes": 7836,
+      "sha256": "4ba594369c449bd80738d0f855cbfa81dddcd124773b5421e300781a55447d1e"
+    },
+    {
+      "title": "portrait",
+      "path": "evidence/portrait.png",
+      "bytes": 353048,
+      "sha256": "173605859bcdb271cc4faf1cc32f0441fe2c7757a1224cda8c97117cf61cb4e9"
+    },
+    {
+      "title": "reduced settled",
+      "path": "evidence/reduced-settled.json",
+      "bytes": 394,
+      "sha256": "2a4a21ea0f446f0f120685e00470c9417990a3423249a508cfa2616ea04b053e"
+    },
+    {
+      "title": "verification",
+      "path": "evidence/verification.md",
+      "bytes": 3931,
+      "sha256": "9eba226cdc741f46d59b2b47c9d390294656ba974499a71fff44638a2f2cafc4"
+    }
+  ],
+  "verification": "See evidence/verification.md: integrated local v7 browser motion/pixels/responsive/handoff, 165 Node regressions, scoped lint/build/release; not a whole-application GitHub snapshot.",
+  "verificationReceipt": "evidence/verification.md",
+  "limits": [
+    "Main GitHub application baseline differs from the current local Room.",
+    "The harness exercises the actual wind player and native window field, not all Room transitions or lighting.",
+    "Integrated screenshots/video and the verification receipt provide separate local-context evidence."
+  ]
+}

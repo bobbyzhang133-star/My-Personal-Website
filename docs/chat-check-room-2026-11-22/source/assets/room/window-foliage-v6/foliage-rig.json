@@ -1,0 +1,2949 @@
+{
+  "version": 6,
+  "kind": "native-editable-foliage-rig",
+  "frameSize": [
+    628,
+    304
+  ],
+  "authoring": "Original agent-authored parametric twig and irregular lobed leaf contours. Not hand-painted, AI image-generated, traced from earlier sprays, or transformed raster art.",
+  "underpainting": {
+    "source": "public/portfolio/assets/room/master/studio-environment-v2.webp",
+    "sourceBox": [
+      350,
+      0,
+      628,
+      304
+    ],
+    "treatment": "Byte-identical native canonical crop in every opaque cel; no erasure, recoloring, warping, resampling, or cleanup."
+  },
+  "drawing": {
+    "coordinates": "native image pixels",
+    "sampling": "Integer native pixel-center polygon coverage, no antialiasing or supersampling; paths retain continuous editable coordinates.",
+    "leafContour": [
+      [
+        0,
+        0
+      ],
+      [
+        0.18,
+        -0.24
+      ],
+      [
+        0.28,
+        -0.47
+      ],
+      [
+        0.39,
+        -0.36
+      ],
+      [
+        0.55,
+        -0.58
+      ],
+      [
+        0.67,
+        -0.38
+      ],
+      [
+        0.81,
+        -0.29
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0.81,
+        0.28
+      ],
+      [
+        0.69,
+        0.51
+      ],
+      [
+        0.52,
+        0.38
+      ],
+      [
+        0.35,
+        0.47
+      ],
+      [
+        0.18,
+        0.25
+      ]
+    ],
+    "palette": [
+      "#e2cc56",
+      "#e4cd5e",
+      "#d9ba62",
+      "#989c74",
+      "#748061",
+      "#637763",
+      "#5e6c60",
+      "#b5b164",
+      "#aaa96b"
+    ],
+    "twig": "#7d8064",
+    "vein": "#a2a16c"
+  },
+  "motion": {
+    "frames": 60,
+    "fps": 12,
+    "loopMs": 5000,
+    "cause": "One cyclic gust bends each twig continuously; attached leaves lag, cup, narrow, and reveal a darker reverse plane. Neighbor phases stagger the same gust.",
+    "displacement": "Twig tips mostly 1\u20133 native px; original large supports and deeper canopy stay still.",
+    "chronology": [
+      "rest",
+      "twig bend",
+      "leaf lag and turning",
+      "follow-through",
+      "recovery",
+      "settling"
+    ]
+  },
+  "occlusion": {
+    "note": "Exact canonical pixels restored above drawings. Rectangles are actual timber; fern/laptop are conservative silhouette polygons, never a rectangular laptop guard. Outdoor supports use source-color selection only within named woody paths.",
+    "timber": [
+      [
+        0,
+        0,
+        9,
+        304
+      ],
+      [
+        141,
+        0,
+        25,
+        304
+      ],
+      [
+        439,
+        0,
+        26,
+        304
+      ],
+      [
+        619,
+        0,
+        9,
+        304
+      ],
+      [
+        0,
+        53,
+        628,
+        21
+      ],
+      [
+        0,
+        297,
+        628,
+        7
+      ]
+    ],
+    "fern": [
+      [
+        61,
+        300
+      ],
+      [
+        65,
+        271
+      ],
+      [
+        73,
+        251
+      ],
+      [
+        90,
+        246
+      ],
+      [
+        89,
+        236
+      ],
+      [
+        101,
+        229
+      ],
+      [
+        118,
+        226
+      ],
+      [
+        114,
+        219
+      ],
+      [
+        131,
+        219
+      ],
+      [
+        143,
+        224
+      ],
+      [
+        150,
+        237
+      ],
+      [
+        169,
+        232
+      ],
+      [
+        186,
+        237
+      ],
+      [
+        201,
+        244
+      ],
+      [
+        214,
+        258
+      ],
+      [
+        201,
+        253
+      ],
+      [
+        190,
+        252
+      ],
+      [
+        184,
+        257
+      ],
+      [
+        197,
+        267
+      ],
+      [
+        204,
+        281
+      ],
+      [
+        215,
+        299
+      ],
+      [
+        215,
+        304
+      ],
+      [
+        61,
+        304
+      ]
+    ],
+    "laptop": [
+      [
+        524,
+        304
+      ],
+      [
+        524,
+        280
+      ],
+      [
+        527,
+        273
+      ],
+      [
+        533,
+        267
+      ],
+      [
+        540,
+        264
+      ],
+      [
+        628,
+        264
+      ],
+      [
+        628,
+        304
+      ]
+    ],
+    "cottage": [
+      [
+        191,
+        171
+      ],
+      [
+        190,
+        152
+      ],
+      [
+        213,
+        131
+      ],
+      [
+        227,
+        128
+      ],
+      [
+        231,
+        119
+      ],
+      [
+        238,
+        119
+      ],
+      [
+        242,
+        131
+      ],
+      [
+        266,
+        150
+      ],
+      [
+        291,
+        160
+      ],
+      [
+        291,
+        171
+      ],
+      [
+        279,
+        171
+      ],
+      [
+        278,
+        222
+      ],
+      [
+        207,
+        222
+      ],
+      [
+        207,
+        181
+      ]
+    ],
+    "woodyPaths": [
+      {
+        "id": "right substantial tree",
+        "points": [
+          [
+            466,
+            85
+          ],
+          [
+            479,
+            104
+          ],
+          [
+            489,
+            116
+          ],
+          [
+            488,
+            143
+          ],
+          [
+            500,
+            163
+          ],
+          [
+            531,
+            191
+          ],
+          [
+            539,
+            210
+          ],
+          [
+            554,
+            230
+          ],
+          [
+            566,
+            233
+          ],
+          [
+            590,
+            248
+          ],
+          [
+            619,
+            253
+          ]
+        ],
+        "radius": 9,
+        "color": "brown"
+      },
+      {
+        "id": "right upper side fork",
+        "points": [
+          [
+            465,
+            133
+          ],
+          [
+            482,
+            137
+          ],
+          [
+            491,
+            150
+          ]
+        ],
+        "radius": 6,
+        "color": "brown"
+      },
+      {
+        "id": "right middle fork",
+        "points": [
+          [
+            554,
+            230
+          ],
+          [
+            552,
+            207
+          ],
+          [
+            551,
+            185
+          ],
+          [
+            548,
+            172
+          ]
+        ],
+        "radius": 7,
+        "color": "brown"
+      },
+      {
+        "id": "left substantial tree",
+        "points": [
+          [
+            18,
+            291
+          ],
+          [
+            37,
+            265
+          ],
+          [
+            47,
+            236
+          ],
+          [
+            55,
+            217
+          ],
+          [
+            69,
+            208
+          ],
+          [
+            85,
+            221
+          ],
+          [
+            98,
+            209
+          ],
+          [
+            119,
+            201
+          ]
+        ],
+        "radius": 7,
+        "color": "olive"
+      },
+      {
+        "id": "upper center support",
+        "points": [
+          [
+            423,
+            109
+          ],
+          [
+            424,
+            129
+          ],
+          [
+            418,
+            153
+          ]
+        ],
+        "radius": 6,
+        "color": "brown"
+      }
+    ]
+  },
+  "sprays": [
+    {
+      "id": "L01",
+      "anchor": [
+        47,
+        236
+      ],
+      "tip": [
+        19,
+        207
+      ],
+      "phase": 0.27,
+      "twigWidth": 0.9,
+      "amplitude": 0.92,
+      "curvature": 1.4,
+      "leaves": [
+        {
+          "id": "L01-leaf-01",
+          "at": 0.352,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.4100000000000001,
+          "length": 7.2,
+          "width": 6.1,
+          "asymmetry": -0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.26439999999999997,
+          "palette": 0,
+          "detail": true
+        },
+        {
+          "id": "L01-leaf-02",
+          "at": 0.4,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.37,
+          "length": 7.92,
+          "width": 7.18,
+          "asymmetry": 0.0,
+          "yaw": -0.14,
+          "cup": 0.22499999999999998,
+          "lag": 0.312,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "L01-leaf-03",
+          "at": 0.458,
+          "side": 0,
+          "arm": 0.6,
+          "angle": 0.020000000000000018,
+          "length": 8.64,
+          "width": 8.26,
+          "asymmetry": 0.12,
+          "yaw": -0.07,
+          "cup": 0.27,
+          "lag": 0.3625,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "L01-leaf-04",
+          "at": 0.622,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.16,
+          "length": 9.36,
+          "width": 6.819999999999999,
+          "asymmetry": -0.12,
+          "yaw": 0.0,
+          "cup": 0.315,
+          "lag": 0.3427,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "L01-leaf-05",
+          "at": 0.67,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.39,
+          "length": 7.2,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.0,
+          "yaw": 0.07,
+          "cup": 0.18,
+          "lag": 0.3903,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "L01-leaf-06",
+          "at": 0.838,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.2799999999999998,
+          "length": 7.92,
+          "width": 6.46,
+          "asymmetry": 0.12,
+          "yaw": 0.14,
+          "cup": 0.22499999999999998,
+          "lag": 0.47269999999999995,
+          "palette": 8,
+          "detail": true
+        },
+        {
+          "id": "L01-leaf-07",
+          "at": 0.882,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.48,
+          "length": 8.64,
+          "width": 7.539999999999999,
+          "asymmetry": -0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.27,
+          "lag": 0.4181,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "L01-leaf-08",
+          "at": 0.99,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.26,
+          "length": 9.36,
+          "width": 6.1,
+          "asymmetry": 0.0,
+          "yaw": -0.21000000000000002,
+          "cup": 0.315,
+          "lag": 0.4830999999999999,
+          "palette": 3,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "anchor": [
+        47,
+        236
+      ],
+      "tip": [
+        23,
+        267
+      ],
+      "phase": 0.71,
+      "twigWidth": 0.9,
+      "amplitude": 1.03,
+      "curvature": -2.4,
+      "leaves": [
+        {
+          "id": "L02-leaf-01",
+          "at": 0.36,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.34,
+          "length": 8.280000000000001,
+          "width": 6.46,
+          "asymmetry": 0.0,
+          "yaw": -0.07,
+          "cup": 0.22499999999999998,
+          "lag": 0.26439999999999997,
+          "palette": 7,
+          "detail": true
+        },
+        {
+          "id": "L02-leaf-02",
+          "at": 0.40800000000000003,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.4400000000000002,
+          "length": 9.0,
+          "width": 7.539999999999999,
+          "asymmetry": 0.12,
+          "yaw": 0.0,
+          "cup": 0.27,
+          "lag": 0.312,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "L02-leaf-03",
+          "at": 0.442,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.26,
+          "length": 9.72,
+          "width": 6.1,
+          "asymmetry": -0.12,
+          "yaw": 0.07,
+          "cup": 0.315,
+          "lag": 0.3625,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "L02-leaf-04",
+          "at": 0.63,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.23,
+          "length": 7.5600000000000005,
+          "width": 7.18,
+          "asymmetry": 0.0,
+          "yaw": 0.14,
+          "cup": 0.18,
+          "lag": 0.3427,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "L02-leaf-05",
+          "at": 0.678,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.3199999999999998,
+          "length": 8.280000000000001,
+          "width": 8.26,
+          "asymmetry": 0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.22499999999999998,
+          "lag": 0.3903,
+          "palette": 8,
+          "detail": false
+        },
+        {
+          "id": "L02-leaf-06",
+          "at": 0.822,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.21,
+          "length": 9.0,
+          "width": 6.819999999999999,
+          "asymmetry": -0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.27,
+          "lag": 0.47269999999999995,
+          "palette": 7,
+          "detail": true
+        },
+        {
+          "id": "L02-leaf-07",
+          "at": 0.89,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.55,
+          "length": 9.72,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.0,
+          "yaw": -0.14,
+          "cup": 0.315,
+          "lag": 0.4181,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "L02-leaf-08",
+          "at": 0.998,
+          "side": 0,
+          "arm": 0,
+          "angle": -0.020000000000000018,
+          "length": 7.5600000000000005,
+          "width": 6.46,
+          "asymmetry": 0.12,
+          "yaw": -0.07,
+          "cup": 0.18,
+          "lag": 0.4830999999999999,
+          "palette": 0,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "anchor": [
+        85,
+        221
+      ],
+      "tip": [
+        49,
+        191
+      ],
+      "phase": 0.43,
+      "twigWidth": 0.9,
+      "amplitude": 1.1400000000000001,
+      "curvature": 3.4,
+      "leaves": [
+        {
+          "id": "L03-leaf-01",
+          "at": 0.368,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.27,
+          "length": 9.36,
+          "width": 6.819999999999999,
+          "asymmetry": 0.12,
+          "yaw": 0.07,
+          "cup": 0.27,
+          "lag": 0.26439999999999997,
+          "palette": 2,
+          "detail": true
+        },
+        {
+          "id": "L03-leaf-02",
+          "at": 0.392,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.5100000000000002,
+          "length": 7.2,
+          "width": 7.8999999999999995,
+          "asymmetry": -0.12,
+          "yaw": 0.14,
+          "cup": 0.315,
+          "lag": 0.312,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "L03-leaf-03",
+          "at": 0.45,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.19,
+          "length": 7.92,
+          "width": 6.46,
+          "asymmetry": 0.0,
+          "yaw": 0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.3625,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "L03-leaf-04",
+          "at": 0.638,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.3,
+          "length": 8.64,
+          "width": 7.539999999999999,
+          "asymmetry": 0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.22499999999999998,
+          "lag": 0.3427,
+          "palette": 8,
+          "detail": false
+        },
+        {
+          "id": "L03-leaf-05",
+          "at": 0.662,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.6,
+          "length": 9.36,
+          "width": 6.1,
+          "asymmetry": -0.12,
+          "yaw": -0.14,
+          "cup": 0.27,
+          "lag": 0.3903,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "L03-leaf-06",
+          "at": 0.83,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.14,
+          "length": 7.2,
+          "width": 7.18,
+          "asymmetry": 0.0,
+          "yaw": -0.07,
+          "cup": 0.315,
+          "lag": 0.47269999999999995,
+          "palette": 3,
+          "detail": true
+        },
+        {
+          "id": "L03-leaf-07",
+          "at": 0.898,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.62,
+          "length": 7.92,
+          "width": 8.26,
+          "asymmetry": 0.12,
+          "yaw": 0.0,
+          "cup": 0.18,
+          "lag": 0.4181,
+          "palette": 0,
+          "detail": false
+        },
+        {
+          "id": "L03-leaf-08",
+          "at": 0.982,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.04999999999999999,
+          "length": 8.64,
+          "width": 6.819999999999999,
+          "asymmetry": -0.12,
+          "yaw": 0.07,
+          "cup": 0.22499999999999998,
+          "lag": 0.4830999999999999,
+          "palette": 7,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "anchor": [
+        85,
+        221
+      ],
+      "tip": [
+        82,
+        181
+      ],
+      "phase": 1.03,
+      "twigWidth": 0.9,
+      "amplitude": 1.25,
+      "curvature": -1.4,
+      "leaves": [
+        {
+          "id": "L04-leaf-01",
+          "at": 0.352,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.2,
+          "length": 7.5600000000000005,
+          "width": 7.18,
+          "asymmetry": -0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.315,
+          "lag": 0.26439999999999997,
+          "palette": 3,
+          "detail": true
+        },
+        {
+          "id": "L04-leaf-02",
+          "at": 0.4,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.23,
+          "length": 8.280000000000001,
+          "width": 8.26,
+          "asymmetry": 0.0,
+          "yaw": -0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.312,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "L04-leaf-03",
+          "at": 0.458,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.12,
+          "length": 9.0,
+          "width": 6.819999999999999,
+          "asymmetry": 0.12,
+          "yaw": -0.14,
+          "cup": 0.22499999999999998,
+          "lag": 0.3625,
+          "palette": 8,
+          "detail": false
+        },
+        {
+          "id": "L04-leaf-04",
+          "at": 0.622,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.37,
+          "length": 9.72,
+          "width": 7.8999999999999995,
+          "asymmetry": -0.12,
+          "yaw": -0.07,
+          "cup": 0.27,
+          "lag": 0.3427,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "L04-leaf-05",
+          "at": 0.67,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.53,
+          "length": 7.5600000000000005,
+          "width": 6.46,
+          "asymmetry": 0.0,
+          "yaw": 0.0,
+          "cup": 0.315,
+          "lag": 0.3903,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "L04-leaf-06",
+          "at": 0.838,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.0699999999999998,
+          "length": 8.280000000000001,
+          "width": 7.539999999999999,
+          "asymmetry": 0.12,
+          "yaw": 0.07,
+          "cup": 0.18,
+          "lag": 0.47269999999999995,
+          "palette": 0,
+          "detail": true
+        },
+        {
+          "id": "L04-leaf-07",
+          "at": 0.882,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.3399999999999999,
+          "length": 9.0,
+          "width": 6.1,
+          "asymmetry": -0.12,
+          "yaw": 0.14,
+          "cup": 0.22499999999999998,
+          "lag": 0.4181,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "L04-leaf-08",
+          "at": 0.99,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.12,
+          "length": 9.72,
+          "width": 7.18,
+          "asymmetry": 0.0,
+          "yaw": 0.21000000000000002,
+          "cup": 0.27,
+          "lag": 0.4830999999999999,
+          "palette": 2,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "anchor": [
+        119,
+        201
+      ],
+      "tip": [
+        126,
+        160
+      ],
+      "phase": 0.19,
+      "twigWidth": 0.9,
+      "amplitude": 0.92,
+      "curvature": 2.4,
+      "leaves": [
+        {
+          "id": "L05-leaf-01",
+          "at": 0.36,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.13,
+          "length": 8.64,
+          "width": 7.539999999999999,
+          "asymmetry": 0.0,
+          "yaw": -0.14,
+          "cup": 0.18,
+          "lag": 0.26439999999999997,
+          "palette": 1,
+          "detail": true
+        },
+        {
+          "id": "L05-leaf-02",
+          "at": 0.40800000000000003,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.3,
+          "length": 9.36,
+          "width": 6.1,
+          "asymmetry": 0.12,
+          "yaw": -0.07,
+          "cup": 0.22499999999999998,
+          "lag": 0.312,
+          "palette": 8,
+          "detail": false
+        },
+        {
+          "id": "L05-leaf-03",
+          "at": 0.442,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.04999999999999999,
+          "length": 7.2,
+          "width": 7.18,
+          "asymmetry": -0.12,
+          "yaw": 0.0,
+          "cup": 0.27,
+          "lag": 0.3625,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "L05-leaf-04",
+          "at": 0.63,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.0899999999999999,
+          "length": 7.92,
+          "width": 8.26,
+          "asymmetry": 0.0,
+          "yaw": 0.07,
+          "cup": 0.315,
+          "lag": 0.3427,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "L05-leaf-05",
+          "at": 0.678,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.46,
+          "length": 8.64,
+          "width": 6.819999999999999,
+          "asymmetry": 0.12,
+          "yaw": 0.14,
+          "cup": 0.18,
+          "lag": 0.3903,
+          "palette": 0,
+          "detail": false
+        },
+        {
+          "id": "L05-leaf-06",
+          "at": 0.822,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -0.9999999999999999,
+          "length": 9.36,
+          "width": 7.8999999999999995,
+          "asymmetry": -0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.22499999999999998,
+          "lag": 0.47269999999999995,
+          "palette": 7,
+          "detail": true
+        },
+        {
+          "id": "L05-leaf-07",
+          "at": 0.89,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.41,
+          "length": 7.2,
+          "width": 6.46,
+          "asymmetry": 0.0,
+          "yaw": -0.21000000000000002,
+          "cup": 0.27,
+          "lag": 0.4181,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "L05-leaf-08",
+          "at": 0.998,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.19,
+          "length": 7.92,
+          "width": 7.539999999999999,
+          "asymmetry": 0.12,
+          "yaw": -0.14,
+          "cup": 0.315,
+          "lag": 0.4830999999999999,
+          "palette": 3,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "R01",
+      "anchor": [
+        489,
+        116
+      ],
+      "tip": [
+        476,
+        81
+      ],
+      "phase": 0.68,
+      "twigWidth": 0.9,
+      "amplitude": 1.03,
+      "curvature": -3.4,
+      "leaves": [
+        {
+          "id": "R01-leaf-01",
+          "at": 0.368,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.4100000000000001,
+          "length": 9.72,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.12,
+          "yaw": 0.0,
+          "cup": 0.22499999999999998,
+          "lag": 0.26439999999999997,
+          "palette": 8,
+          "detail": true
+        },
+        {
+          "id": "R01-leaf-02",
+          "at": 0.392,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.37,
+          "length": 7.5600000000000005,
+          "width": 6.46,
+          "asymmetry": -0.12,
+          "yaw": 0.07,
+          "cup": 0.27,
+          "lag": 0.312,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R01-leaf-03",
+          "at": 0.45,
+          "side": 0,
+          "arm": 0.6,
+          "angle": 0.020000000000000018,
+          "length": 8.280000000000001,
+          "width": 7.539999999999999,
+          "asymmetry": 0.0,
+          "yaw": 0.14,
+          "cup": 0.315,
+          "lag": 0.3625,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R01-leaf-04",
+          "at": 0.638,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.16,
+          "length": 9.0,
+          "width": 6.1,
+          "asymmetry": 0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.3427,
+          "palette": 0,
+          "detail": false
+        },
+        {
+          "id": "R01-leaf-05",
+          "at": 0.662,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.39,
+          "length": 9.72,
+          "width": 7.18,
+          "asymmetry": -0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.22499999999999998,
+          "lag": 0.3903,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R01-leaf-06",
+          "at": 0.83,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.2799999999999998,
+          "length": 7.5600000000000005,
+          "width": 8.26,
+          "asymmetry": 0.0,
+          "yaw": -0.14,
+          "cup": 0.27,
+          "lag": 0.47269999999999995,
+          "palette": 2,
+          "detail": true
+        },
+        {
+          "id": "R01-leaf-07",
+          "at": 0.898,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.48,
+          "length": 8.280000000000001,
+          "width": 6.819999999999999,
+          "asymmetry": 0.12,
+          "yaw": -0.07,
+          "cup": 0.315,
+          "lag": 0.4181,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R01-leaf-08",
+          "at": 0.982,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.26,
+          "length": 9.0,
+          "width": 7.8999999999999995,
+          "asymmetry": -0.12,
+          "yaw": 0.0,
+          "cup": 0.18,
+          "lag": 0.4830999999999999,
+          "palette": 1,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "anchor": [
+        489,
+        116
+      ],
+      "tip": [
+        525,
+        94
+      ],
+      "phase": 0.91,
+      "twigWidth": 0.9,
+      "amplitude": 1.1400000000000001,
+      "curvature": 1.4,
+      "leaves": [
+        {
+          "id": "R02-leaf-01",
+          "at": 0.352,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.34,
+          "length": 7.92,
+          "width": 8.26,
+          "asymmetry": -0.12,
+          "yaw": 0.14,
+          "cup": 0.27,
+          "lag": 0.26439999999999997,
+          "palette": 7,
+          "detail": true
+        },
+        {
+          "id": "R02-leaf-02",
+          "at": 0.4,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.4400000000000002,
+          "length": 8.64,
+          "width": 6.819999999999999,
+          "asymmetry": 0.0,
+          "yaw": 0.21000000000000002,
+          "cup": 0.315,
+          "lag": 0.312,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R02-leaf-03",
+          "at": 0.458,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.26,
+          "length": 9.36,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.3625,
+          "palette": 0,
+          "detail": false
+        },
+        {
+          "id": "R02-leaf-04",
+          "at": 0.622,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.23,
+          "length": 7.2,
+          "width": 6.46,
+          "asymmetry": -0.12,
+          "yaw": -0.14,
+          "cup": 0.22499999999999998,
+          "lag": 0.3427,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R02-leaf-05",
+          "at": 0.67,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.3199999999999998,
+          "length": 7.92,
+          "width": 7.539999999999999,
+          "asymmetry": 0.0,
+          "yaw": -0.07,
+          "cup": 0.27,
+          "lag": 0.3903,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "R02-leaf-06",
+          "at": 0.838,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.21,
+          "length": 8.64,
+          "width": 6.1,
+          "asymmetry": 0.12,
+          "yaw": 0.0,
+          "cup": 0.315,
+          "lag": 0.47269999999999995,
+          "palette": 3,
+          "detail": true
+        },
+        {
+          "id": "R02-leaf-07",
+          "at": 0.882,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.55,
+          "length": 9.36,
+          "width": 7.18,
+          "asymmetry": -0.12,
+          "yaw": 0.07,
+          "cup": 0.18,
+          "lag": 0.4181,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "R02-leaf-08",
+          "at": 0.99,
+          "side": 0,
+          "arm": 0,
+          "angle": -0.020000000000000018,
+          "length": 7.2,
+          "width": 8.26,
+          "asymmetry": 0.0,
+          "yaw": 0.14,
+          "cup": 0.22499999999999998,
+          "lag": 0.4830999999999999,
+          "palette": 8,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "anchor": [
+        500,
+        163
+      ],
+      "tip": [
+        472,
+        140
+      ],
+      "phase": 0.32,
+      "twigWidth": 0.9,
+      "amplitude": 1.25,
+      "curvature": -2.4,
+      "leaves": [
+        {
+          "id": "R03-leaf-01",
+          "at": 0.36,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.27,
+          "length": 9.0,
+          "width": 6.1,
+          "asymmetry": 0.0,
+          "yaw": -0.21000000000000002,
+          "cup": 0.315,
+          "lag": 0.26439999999999997,
+          "palette": 3,
+          "detail": true
+        },
+        {
+          "id": "R03-leaf-02",
+          "at": 0.40800000000000003,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.5100000000000002,
+          "length": 9.72,
+          "width": 7.18,
+          "asymmetry": 0.12,
+          "yaw": -0.14,
+          "cup": 0.18,
+          "lag": 0.312,
+          "palette": 0,
+          "detail": false
+        },
+        {
+          "id": "R03-leaf-03",
+          "at": 0.442,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.19,
+          "length": 7.5600000000000005,
+          "width": 8.26,
+          "asymmetry": -0.12,
+          "yaw": -0.07,
+          "cup": 0.22499999999999998,
+          "lag": 0.3625,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R03-leaf-04",
+          "at": 0.63,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.3,
+          "length": 8.280000000000001,
+          "width": 6.819999999999999,
+          "asymmetry": 0.0,
+          "yaw": 0.0,
+          "cup": 0.27,
+          "lag": 0.3427,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "R03-leaf-05",
+          "at": 0.678,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.6,
+          "length": 9.0,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.12,
+          "yaw": 0.07,
+          "cup": 0.315,
+          "lag": 0.3903,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R03-leaf-06",
+          "at": 0.822,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.14,
+          "length": 9.72,
+          "width": 6.46,
+          "asymmetry": -0.12,
+          "yaw": 0.14,
+          "cup": 0.18,
+          "lag": 0.47269999999999995,
+          "palette": 1,
+          "detail": true
+        },
+        {
+          "id": "R03-leaf-07",
+          "at": 0.89,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.62,
+          "length": 7.5600000000000005,
+          "width": 7.539999999999999,
+          "asymmetry": 0.0,
+          "yaw": 0.21000000000000002,
+          "cup": 0.22499999999999998,
+          "lag": 0.4181,
+          "palette": 8,
+          "detail": false
+        },
+        {
+          "id": "R03-leaf-08",
+          "at": 0.998,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.04999999999999999,
+          "length": 8.280000000000001,
+          "width": 6.1,
+          "asymmetry": 0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.27,
+          "lag": 0.4830999999999999,
+          "palette": 7,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "anchor": [
+        500,
+        163
+      ],
+      "tip": [
+        538,
+        144
+      ],
+      "phase": 0.57,
+      "twigWidth": 0.9,
+      "amplitude": 0.92,
+      "curvature": 3.4,
+      "leaves": [
+        {
+          "id": "R04-leaf-01",
+          "at": 0.368,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.2,
+          "length": 7.2,
+          "width": 6.46,
+          "asymmetry": 0.12,
+          "yaw": -0.07,
+          "cup": 0.18,
+          "lag": 0.26439999999999997,
+          "palette": 0,
+          "detail": true
+        },
+        {
+          "id": "R04-leaf-02",
+          "at": 0.392,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.23,
+          "length": 7.92,
+          "width": 7.539999999999999,
+          "asymmetry": -0.12,
+          "yaw": 0.0,
+          "cup": 0.22499999999999998,
+          "lag": 0.312,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R04-leaf-03",
+          "at": 0.45,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.12,
+          "length": 8.64,
+          "width": 6.1,
+          "asymmetry": 0.0,
+          "yaw": 0.07,
+          "cup": 0.27,
+          "lag": 0.3625,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "R04-leaf-04",
+          "at": 0.638,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.37,
+          "length": 9.36,
+          "width": 7.18,
+          "asymmetry": 0.12,
+          "yaw": 0.14,
+          "cup": 0.315,
+          "lag": 0.3427,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R04-leaf-05",
+          "at": 0.662,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.53,
+          "length": 7.2,
+          "width": 8.26,
+          "asymmetry": -0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.3903,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "R04-leaf-06",
+          "at": 0.83,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.0699999999999998,
+          "length": 7.92,
+          "width": 6.819999999999999,
+          "asymmetry": 0.0,
+          "yaw": -0.21000000000000002,
+          "cup": 0.22499999999999998,
+          "lag": 0.47269999999999995,
+          "palette": 8,
+          "detail": true
+        },
+        {
+          "id": "R04-leaf-07",
+          "at": 0.898,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.3399999999999999,
+          "length": 8.64,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.12,
+          "yaw": -0.14,
+          "cup": 0.27,
+          "lag": 0.4181,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R04-leaf-08",
+          "at": 0.982,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.12,
+          "length": 9.36,
+          "width": 6.46,
+          "asymmetry": -0.12,
+          "yaw": -0.07,
+          "cup": 0.315,
+          "lag": 0.4830999999999999,
+          "palette": 3,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "anchor": [
+        500,
+        163
+      ],
+      "tip": [
+        513,
+        124
+      ],
+      "phase": 1.2,
+      "twigWidth": 0.9,
+      "amplitude": 1.03,
+      "curvature": -1.4,
+      "leaves": [
+        {
+          "id": "R05-leaf-01",
+          "at": 0.352,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.13,
+          "length": 8.280000000000001,
+          "width": 6.819999999999999,
+          "asymmetry": -0.12,
+          "yaw": 0.07,
+          "cup": 0.22499999999999998,
+          "lag": 0.26439999999999997,
+          "palette": 7,
+          "detail": true
+        },
+        {
+          "id": "R05-leaf-02",
+          "at": 0.4,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.3,
+          "length": 9.0,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.0,
+          "yaw": 0.14,
+          "cup": 0.27,
+          "lag": 0.312,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "R05-leaf-03",
+          "at": 0.458,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.04999999999999999,
+          "length": 9.72,
+          "width": 6.46,
+          "asymmetry": 0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.315,
+          "lag": 0.3625,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R05-leaf-04",
+          "at": 0.622,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.0899999999999999,
+          "length": 7.5600000000000005,
+          "width": 7.539999999999999,
+          "asymmetry": -0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.3427,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "R05-leaf-05",
+          "at": 0.67,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.46,
+          "length": 8.280000000000001,
+          "width": 6.1,
+          "asymmetry": 0.0,
+          "yaw": -0.14,
+          "cup": 0.22499999999999998,
+          "lag": 0.3903,
+          "palette": 8,
+          "detail": false
+        },
+        {
+          "id": "R05-leaf-06",
+          "at": 0.838,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -0.9999999999999999,
+          "length": 9.0,
+          "width": 7.18,
+          "asymmetry": 0.12,
+          "yaw": -0.07,
+          "cup": 0.27,
+          "lag": 0.47269999999999995,
+          "palette": 7,
+          "detail": true
+        },
+        {
+          "id": "R05-leaf-07",
+          "at": 0.882,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.41,
+          "length": 9.72,
+          "width": 8.26,
+          "asymmetry": -0.12,
+          "yaw": 0.0,
+          "cup": 0.315,
+          "lag": 0.4181,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R05-leaf-08",
+          "at": 0.99,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.19,
+          "length": 7.5600000000000005,
+          "width": 6.819999999999999,
+          "asymmetry": 0.0,
+          "yaw": 0.07,
+          "cup": 0.18,
+          "lag": 0.4830999999999999,
+          "palette": 0,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "anchor": [
+        539,
+        210
+      ],
+      "tip": [
+        507,
+        184
+      ],
+      "phase": 0.82,
+      "twigWidth": 0.9,
+      "amplitude": 1.1400000000000001,
+      "curvature": 2.4,
+      "leaves": [
+        {
+          "id": "R06-leaf-01",
+          "at": 0.36,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.4100000000000001,
+          "length": 9.36,
+          "width": 7.18,
+          "asymmetry": 0.0,
+          "yaw": 0.21000000000000002,
+          "cup": 0.27,
+          "lag": 0.26439999999999997,
+          "palette": 2,
+          "detail": true
+        },
+        {
+          "id": "R06-leaf-02",
+          "at": 0.40800000000000003,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.37,
+          "length": 7.2,
+          "width": 8.26,
+          "asymmetry": 0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.315,
+          "lag": 0.312,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R06-leaf-03",
+          "at": 0.442,
+          "side": 0,
+          "arm": 0.6,
+          "angle": 0.020000000000000018,
+          "length": 7.92,
+          "width": 6.819999999999999,
+          "asymmetry": -0.12,
+          "yaw": -0.14,
+          "cup": 0.18,
+          "lag": 0.3625,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "R06-leaf-04",
+          "at": 0.63,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.16,
+          "length": 8.64,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.0,
+          "yaw": -0.07,
+          "cup": 0.22499999999999998,
+          "lag": 0.3427,
+          "palette": 8,
+          "detail": false
+        },
+        {
+          "id": "R06-leaf-05",
+          "at": 0.678,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.39,
+          "length": 9.36,
+          "width": 6.46,
+          "asymmetry": 0.12,
+          "yaw": 0.0,
+          "cup": 0.27,
+          "lag": 0.3903,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R06-leaf-06",
+          "at": 0.822,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.2799999999999998,
+          "length": 7.2,
+          "width": 7.539999999999999,
+          "asymmetry": -0.12,
+          "yaw": 0.07,
+          "cup": 0.315,
+          "lag": 0.47269999999999995,
+          "palette": 3,
+          "detail": true
+        },
+        {
+          "id": "R06-leaf-07",
+          "at": 0.89,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.48,
+          "length": 7.92,
+          "width": 6.1,
+          "asymmetry": 0.0,
+          "yaw": 0.14,
+          "cup": 0.18,
+          "lag": 0.4181,
+          "palette": 0,
+          "detail": false
+        },
+        {
+          "id": "R06-leaf-08",
+          "at": 0.998,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.26,
+          "length": 8.64,
+          "width": 7.18,
+          "asymmetry": 0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.22499999999999998,
+          "lag": 0.4830999999999999,
+          "palette": 7,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "anchor": [
+        539,
+        210
+      ],
+      "tip": [
+        557,
+        174
+      ],
+      "phase": 1.09,
+      "twigWidth": 0.9,
+      "amplitude": 1.25,
+      "curvature": -3.4,
+      "leaves": [
+        {
+          "id": "R07-leaf-01",
+          "at": 0.368,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.34,
+          "length": 7.5600000000000005,
+          "width": 7.539999999999999,
+          "asymmetry": 0.12,
+          "yaw": -0.14,
+          "cup": 0.315,
+          "lag": 0.26439999999999997,
+          "palette": 3,
+          "detail": true
+        },
+        {
+          "id": "R07-leaf-02",
+          "at": 0.392,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.4400000000000002,
+          "length": 8.280000000000001,
+          "width": 6.1,
+          "asymmetry": -0.12,
+          "yaw": -0.07,
+          "cup": 0.18,
+          "lag": 0.312,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "R07-leaf-03",
+          "at": 0.45,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.26,
+          "length": 9.0,
+          "width": 7.18,
+          "asymmetry": 0.0,
+          "yaw": 0.0,
+          "cup": 0.22499999999999998,
+          "lag": 0.3625,
+          "palette": 8,
+          "detail": false
+        },
+        {
+          "id": "R07-leaf-04",
+          "at": 0.638,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.23,
+          "length": 9.72,
+          "width": 8.26,
+          "asymmetry": 0.12,
+          "yaw": 0.07,
+          "cup": 0.27,
+          "lag": 0.3427,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R07-leaf-05",
+          "at": 0.662,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.3199999999999998,
+          "length": 7.5600000000000005,
+          "width": 6.819999999999999,
+          "asymmetry": -0.12,
+          "yaw": 0.14,
+          "cup": 0.315,
+          "lag": 0.3903,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R07-leaf-06",
+          "at": 0.83,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.21,
+          "length": 8.280000000000001,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.0,
+          "yaw": 0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.47269999999999995,
+          "palette": 0,
+          "detail": true
+        },
+        {
+          "id": "R07-leaf-07",
+          "at": 0.898,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.55,
+          "length": 9.0,
+          "width": 6.46,
+          "asymmetry": 0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.22499999999999998,
+          "lag": 0.4181,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R07-leaf-08",
+          "at": 0.982,
+          "side": 0,
+          "arm": 0,
+          "angle": -0.020000000000000018,
+          "length": 9.72,
+          "width": 7.539999999999999,
+          "asymmetry": -0.12,
+          "yaw": -0.14,
+          "cup": 0.27,
+          "lag": 0.4830999999999999,
+          "palette": 2,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "anchor": [
+        539,
+        210
+      ],
+      "tip": [
+        577,
+        207
+      ],
+      "phase": 0.41,
+      "twigWidth": 0.9,
+      "amplitude": 0.92,
+      "curvature": 1.4,
+      "leaves": [
+        {
+          "id": "R08-leaf-01",
+          "at": 0.352,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.27,
+          "length": 8.64,
+          "width": 7.8999999999999995,
+          "asymmetry": -0.12,
+          "yaw": 0.0,
+          "cup": 0.18,
+          "lag": 0.26439999999999997,
+          "palette": 1,
+          "detail": true
+        },
+        {
+          "id": "R08-leaf-02",
+          "at": 0.4,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.5100000000000002,
+          "length": 9.36,
+          "width": 6.46,
+          "asymmetry": 0.0,
+          "yaw": 0.07,
+          "cup": 0.22499999999999998,
+          "lag": 0.312,
+          "palette": 8,
+          "detail": false
+        },
+        {
+          "id": "R08-leaf-03",
+          "at": 0.458,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.19,
+          "length": 7.2,
+          "width": 7.539999999999999,
+          "asymmetry": 0.12,
+          "yaw": 0.14,
+          "cup": 0.27,
+          "lag": 0.3625,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R08-leaf-04",
+          "at": 0.622,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.3,
+          "length": 7.92,
+          "width": 6.1,
+          "asymmetry": -0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.315,
+          "lag": 0.3427,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R08-leaf-05",
+          "at": 0.67,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.6,
+          "length": 8.64,
+          "width": 7.18,
+          "asymmetry": 0.0,
+          "yaw": -0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.3903,
+          "palette": 0,
+          "detail": false
+        },
+        {
+          "id": "R08-leaf-06",
+          "at": 0.838,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.14,
+          "length": 9.36,
+          "width": 8.26,
+          "asymmetry": 0.12,
+          "yaw": -0.14,
+          "cup": 0.22499999999999998,
+          "lag": 0.47269999999999995,
+          "palette": 7,
+          "detail": true
+        },
+        {
+          "id": "R08-leaf-07",
+          "at": 0.882,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.62,
+          "length": 7.2,
+          "width": 6.819999999999999,
+          "asymmetry": -0.12,
+          "yaw": -0.07,
+          "cup": 0.27,
+          "lag": 0.4181,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "R08-leaf-08",
+          "at": 0.99,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.04999999999999999,
+          "length": 7.92,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.0,
+          "yaw": 0.0,
+          "cup": 0.315,
+          "lag": 0.4830999999999999,
+          "palette": 3,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "anchor": [
+        566,
+        233
+      ],
+      "tip": [
+        538,
+        216
+      ],
+      "phase": 1.31,
+      "twigWidth": 0.9,
+      "amplitude": 1.03,
+      "curvature": -2.4,
+      "leaves": [
+        {
+          "id": "R09-leaf-01",
+          "at": 0.36,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.2,
+          "length": 9.72,
+          "width": 8.26,
+          "asymmetry": 0.0,
+          "yaw": 0.14,
+          "cup": 0.22499999999999998,
+          "lag": 0.26439999999999997,
+          "palette": 8,
+          "detail": true
+        },
+        {
+          "id": "R09-leaf-02",
+          "at": 0.40800000000000003,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.23,
+          "length": 7.5600000000000005,
+          "width": 6.819999999999999,
+          "asymmetry": 0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.27,
+          "lag": 0.312,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R09-leaf-03",
+          "at": 0.442,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.12,
+          "length": 8.280000000000001,
+          "width": 7.8999999999999995,
+          "asymmetry": -0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.315,
+          "lag": 0.3625,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R09-leaf-04",
+          "at": 0.63,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.37,
+          "length": 9.0,
+          "width": 6.46,
+          "asymmetry": 0.0,
+          "yaw": -0.14,
+          "cup": 0.18,
+          "lag": 0.3427,
+          "palette": 0,
+          "detail": false
+        },
+        {
+          "id": "R09-leaf-05",
+          "at": 0.678,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.53,
+          "length": 9.72,
+          "width": 7.539999999999999,
+          "asymmetry": 0.12,
+          "yaw": -0.07,
+          "cup": 0.22499999999999998,
+          "lag": 0.3903,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R09-leaf-06",
+          "at": 0.822,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.0699999999999998,
+          "length": 7.5600000000000005,
+          "width": 6.1,
+          "asymmetry": -0.12,
+          "yaw": 0.0,
+          "cup": 0.27,
+          "lag": 0.47269999999999995,
+          "palette": 2,
+          "detail": true
+        },
+        {
+          "id": "R09-leaf-07",
+          "at": 0.89,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.3399999999999999,
+          "length": 8.280000000000001,
+          "width": 7.18,
+          "asymmetry": 0.0,
+          "yaw": 0.07,
+          "cup": 0.315,
+          "lag": 0.4181,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R09-leaf-08",
+          "at": 0.998,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.12,
+          "length": 9.0,
+          "width": 8.26,
+          "asymmetry": 0.12,
+          "yaw": 0.14,
+          "cup": 0.18,
+          "lag": 0.4830999999999999,
+          "palette": 1,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "anchor": [
+        566,
+        233
+      ],
+      "tip": [
+        593,
+        202
+      ],
+      "phase": 0.17,
+      "twigWidth": 0.9,
+      "amplitude": 1.1400000000000001,
+      "curvature": 3.4,
+      "leaves": [
+        {
+          "id": "R10-leaf-01",
+          "at": 0.368,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.13,
+          "length": 7.92,
+          "width": 6.1,
+          "asymmetry": 0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.27,
+          "lag": 0.26439999999999997,
+          "palette": 7,
+          "detail": true
+        },
+        {
+          "id": "R10-leaf-02",
+          "at": 0.392,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.3,
+          "length": 8.64,
+          "width": 7.18,
+          "asymmetry": -0.12,
+          "yaw": -0.14,
+          "cup": 0.315,
+          "lag": 0.312,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R10-leaf-03",
+          "at": 0.45,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.04999999999999999,
+          "length": 9.36,
+          "width": 8.26,
+          "asymmetry": 0.0,
+          "yaw": -0.07,
+          "cup": 0.18,
+          "lag": 0.3625,
+          "palette": 0,
+          "detail": false
+        },
+        {
+          "id": "R10-leaf-04",
+          "at": 0.638,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.0899999999999999,
+          "length": 7.2,
+          "width": 6.819999999999999,
+          "asymmetry": 0.12,
+          "yaw": 0.0,
+          "cup": 0.22499999999999998,
+          "lag": 0.3427,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R10-leaf-05",
+          "at": 0.662,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.46,
+          "length": 7.92,
+          "width": 7.8999999999999995,
+          "asymmetry": -0.12,
+          "yaw": 0.07,
+          "cup": 0.27,
+          "lag": 0.3903,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "R10-leaf-06",
+          "at": 0.83,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -0.9999999999999999,
+          "length": 8.64,
+          "width": 6.46,
+          "asymmetry": 0.0,
+          "yaw": 0.14,
+          "cup": 0.315,
+          "lag": 0.47269999999999995,
+          "palette": 3,
+          "detail": true
+        },
+        {
+          "id": "R10-leaf-07",
+          "at": 0.898,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.41,
+          "length": 9.36,
+          "width": 7.539999999999999,
+          "asymmetry": 0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.4181,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "R10-leaf-08",
+          "at": 0.982,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.19,
+          "length": 7.2,
+          "width": 6.1,
+          "asymmetry": -0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.22499999999999998,
+          "lag": 0.4830999999999999,
+          "palette": 8,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "anchor": [
+        566,
+        233
+      ],
+      "tip": [
+        605,
+        245
+      ],
+      "phase": 0.99,
+      "twigWidth": 0.9,
+      "amplitude": 1.25,
+      "curvature": -1.4,
+      "leaves": [
+        {
+          "id": "R11-leaf-01",
+          "at": 0.352,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.4100000000000001,
+          "length": 9.0,
+          "width": 6.46,
+          "asymmetry": -0.12,
+          "yaw": -0.07,
+          "cup": 0.315,
+          "lag": 0.26439999999999997,
+          "palette": 3,
+          "detail": true
+        },
+        {
+          "id": "R11-leaf-02",
+          "at": 0.4,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.37,
+          "length": 9.72,
+          "width": 7.539999999999999,
+          "asymmetry": 0.0,
+          "yaw": 0.0,
+          "cup": 0.18,
+          "lag": 0.312,
+          "palette": 0,
+          "detail": false
+        },
+        {
+          "id": "R11-leaf-03",
+          "at": 0.458,
+          "side": 0,
+          "arm": 0.6,
+          "angle": 0.020000000000000018,
+          "length": 7.5600000000000005,
+          "width": 6.1,
+          "asymmetry": 0.12,
+          "yaw": 0.07,
+          "cup": 0.22499999999999998,
+          "lag": 0.3625,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "R11-leaf-04",
+          "at": 0.622,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.16,
+          "length": 8.280000000000001,
+          "width": 7.18,
+          "asymmetry": -0.12,
+          "yaw": 0.14,
+          "cup": 0.27,
+          "lag": 0.3427,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "R11-leaf-05",
+          "at": 0.67,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.39,
+          "length": 9.0,
+          "width": 8.26,
+          "asymmetry": 0.0,
+          "yaw": 0.21000000000000002,
+          "cup": 0.315,
+          "lag": 0.3903,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "R11-leaf-06",
+          "at": 0.838,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.2799999999999998,
+          "length": 9.72,
+          "width": 6.819999999999999,
+          "asymmetry": 0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.47269999999999995,
+          "palette": 1,
+          "detail": true
+        },
+        {
+          "id": "R11-leaf-07",
+          "at": 0.882,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.48,
+          "length": 7.5600000000000005,
+          "width": 7.8999999999999995,
+          "asymmetry": -0.12,
+          "yaw": -0.14,
+          "cup": 0.22499999999999998,
+          "lag": 0.4181,
+          "palette": 8,
+          "detail": false
+        },
+        {
+          "id": "R11-leaf-08",
+          "at": 0.99,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.26,
+          "length": 8.280000000000001,
+          "width": 6.46,
+          "asymmetry": 0.0,
+          "yaw": -0.07,
+          "cup": 0.27,
+          "lag": 0.4830999999999999,
+          "palette": 7,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "U01",
+      "anchor": [
+        423,
+        109
+      ],
+      "tip": [
+        388,
+        91
+      ],
+      "phase": 0.49,
+      "twigWidth": 0.9,
+      "amplitude": 0.92,
+      "curvature": 2.4,
+      "leaves": [
+        {
+          "id": "U01-leaf-01",
+          "at": 0.36,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.34,
+          "length": 7.2,
+          "width": 6.819999999999999,
+          "asymmetry": 0.0,
+          "yaw": 0.07,
+          "cup": 0.18,
+          "lag": 0.26439999999999997,
+          "palette": 0,
+          "detail": true
+        },
+        {
+          "id": "U01-leaf-02",
+          "at": 0.40800000000000003,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.4400000000000002,
+          "length": 7.92,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.12,
+          "yaw": 0.14,
+          "cup": 0.22499999999999998,
+          "lag": 0.312,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "U01-leaf-03",
+          "at": 0.442,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.26,
+          "length": 8.64,
+          "width": 6.46,
+          "asymmetry": -0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.27,
+          "lag": 0.3625,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "U01-leaf-04",
+          "at": 0.63,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.23,
+          "length": 9.36,
+          "width": 7.539999999999999,
+          "asymmetry": 0.0,
+          "yaw": -0.21000000000000002,
+          "cup": 0.315,
+          "lag": 0.3427,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "U01-leaf-05",
+          "at": 0.678,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.3199999999999998,
+          "length": 7.2,
+          "width": 6.1,
+          "asymmetry": 0.12,
+          "yaw": -0.14,
+          "cup": 0.18,
+          "lag": 0.3903,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "U01-leaf-06",
+          "at": 0.822,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.21,
+          "length": 7.92,
+          "width": 7.18,
+          "asymmetry": -0.12,
+          "yaw": -0.07,
+          "cup": 0.22499999999999998,
+          "lag": 0.47269999999999995,
+          "palette": 8,
+          "detail": true
+        },
+        {
+          "id": "U01-leaf-07",
+          "at": 0.89,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.55,
+          "length": 8.64,
+          "width": 8.26,
+          "asymmetry": 0.0,
+          "yaw": 0.0,
+          "cup": 0.27,
+          "lag": 0.4181,
+          "palette": 7,
+          "detail": false
+        },
+        {
+          "id": "U01-leaf-08",
+          "at": 0.998,
+          "side": 0,
+          "arm": 0,
+          "angle": -0.020000000000000018,
+          "length": 9.36,
+          "width": 6.819999999999999,
+          "asymmetry": 0.12,
+          "yaw": 0.07,
+          "cup": 0.315,
+          "lag": 0.4830999999999999,
+          "palette": 3,
+          "detail": false
+        }
+      ]
+    },
+    {
+      "id": "U02",
+      "anchor": [
+        423,
+        109
+      ],
+      "tip": [
+        406,
+        141
+      ],
+      "phase": 1.13,
+      "twigWidth": 0.9,
+      "amplitude": 1.03,
+      "curvature": -3.4,
+      "leaves": [
+        {
+          "id": "U02-leaf-01",
+          "at": 0.368,
+          "side": -1,
+          "arm": 0.9,
+          "angle": -1.27,
+          "length": 8.280000000000001,
+          "width": 7.18,
+          "asymmetry": 0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.22499999999999998,
+          "lag": 0.26439999999999997,
+          "palette": 7,
+          "detail": true
+        },
+        {
+          "id": "U02-leaf-02",
+          "at": 0.392,
+          "side": 1,
+          "arm": 1.3,
+          "angle": 1.5100000000000002,
+          "length": 9.0,
+          "width": 8.26,
+          "asymmetry": -0.12,
+          "yaw": -0.21000000000000002,
+          "cup": 0.27,
+          "lag": 0.312,
+          "palette": 2,
+          "detail": false
+        },
+        {
+          "id": "U02-leaf-03",
+          "at": 0.45,
+          "side": 0,
+          "arm": 0.6,
+          "angle": -0.19,
+          "length": 9.72,
+          "width": 6.819999999999999,
+          "asymmetry": 0.0,
+          "yaw": -0.14,
+          "cup": 0.315,
+          "lag": 0.3625,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "U02-leaf-04",
+          "at": 0.638,
+          "side": 1,
+          "arm": 1.2,
+          "angle": 1.3,
+          "length": 7.5600000000000005,
+          "width": 7.8999999999999995,
+          "asymmetry": 0.12,
+          "yaw": -0.07,
+          "cup": 0.18,
+          "lag": 0.3427,
+          "palette": 1,
+          "detail": false
+        },
+        {
+          "id": "U02-leaf-05",
+          "at": 0.662,
+          "side": -1,
+          "arm": 1.7,
+          "angle": -1.6,
+          "length": 8.280000000000001,
+          "width": 6.46,
+          "asymmetry": -0.12,
+          "yaw": 0.0,
+          "cup": 0.22499999999999998,
+          "lag": 0.3903,
+          "palette": 8,
+          "detail": false
+        },
+        {
+          "id": "U02-leaf-06",
+          "at": 0.83,
+          "side": -1,
+          "arm": 1.0,
+          "angle": -1.14,
+          "length": 9.0,
+          "width": 7.539999999999999,
+          "asymmetry": 0.0,
+          "yaw": 0.07,
+          "cup": 0.27,
+          "lag": 0.47269999999999995,
+          "palette": 7,
+          "detail": true
+        },
+        {
+          "id": "U02-leaf-07",
+          "at": 0.898,
+          "side": 1,
+          "arm": 1.4,
+          "angle": 1.62,
+          "length": 9.72,
+          "width": 6.1,
+          "asymmetry": 0.12,
+          "yaw": 0.14,
+          "cup": 0.315,
+          "lag": 0.4181,
+          "palette": 3,
+          "detail": false
+        },
+        {
+          "id": "U02-leaf-08",
+          "at": 0.982,
+          "side": 0,
+          "arm": 0,
+          "angle": 0.04999999999999999,
+          "length": 7.5600000000000005,
+          "width": 7.18,
+          "asymmetry": -0.12,
+          "yaw": 0.21000000000000002,
+          "cup": 0.18,
+          "lag": 0.4830999999999999,
+          "palette": 0,
+          "detail": false
+        }
+      ]
+    }
+  ]
+}

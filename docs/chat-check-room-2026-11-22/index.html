@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:,">
+  <title>Room foliage review · November 22, 2026</title>
+  <style>
+    :root{font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#303b33;background:#f3f0e6;--line:#d3d6c5;--green:#355847;--paper:#fcfbf5}
+    *{box-sizing:border-box}body{margin:0}main{max-width:1392px;margin:auto;padding:38px 24px 64px}a{color:#315743;text-underline-offset:.17em}h1,h2,p{margin:0}h1{font-size:clamp(29px,4vw,44px);line-height:1.12;letter-spacing:-.04em;font-weight:680}h2{font-size:19px;letter-spacing:-.02em}.eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:#68705f;margin-bottom:10px}.intro{max-width:850px;margin-top:16px;color:#56604f}.scope{margin-top:22px;padding:14px 17px;border:1px solid var(--line);border-left:4px solid #78866a;border-radius:5px;background:#e9edde;max-width:1080px}.scope strong{display:block}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:28px 0 18px}button{font:inherit;min-height:44px;padding:8px 18px;border:1px solid var(--green);border-radius:6px;background:var(--green);color:white;cursor:pointer}button:disabled{opacity:.5;cursor:wait}label{display:flex;align-items:center;gap:9px;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper)}input{width:18px;height:18px;accent-color:var(--green)}:focus-visible{outline:3px solid #b66c28;outline-offset:3px}output,.technical{font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#626c5c}output{margin-left:auto}.comparisons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}figure{margin:0;padding:12px;background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden}figcaption{margin-bottom:10px;font-size:14px;font-weight:620}canvas{display:block;width:100%;max-width:628px;margin:auto;height:auto;image-rendering:pixelated;background:#d3d2b8}.canvas-scroll{width:100%;overflow:auto}figure .technical{margin-top:8px}.live-root .master-background{display:none}.metadata{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;padding:13px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.metadata span{display:block;font-size:13px}.metadata b{font-weight:650}section{margin-top:32px}.reading{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:15px}.reading article{padding:18px;border:1px solid var(--line);border-radius:8px;background:var(--paper)}.reading p{margin-top:7px;font-size:14px;color:#56604f}.reading ul{padding-left:19px;margin:10px 0 0}.reading li{margin:5px 0;font-size:14px}.fine{margin-top:12px;font-size:13px;color:#626c5c}details{margin-top:18px;border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:15px}summary{font-weight:620;cursor:pointer}details img{display:block;width:100%;height:auto;image-rendering:pixelated;margin-top:14px}.error{color:#9b371f}.evidence-list{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:12px}.evidence-list a{font-size:14px}.source-links{margin-top:12px;display:flex;gap:18px;flex-wrap:wrap}footer{margin-top:35px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:#626c5c}@media(max-width:900px){.comparisons{grid-template-columns:1fr}.comparisons figure{max-width:654px;width:100%;margin:auto}}@media(max-width:700px){main{padding:24px 14px 40px}output{margin-left:0;flex-basis:100%}.toolbar{gap:8px}figure{padding:8px}.scope{font-size:14px}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Bobby Zhang · review packet · November 22, 2026</p>
+    <h1>Room foliage, at drawing scale.</h1>
+    <p class="intro">Compare the approved window artwork with the current native animation. Look for attached roots, believable bending and turning, quiet intervals, coherent leaf groups, and a clean loop.</p>
+    <div class="scope"><strong>This is a scoped review harness.</strong>It uses exact copies of the current exported wind player and artwork. The main application checkout is an earlier baseline; this packet does not claim that its Home page reproduces every feature in the current local Room. The integration excerpts and final evidence describe that local context.</div>
+  </header>
+  <div class="toolbar" aria-label="Review playback controls">
+    <button type="button" id="pause" aria-pressed="false" disabled>Pause animation</button>
+    <label><input type="checkbox" id="reduced"> Simulate reduced motion</label>
+    <output id="status" aria-live="off">Loading native artwork…</output>
+  </div>
+  <div class="comparisons">
+    <figure>
+      <figcaption>Approved source · unchanged window crop</figcaption>
+      <div class="canvas-scroll"><canvas id="canonical" width="628" height="304" aria-label="Approved still window artwork"></canvas></div>
+      <p class="technical">Source crop [350, 0, 628, 304] · original pixels</p>
+    </figure>
+    <figure>
+      <figcaption>Current candidate · native canvas</figcaption>
+      <div class="live-root" id="live">
+        <div class="master-background"><img id="source" src="./source/assets/room/master/studio-environment-v2.webp" width="1672" height="941" alt=""></div>
+        <div class="canvas-scroll"><canvas data-window-wind width="628" height="304" aria-label="Current window foliage animation"></canvas></div>
+      </div>
+      <p class="technical">628 × 304 drawing pixels · exact opaque atlas cells</p>
+    </figure>
+  </div>
+  <div class="metadata" id="metadata"><span>Reading actual player metadata…</span></div>
+  <p class="fine">Both canvases retain their native backing resolution and scale to fit narrow screens. Browser interpolation is disabled. These controls affect this review page only. A system reduced-motion preference remains respected.</p>
+  <section>
+    <h2>Review focus</h2>
+    <div class="reading">
+      <article><h2>Follow one leaf</h2><p>Trace its attachment, contour, overlap and visible planes across the bend. The same leaf should remain identifiable as its tip follows the twig.</p></article>
+      <article><h2>Read the whole group</h2><p>Judge the gust at normal speed. Neighboring sprays should react to a shared cause, with restraint and a quieter interval between passes.</p></article>
+      <article><h2>Keep the room stable</h2><p>The deeper canonical canopy and substantial supports stay fixed. Check window joins, revealed gaps, indoor occlusion and the last-to-first transition.</p></article>
+    </div>
+  </section>
+  <section>
+    <h2>Source and evidence</h2>
+    <div class="source-links">
+      <a href="README.md">Packet scope and checks</a>
+      <a href="manifest.json">Exact source manifest</a>
+      <a href="integration-excerpts.md">Current local integration excerpts</a>
+      <a href="research/index.md">21 inspected examples</a>
+    </div>
+    <p id="evidence-note" class="fine">Final integrated Room evidence is pending.</p>
+    <div id="evidence" class="evidence-list"></div>
+    <details><summary>Approved full room source</summary><p class="fine">The tracked environmental underpainting. Interactive props and current local overlays are separate layers.</p><img src="./source/assets/room/master/studio-environment-v2.webp" width="1672" height="941" alt="Approved full Room environmental source artwork"></details>
+  </section>
+  <footer>No source-reference images, third-party sprites, private decks or raw builds are included. This packet does not publish the portfolio.</footer>
+</main>
+<script type="module" src="./review.js"></script>
+</body>
+</html>

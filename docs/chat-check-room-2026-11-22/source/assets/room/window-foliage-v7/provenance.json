@@ -1,0 +1,2130 @@
+{
+  "version": 7,
+  "format": "opaque-window-cels",
+  "sourceBox": [
+    350,
+    0,
+    628,
+    304
+  ],
+  "frameSize": [
+    628,
+    304
+  ],
+  "frames": 72,
+  "columns": 12,
+  "rows": 6,
+  "dimensions": [
+    7536,
+    1824
+  ],
+  "fps": 12,
+  "loopMs": 6000,
+  "keyDrawings": 72,
+  "uniqueKeyHashes": 72,
+  "timeline": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "fullOpaquePixels": 190912,
+  "perSprayPatches": false,
+  "atlasSha256": "a59f8f415820843c770d7fc6c0334da13ea4478f5c0cdb8e5c708c375f13f355",
+  "stillSha256": "57d713c79ee7b30ce3db167169e3663776372236967cede5c8de33df49ed1948",
+  "decodedAtlasBytes": 54982656,
+  "decodedAtlasMiB": 52.436,
+  "combinedDecodedBytes": 55746304,
+  "combinedDecodedMiB": 53.164,
+  "shippedLosslessReadback": {
+    "atlasMatchesNativeRGBA": true,
+    "stillMatchesFrame0RGBA": true,
+    "allFrameReportsFromDecodedAtlas": true
+  },
+  "sourceGeometry": {
+    "editableRig": "public/portfolio/assets/room/window-foliage-v7/foliage-rig.json",
+    "rigSha256": "cb6d3d9d1af8fa39281bc9b74f93e7ad29f80c0da566cf3a668eb1cb4fbd3acd",
+    "restModel": "artifacts/window-gust-v7/model.svg",
+    "poseSources": "artifacts/window-gust-v7/poses",
+    "sprays": 18,
+    "persistentLeaves": 144,
+    "persistentLeafIds": [
+      "L01-leaf-01",
+      "L01-leaf-02",
+      "L01-leaf-03",
+      "L01-leaf-04",
+      "L01-leaf-05",
+      "L01-leaf-06",
+      "L01-leaf-07",
+      "L01-leaf-08",
+      "L02-leaf-01",
+      "L02-leaf-02",
+      "L02-leaf-03",
+      "L02-leaf-04",
+      "L02-leaf-05",
+      "L02-leaf-06",
+      "L02-leaf-07",
+      "L02-leaf-08",
+      "L03-leaf-01",
+      "L03-leaf-02",
+      "L03-leaf-03",
+      "L03-leaf-04",
+      "L03-leaf-05",
+      "L03-leaf-06",
+      "L03-leaf-07",
+      "L03-leaf-08",
+      "L04-leaf-01",
+      "L04-leaf-02",
+      "L04-leaf-03",
+      "L04-leaf-04",
+      "L04-leaf-05",
+      "L04-leaf-06",
+      "L04-leaf-07",
+      "L04-leaf-08",
+      "L05-leaf-01",
+      "L05-leaf-02",
+      "L05-leaf-03",
+      "L05-leaf-04",
+      "L05-leaf-05",
+      "L05-leaf-06",
+      "L05-leaf-07",
+      "L05-leaf-08",
+      "R01-leaf-01",
+      "R01-leaf-02",
+      "R01-leaf-03",
+      "R01-leaf-04",
+      "R01-leaf-05",
+      "R01-leaf-06",
+      "R01-leaf-07",
+      "R01-leaf-08",
+      "R02-leaf-01",
+      "R02-leaf-02",
+      "R02-leaf-03",
+      "R02-leaf-04",
+      "R02-leaf-05",
+      "R02-leaf-06",
+      "R02-leaf-07",
+      "R02-leaf-08",
+      "R03-leaf-01",
+      "R03-leaf-02",
+      "R03-leaf-03",
+      "R03-leaf-04",
+      "R03-leaf-05",
+      "R03-leaf-06",
+      "R03-leaf-07",
+      "R03-leaf-08",
+      "R04-leaf-01",
+      "R04-leaf-02",
+      "R04-leaf-03",
+      "R04-leaf-04",
+      "R04-leaf-05",
+      "R04-leaf-06",
+      "R04-leaf-07",
+      "R04-leaf-08",
+      "R05-leaf-01",
+      "R05-leaf-02",
+      "R05-leaf-03",
+      "R05-leaf-04",
+      "R05-leaf-05",
+      "R05-leaf-06",
+      "R05-leaf-07",
+      "R05-leaf-08",
+      "R06-leaf-01",
+      "R06-leaf-02",
+      "R06-leaf-03",
+      "R06-leaf-04",
+      "R06-leaf-05",
+      "R06-leaf-06",
+      "R06-leaf-07",
+      "R06-leaf-08",
+      "R07-leaf-01",
+      "R07-leaf-02",
+      "R07-leaf-03",
+      "R07-leaf-04",
+      "R07-leaf-05",
+      "R07-leaf-06",
+      "R07-leaf-07",
+      "R07-leaf-08",
+      "R08-leaf-01",
+      "R08-leaf-02",
+      "R08-leaf-03",
+      "R08-leaf-04",
+      "R08-leaf-05",
+      "R08-leaf-06",
+      "R08-leaf-07",
+      "R08-leaf-08",
+      "R09-leaf-01",
+      "R09-leaf-02",
+      "R09-leaf-03",
+      "R09-leaf-04",
+      "R09-leaf-05",
+      "R09-leaf-06",
+      "R09-leaf-07",
+      "R09-leaf-08",
+      "R10-leaf-01",
+      "R10-leaf-02",
+      "R10-leaf-03",
+      "R10-leaf-04",
+      "R10-leaf-05",
+      "R10-leaf-06",
+      "R10-leaf-07",
+      "R10-leaf-08",
+      "R11-leaf-01",
+      "R11-leaf-02",
+      "R11-leaf-03",
+      "R11-leaf-04",
+      "R11-leaf-05",
+      "R11-leaf-06",
+      "R11-leaf-07",
+      "R11-leaf-08",
+      "U01-leaf-01",
+      "U01-leaf-02",
+      "U01-leaf-03",
+      "U01-leaf-04",
+      "U01-leaf-05",
+      "U01-leaf-06",
+      "U01-leaf-07",
+      "U01-leaf-08",
+      "U02-leaf-01",
+      "U02-leaf-02",
+      "U02-leaf-03",
+      "U02-leaf-04",
+      "U02-leaf-05",
+      "U02-leaf-06",
+      "U02-leaf-07",
+      "U02-leaf-08"
+    ],
+    "persistentTwigIds": [
+      "L01-twig",
+      "L02-twig",
+      "L03-twig",
+      "L04-twig",
+      "L05-twig",
+      "R01-twig",
+      "R02-twig",
+      "R03-twig",
+      "R04-twig",
+      "R05-twig",
+      "R06-twig",
+      "R07-twig",
+      "R08-twig",
+      "R09-twig",
+      "R10-twig",
+      "R11-twig",
+      "U01-twig",
+      "U02-twig"
+    ],
+    "kind": "Original authored parametric contours, not hand-painted or image-generated",
+    "topology": "Persistent named twig ribbons, petioles, irregular branch-specific leaf arrangements, three related contour variants, front/reverse planes and stable normalized surface details in every pose.",
+    "rendering": "Integer native pixel-center polygon coverage, no antialiasing or supersampling; paths retain continuous editable coordinates."
+  },
+  "chronologicalPose": {
+    "sourceOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "reordered": false,
+    "tsp": false,
+    "crossfade": false,
+    "cause": "One spatially travelling gust drives related parent groups; rooted twigs bend slowly, then attached petioles, midribs and tips follow. Restrained leaf flutter uses integer 3/4-cycle components.",
+    "mechanism": "A spatially travelling six-second gust envelope drives connected parent responses and progressively bending rooted twigs. Attached petioles, midribs and tips use increasing delays. Small integer-cycle leaf flutter changes native contours and surface planes. Branch-specific overlapping leaf arrangements retain persistent IDs. No crossfade, TSP, sheet reorder, bitmap warp or old atlas input.",
+    "loop": "Quintic periodic gust envelope, quiet interval, delayed response and integer 3/4-cycle leaf detail. Every component closes exactly after six seconds."
+  },
+  "hierarchy": {
+    "parentGroups": [
+      {
+        "id": "left-low",
+        "family": "left",
+        "origin": [
+          47,
+          236
+        ],
+        "lag": 0.026,
+        "stiffness": 0.96,
+        "exposure": 0.84
+      },
+      {
+        "id": "left-middle",
+        "family": "left",
+        "origin": [
+          85,
+          221
+        ],
+        "lag": 0.034,
+        "stiffness": 1.02,
+        "exposure": 0.88
+      },
+      {
+        "id": "left-upper",
+        "family": "left",
+        "origin": [
+          119,
+          201
+        ],
+        "lag": 0.042,
+        "stiffness": 1.1,
+        "exposure": 0.93
+      },
+      {
+        "id": "right-upper",
+        "family": "right",
+        "origin": [
+          489,
+          116
+        ],
+        "lag": 0.024,
+        "stiffness": 1.04,
+        "exposure": 1
+      },
+      {
+        "id": "right-middle",
+        "family": "right",
+        "origin": [
+          500,
+          163
+        ],
+        "lag": 0.031,
+        "stiffness": 0.98,
+        "exposure": 0.91
+      },
+      {
+        "id": "right-low",
+        "family": "right",
+        "origin": [
+          539,
+          210
+        ],
+        "lag": 0.039,
+        "stiffness": 1.08,
+        "exposure": 0.88
+      },
+      {
+        "id": "right-tip",
+        "family": "right",
+        "origin": [
+          566,
+          233
+        ],
+        "lag": 0.048,
+        "stiffness": 1.16,
+        "exposure": 0.95
+      },
+      {
+        "id": "upper-center",
+        "family": "upper",
+        "origin": [
+          423,
+          109
+        ],
+        "lag": 0.037,
+        "stiffness": 1.12,
+        "exposure": 0.7
+      }
+    ],
+    "worldWind": {
+      "direction": [
+        0.94,
+        0.342
+      ],
+      "travelCyclesAcrossScene": 0.075,
+      "twigLag": 0.016,
+      "flutterAmplitude": 0.12,
+      "envelope": [
+        [
+          0,
+          0
+        ],
+        [
+          0.13,
+          0
+        ],
+        [
+          0.29,
+          0.9
+        ],
+        [
+          0.4,
+          1
+        ],
+        [
+          0.6,
+          0.26
+        ],
+        [
+          0.72,
+          -0.1
+        ],
+        [
+          0.84,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "interpolation": "Piecewise quintic smootherstep, with zero first and second derivatives at all keys; exact periodic closure."
+    },
+    "geometryAudit": {
+      "frames": 72,
+      "allPolygonsSimple": true,
+      "rootsFixed": true,
+      "rootDrift": 0,
+      "anchorsProtected": true,
+      "persistentLeafIds": 144,
+      "exactGeometryClosure": true,
+      "exactRasterClosure": true,
+      "maxAdjacentLeafTipTravel": 0.545,
+      "lastFirstTipTravel": 0.026,
+      "boundary": {
+        "precedingTravel": 0.033,
+        "lastFirstTravel": 0.026,
+        "followingTravel": 0.018,
+        "incomingVelocityChange": 0.013,
+        "outgoingVelocityChange": 0.011,
+        "maxInteriorVelocityChange": 0.12,
+        "comparedUsing": "Unrounded modeled leaf tips, native pixels per chronological exposure."
+      },
+      "parentGroups": 8,
+      "contourVariants": 3,
+      "twigRibbonsBehindEveryLeaf": true
+    }
+  },
+  "anchoredSupport": {
+    "canonical": true,
+    "anchorSource": "Canonical visible woody junctions; native roots are held exactly at every exposure.",
+    "staticMaskSha256": "70304c545edf4f8029dd3fb193cfcab1d800e996f8c14e2318c6fbc8794459f7",
+    "heldOutdoorMaskSha256": "46b89af80ce2f97949a48a1827e17c613f3f56eda1bb2f94665d2e8981abbda4",
+    "roots": [
+      {
+        "id": "L01",
+        "nativeRoot": [
+          47,
+          236
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          82,
+          92,
+          86,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "L02",
+        "nativeRoot": [
+          47,
+          236
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          82,
+          92,
+          86,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "L03",
+        "nativeRoot": [
+          85,
+          221
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          94,
+          97,
+          91,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "L04",
+        "nativeRoot": [
+          85,
+          221
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          94,
+          97,
+          91,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "L05",
+        "nativeRoot": [
+          119,
+          201
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          97,
+          110,
+          99,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "R01",
+        "nativeRoot": [
+          489,
+          116
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          113,
+          90,
+          87,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "R02",
+        "nativeRoot": [
+          489,
+          116
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          113,
+          90,
+          87,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "R03",
+        "nativeRoot": [
+          500,
+          163
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          107,
+          100,
+          102,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "R04",
+        "nativeRoot": [
+          500,
+          163
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          107,
+          100,
+          102,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "R05",
+        "nativeRoot": [
+          500,
+          163
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          107,
+          100,
+          102,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "R06",
+        "nativeRoot": [
+          539,
+          210
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          111,
+          99,
+          89,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "R07",
+        "nativeRoot": [
+          539,
+          210
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          111,
+          99,
+          89,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "R08",
+        "nativeRoot": [
+          539,
+          210
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          111,
+          99,
+          89,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "R09",
+        "nativeRoot": [
+          566,
+          233
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          103,
+          95,
+          91,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "R10",
+        "nativeRoot": [
+          566,
+          233
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          103,
+          95,
+          91,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "R11",
+        "nativeRoot": [
+          566,
+          233
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          103,
+          95,
+          91,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "U01",
+        "nativeRoot": [
+          423,
+          109
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          116,
+          96,
+          91,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      },
+      {
+        "id": "U02",
+        "nativeRoot": [
+          423,
+          109
+        ],
+        "displacement": [
+          0,
+          0
+        ],
+        "canonicalRGBA": [
+          116,
+          96,
+          91,
+          255
+        ],
+        "protectedByCanonicalSupportMask": true
+      }
+    ],
+    "fixedRoots": true,
+    "supportMaskRestoredEachFrame": true,
+    "restoration": "Canonical source pixels restored above authored geometry within timber/fern/laptop silhouette masks and conservative source-color-selected woody-support paths; cottage and roof held exactly.",
+    "staticPixels": 46641,
+    "heldOutdoorPixels": 9634
+  },
+  "canonicalUnderpainting": {
+    "source": "public/portfolio/assets/room/master/studio-environment-v2.webp",
+    "sourceSha256": "3d4ee3b4a80627ce5689209387a6468702f82c698a121aa5c782761e484a97b0",
+    "cropSha256": "1f30a825c72f88946c2097ba913cc75ca5a8e2f484c5eef8762999d0c90f345d",
+    "treatment": "Byte-identical native canonical crop in every opaque cel; no erasure, recoloring, warping, resampling, or cleanup.",
+    "deeperCanopy": "Original distant canopy remains still and unmodified beneath new foreground geometry. New geometry does not trace identical underlying sprays.",
+    "noPartialCleanup": true,
+    "noBroadLaptopGuard": true
+  },
+  "unchangedStaticPixelChecks": {
+    "canonicalRef": true,
+    "allFramesPassed": true,
+    "maskSource": "artifacts/window-gust-v7/occlusion.json",
+    "staticMask": "artifacts/window-gust-v7/static-mask.png",
+    "heldOutdoorMask": "artifacts/window-gust-v7/held-outdoor-mask.png",
+    "comparison": "RGBA byte comparison against canonical crop for every protected pixel, every cel."
+  },
+  "adjacentMotionChecks": [
+    {
+      "from": 0,
+      "to": 1,
+      "changedPixels": 13,
+      "rgbAbsolute": 1326,
+      "maxLeafTipTravel": 0.017
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "changedPixels": 12,
+      "rgbAbsolute": 1222,
+      "maxLeafTipTravel": 0.012
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "changedPixels": 10,
+      "rgbAbsolute": 1051,
+      "maxLeafTipTravel": 0.012
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "changedPixels": 4,
+      "rgbAbsolute": 334,
+      "maxLeafTipTravel": 0.013
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "changedPixels": 9,
+      "rgbAbsolute": 865,
+      "maxLeafTipTravel": 0.011
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "changedPixels": 13,
+      "rgbAbsolute": 1760,
+      "maxLeafTipTravel": 0.012
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "changedPixels": 9,
+      "rgbAbsolute": 815,
+      "maxLeafTipTravel": 0.011
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "changedPixels": 10,
+      "rgbAbsolute": 846,
+      "maxLeafTipTravel": 0.011
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "changedPixels": 11,
+      "rgbAbsolute": 985,
+      "maxLeafTipTravel": 0.012
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "changedPixels": 6,
+      "rgbAbsolute": 504,
+      "maxLeafTipTravel": 0.011
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "changedPixels": 12,
+      "rgbAbsolute": 1027,
+      "maxLeafTipTravel": 0.011
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "changedPixels": 11,
+      "rgbAbsolute": 1373,
+      "maxLeafTipTravel": 0.013
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "changedPixels": 7,
+      "rgbAbsolute": 408,
+      "maxLeafTipTravel": 0.011
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "changedPixels": 14,
+      "rgbAbsolute": 1356,
+      "maxLeafTipTravel": 0.011
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "changedPixels": 15,
+      "rgbAbsolute": 1325,
+      "maxLeafTipTravel": 0.02
+    },
+    {
+      "from": 15,
+      "to": 16,
+      "changedPixels": 18,
+      "rgbAbsolute": 1745,
+      "maxLeafTipTravel": 0.071
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "changedPixels": 26,
+      "rgbAbsolute": 2658,
+      "maxLeafTipTravel": 0.155
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "changedPixels": 47,
+      "rgbAbsolute": 4231,
+      "maxLeafTipTravel": 0.241
+    },
+    {
+      "from": 18,
+      "to": 19,
+      "changedPixels": 89,
+      "rgbAbsolute": 9425,
+      "maxLeafTipTravel": 0.316
+    },
+    {
+      "from": 19,
+      "to": 20,
+      "changedPixels": 127,
+      "rgbAbsolute": 12248,
+      "maxLeafTipTravel": 0.417
+    },
+    {
+      "from": 20,
+      "to": 21,
+      "changedPixels": 188,
+      "rgbAbsolute": 19833,
+      "maxLeafTipTravel": 0.486
+    },
+    {
+      "from": 21,
+      "to": 22,
+      "changedPixels": 237,
+      "rgbAbsolute": 24854,
+      "maxLeafTipTravel": 0.509
+    },
+    {
+      "from": 22,
+      "to": 23,
+      "changedPixels": 288,
+      "rgbAbsolute": 27996,
+      "maxLeafTipTravel": 0.501
+    },
+    {
+      "from": 23,
+      "to": 24,
+      "changedPixels": 353,
+      "rgbAbsolute": 35744,
+      "maxLeafTipTravel": 0.545
+    },
+    {
+      "from": 24,
+      "to": 25,
+      "changedPixels": 328,
+      "rgbAbsolute": 35124,
+      "maxLeafTipTravel": 0.531
+    },
+    {
+      "from": 25,
+      "to": 26,
+      "changedPixels": 333,
+      "rgbAbsolute": 35203,
+      "maxLeafTipTravel": 0.491
+    },
+    {
+      "from": 26,
+      "to": 27,
+      "changedPixels": 314,
+      "rgbAbsolute": 32236,
+      "maxLeafTipTravel": 0.473
+    },
+    {
+      "from": 27,
+      "to": 28,
+      "changedPixels": 296,
+      "rgbAbsolute": 29494,
+      "maxLeafTipTravel": 0.407
+    },
+    {
+      "from": 28,
+      "to": 29,
+      "changedPixels": 256,
+      "rgbAbsolute": 25815,
+      "maxLeafTipTravel": 0.33
+    },
+    {
+      "from": 29,
+      "to": 30,
+      "changedPixels": 176,
+      "rgbAbsolute": 16586,
+      "maxLeafTipTravel": 0.257
+    },
+    {
+      "from": 30,
+      "to": 31,
+      "changedPixels": 108,
+      "rgbAbsolute": 10665,
+      "maxLeafTipTravel": 0.182
+    },
+    {
+      "from": 31,
+      "to": 32,
+      "changedPixels": 83,
+      "rgbAbsolute": 8182,
+      "maxLeafTipTravel": 0.139
+    },
+    {
+      "from": 32,
+      "to": 33,
+      "changedPixels": 77,
+      "rgbAbsolute": 6903,
+      "maxLeafTipTravel": 0.099
+    },
+    {
+      "from": 33,
+      "to": 34,
+      "changedPixels": 64,
+      "rgbAbsolute": 6113,
+      "maxLeafTipTravel": 0.083
+    },
+    {
+      "from": 34,
+      "to": 35,
+      "changedPixels": 51,
+      "rgbAbsolute": 4844,
+      "maxLeafTipTravel": 0.085
+    },
+    {
+      "from": 35,
+      "to": 36,
+      "changedPixels": 51,
+      "rgbAbsolute": 4622,
+      "maxLeafTipTravel": 0.093
+    },
+    {
+      "from": 36,
+      "to": 37,
+      "changedPixels": 47,
+      "rgbAbsolute": 4360,
+      "maxLeafTipTravel": 0.144
+    },
+    {
+      "from": 37,
+      "to": 38,
+      "changedPixels": 60,
+      "rgbAbsolute": 6863,
+      "maxLeafTipTravel": 0.191
+    },
+    {
+      "from": 38,
+      "to": 39,
+      "changedPixels": 67,
+      "rgbAbsolute": 7250,
+      "maxLeafTipTravel": 0.225
+    },
+    {
+      "from": 39,
+      "to": 40,
+      "changedPixels": 89,
+      "rgbAbsolute": 8331,
+      "maxLeafTipTravel": 0.238
+    },
+    {
+      "from": 40,
+      "to": 41,
+      "changedPixels": 115,
+      "rgbAbsolute": 11218,
+      "maxLeafTipTravel": 0.273
+    },
+    {
+      "from": 41,
+      "to": 42,
+      "changedPixels": 141,
+      "rgbAbsolute": 14270,
+      "maxLeafTipTravel": 0.308
+    },
+    {
+      "from": 42,
+      "to": 43,
+      "changedPixels": 211,
+      "rgbAbsolute": 21082,
+      "maxLeafTipTravel": 0.323
+    },
+    {
+      "from": 43,
+      "to": 44,
+      "changedPixels": 234,
+      "rgbAbsolute": 23306,
+      "maxLeafTipTravel": 0.328
+    },
+    {
+      "from": 44,
+      "to": 45,
+      "changedPixels": 277,
+      "rgbAbsolute": 27394,
+      "maxLeafTipTravel": 0.351
+    },
+    {
+      "from": 45,
+      "to": 46,
+      "changedPixels": 302,
+      "rgbAbsolute": 28889,
+      "maxLeafTipTravel": 0.348
+    },
+    {
+      "from": 46,
+      "to": 47,
+      "changedPixels": 253,
+      "rgbAbsolute": 24765,
+      "maxLeafTipTravel": 0.32
+    },
+    {
+      "from": 47,
+      "to": 48,
+      "changedPixels": 286,
+      "rgbAbsolute": 28244,
+      "maxLeafTipTravel": 0.299
+    },
+    {
+      "from": 48,
+      "to": 49,
+      "changedPixels": 199,
+      "rgbAbsolute": 20456,
+      "maxLeafTipTravel": 0.267
+    },
+    {
+      "from": 49,
+      "to": 50,
+      "changedPixels": 183,
+      "rgbAbsolute": 16421,
+      "maxLeafTipTravel": 0.218
+    },
+    {
+      "from": 50,
+      "to": 51,
+      "changedPixels": 151,
+      "rgbAbsolute": 15368,
+      "maxLeafTipTravel": 0.175
+    },
+    {
+      "from": 51,
+      "to": 52,
+      "changedPixels": 126,
+      "rgbAbsolute": 14562,
+      "maxLeafTipTravel": 0.175
+    },
+    {
+      "from": 52,
+      "to": 53,
+      "changedPixels": 110,
+      "rgbAbsolute": 11504,
+      "maxLeafTipTravel": 0.219
+    },
+    {
+      "from": 53,
+      "to": 54,
+      "changedPixels": 120,
+      "rgbAbsolute": 12953,
+      "maxLeafTipTravel": 0.237
+    },
+    {
+      "from": 54,
+      "to": 55,
+      "changedPixels": 117,
+      "rgbAbsolute": 11140,
+      "maxLeafTipTravel": 0.223
+    },
+    {
+      "from": 55,
+      "to": 56,
+      "changedPixels": 158,
+      "rgbAbsolute": 15849,
+      "maxLeafTipTravel": 0.245
+    },
+    {
+      "from": 56,
+      "to": 57,
+      "changedPixels": 174,
+      "rgbAbsolute": 17506,
+      "maxLeafTipTravel": 0.243
+    },
+    {
+      "from": 57,
+      "to": 58,
+      "changedPixels": 167,
+      "rgbAbsolute": 15624,
+      "maxLeafTipTravel": 0.229
+    },
+    {
+      "from": 58,
+      "to": 59,
+      "changedPixels": 157,
+      "rgbAbsolute": 15396,
+      "maxLeafTipTravel": 0.221
+    },
+    {
+      "from": 59,
+      "to": 60,
+      "changedPixels": 129,
+      "rgbAbsolute": 12318,
+      "maxLeafTipTravel": 0.182
+    },
+    {
+      "from": 60,
+      "to": 61,
+      "changedPixels": 114,
+      "rgbAbsolute": 11739,
+      "maxLeafTipTravel": 0.14
+    },
+    {
+      "from": 61,
+      "to": 62,
+      "changedPixels": 85,
+      "rgbAbsolute": 8058,
+      "maxLeafTipTravel": 0.108
+    },
+    {
+      "from": 62,
+      "to": 63,
+      "changedPixels": 59,
+      "rgbAbsolute": 5655,
+      "maxLeafTipTravel": 0.081
+    },
+    {
+      "from": 63,
+      "to": 64,
+      "changedPixels": 64,
+      "rgbAbsolute": 6555,
+      "maxLeafTipTravel": 0.062
+    },
+    {
+      "from": 64,
+      "to": 65,
+      "changedPixels": 61,
+      "rgbAbsolute": 6023,
+      "maxLeafTipTravel": 0.07
+    },
+    {
+      "from": 65,
+      "to": 66,
+      "changedPixels": 43,
+      "rgbAbsolute": 4863,
+      "maxLeafTipTravel": 0.068
+    },
+    {
+      "from": 66,
+      "to": 67,
+      "changedPixels": 45,
+      "rgbAbsolute": 4114,
+      "maxLeafTipTravel": 0.059
+    },
+    {
+      "from": 67,
+      "to": 68,
+      "changedPixels": 51,
+      "rgbAbsolute": 5008,
+      "maxLeafTipTravel": 0.055
+    },
+    {
+      "from": 68,
+      "to": 69,
+      "changedPixels": 31,
+      "rgbAbsolute": 2764,
+      "maxLeafTipTravel": 0.048
+    },
+    {
+      "from": 69,
+      "to": 70,
+      "changedPixels": 33,
+      "rgbAbsolute": 3198,
+      "maxLeafTipTravel": 0.038
+    },
+    {
+      "from": 70,
+      "to": 71,
+      "changedPixels": 21,
+      "rgbAbsolute": 2138,
+      "maxLeafTipTravel": 0.032
+    },
+    {
+      "from": 71,
+      "to": 0,
+      "changedPixels": 20,
+      "rgbAbsolute": 2236,
+      "maxLeafTipTravel": 0.026
+    }
+  ],
+  "maxAdjacentLeafTipTravel": 0.545,
+  "lastFirstMotionCheck": {
+    "from": 71,
+    "to": 0,
+    "changedPixels": 20,
+    "rgbAbsolute": 2236,
+    "maxLeafTipTravel": 0.026
+  },
+  "loopClosure": {
+    "checkedPose": 72,
+    "referencePose": 0,
+    "exactRasterMatch": true,
+    "exactPersistentLeafGeometryMatch": true,
+    "allLeafAndReversePlanePolygonsSimple": true,
+    "closureSha256": "2c2627009c1459cd52ee14c035b9101c9da0ef2288b94a5f988bf6d7ebdb5198"
+  },
+  "frameReports": [
+    {
+      "frame": 0,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8149,
+      "canonicalChangedPixels": 8148,
+      "sha256": "2c2627009c1459cd52ee14c035b9101c9da0ef2288b94a5f988bf6d7ebdb5198",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 1,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8150,
+      "canonicalChangedPixels": 8149,
+      "sha256": "537de81c64d022ce60a4d92b14090b5f0a9d3506f92525761031f360a7cd31e8",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 2,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8150,
+      "canonicalChangedPixels": 8149,
+      "sha256": "ed6af27a2599976a2eea824d1657e0877aab1d17fdf0d60d3d8e4bf1bda25bd9",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 3,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8148,
+      "canonicalChangedPixels": 8147,
+      "sha256": "da0b6d1d219e1a34e7ad3652e20c4fc35c4dce48aaa06489822eca4b8c9b126d",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 4,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8146,
+      "canonicalChangedPixels": 8145,
+      "sha256": "18a788ab904f44a8b782a0a913a0e5236f9a38b7e75cc020bc0bdce3f24f9de8",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 5,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8147,
+      "canonicalChangedPixels": 8146,
+      "sha256": "658060d409d87c1156fadfd0ed0c436f86e9088aa849f514b8f430329c2b227f",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 6,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8146,
+      "canonicalChangedPixels": 8145,
+      "sha256": "64a607795ca36d521279cfa2442c00db86d1d75075cde2812c2d99bc9b823886",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 7,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8147,
+      "canonicalChangedPixels": 8146,
+      "sha256": "1bd35badf4e13d7b35cdf45c9b848177ea5bd29d303145c94494431a07dd7bb4",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 8,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8147,
+      "canonicalChangedPixels": 8146,
+      "sha256": "c02503056368f0835124f1ff43a84f09ffe8f8e4872eb60e3b75957ef9f78d8f",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 9,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8143,
+      "canonicalChangedPixels": 8142,
+      "sha256": "8b711801cc04563f6a21ed46951cf108087ea6430efad8b94837890bfa4d6651",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 10,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8144,
+      "canonicalChangedPixels": 8143,
+      "sha256": "ff8e226f5137b4f088b590655e06afb2da7036e596a5587c91b1cc0dc5bd2512",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 11,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8146,
+      "canonicalChangedPixels": 8145,
+      "sha256": "0f792e941e9ac67a7d0e782fd9d072f4db082f65e4de4f42dad2ff4ff0e1d676",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 12,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8143,
+      "canonicalChangedPixels": 8142,
+      "sha256": "600fd4fce326ddf0c274cf732b98fe10f503361662726a8a3577ae700abff350",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 13,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8144,
+      "canonicalChangedPixels": 8143,
+      "sha256": "94656f00e41a45cb3d5bfa0bc12b5e7f83d9d4fa7fad5b6a1412028b99bafeec",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 14,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8145,
+      "canonicalChangedPixels": 8144,
+      "sha256": "df913cc83b46d7e9a17aad40fe40952a3cb583561a2335183f2feb7d6519dd47",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 15,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8152,
+      "canonicalChangedPixels": 8151,
+      "sha256": "59402f47d991d4ff46b4f2cb5955e2b617dbf9c4fbc7269075f09f5847973ce7",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 16,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8153,
+      "canonicalChangedPixels": 8152,
+      "sha256": "5765a3855cb7fa94a31a2f92d19093d2e005ee7d1012d5dbea22155beaaa1b94",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 17,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8149,
+      "canonicalChangedPixels": 8148,
+      "sha256": "6086f38d7f6feaa57fa04054dacfa41894e4e42082d93adf2ab7ce786090fb53",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 18,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8143,
+      "canonicalChangedPixels": 8142,
+      "sha256": "0ceb5df1b6ad22efe784b693b50ac414fa2dd660371b6733a9195886bf5ecae7",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 19,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8147,
+      "canonicalChangedPixels": 8146,
+      "sha256": "8583ac60a54d240a96b0eb2ec366736426a086fd2e7c468934314568ab7797d1",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 20,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8130,
+      "canonicalChangedPixels": 8129,
+      "sha256": "ef11026da691efd415df5a94cc55b27a65156cb69f453cbac66c4190e1cb2f97",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 21,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8115,
+      "canonicalChangedPixels": 8114,
+      "sha256": "55272ba7871b1882eac9789fef822a820d0ffa4be9e6ca5b8e574915f37ffdf1",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 22,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8097,
+      "canonicalChangedPixels": 8096,
+      "sha256": "13301c93b66c95263df33d966093d756d3d7e2aa3d87eb60b0b7fe5f41247a39",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 23,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8097,
+      "canonicalChangedPixels": 8096,
+      "sha256": "5f21e40a1582b912c5e61fcff35ac349c916235b83b522ef353642e425b13107",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 24,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8054,
+      "canonicalChangedPixels": 8052,
+      "sha256": "0ccd2a5d04f097ac58b9ea9c3d34b9df362229ed519cf5c41120a50cdbc5c0e1",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 25,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8023,
+      "canonicalChangedPixels": 8021,
+      "sha256": "77dc7a3caeed293900584775892062189e33b46d43039d3e45ffada9c968c24b",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 26,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7975,
+      "canonicalChangedPixels": 7973,
+      "sha256": "e7a2ab34c8257e8be92b7819c1d3ae3781bbce47ba3f84b5343387c183a4fbd0",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 27,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7933,
+      "canonicalChangedPixels": 7931,
+      "sha256": "5b68e64a803e6f40e63c807e49b7fbae3c58d9a49c98655c2fff38f457afd940",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 28,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7905,
+      "canonicalChangedPixels": 7902,
+      "sha256": "1ecda783035b4cc7e5232605b04bd3e7be3d429815fe0b69add0047b8909bf3b",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 29,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7862,
+      "canonicalChangedPixels": 7859,
+      "sha256": "e73acee2505a494d2bea2a470aa7a1194a655ff0991c03636a3ed5b9c696e13c",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 30,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7835,
+      "canonicalChangedPixels": 7832,
+      "sha256": "4de475a2ff22d44ace5c853f3f2b00aeaf045df71b290df5515409c03637fcab",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 31,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7813,
+      "canonicalChangedPixels": 7810,
+      "sha256": "61bb284281226f10cdff5da5695f89686bb41ce73669972ccdbf4e92c383bdf6",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 32,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7801,
+      "canonicalChangedPixels": 7798,
+      "sha256": "cf6f16fcadc9cc1d54a6c43fcb2ae18946968d7d235122a05a9898b108995e34",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 33,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7800,
+      "canonicalChangedPixels": 7797,
+      "sha256": "373f3f60bc926a21bf4c52e959a5db47314b4829b6e17c3084230a8c75440057",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 34,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7794,
+      "canonicalChangedPixels": 7791,
+      "sha256": "ac0af21aa4d77cbf32968009aabea55355089e281e98803bb0739486f8e61c2d",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 35,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7786,
+      "canonicalChangedPixels": 7783,
+      "sha256": "b7bfd977f6ee50471afc87ea5ba96ee0eebf0c0dd872095f7cdfed5dabbc739c",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 36,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7781,
+      "canonicalChangedPixels": 7778,
+      "sha256": "4bb13b8b2f322c6f9a0af5acbcefff39c41b19768359e4646986557385cdbbd3",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 37,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7782,
+      "canonicalChangedPixels": 7779,
+      "sha256": "a1029e5460db8869ea5adbabd3df42365e82d904a5bf3f8e8aa1af7b51796a7b",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 38,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7772,
+      "canonicalChangedPixels": 7769,
+      "sha256": "bf161eb32f22f72635dddc29d15856a9c7edc9376a8b744a3a9e98a534ef898d",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 39,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7769,
+      "canonicalChangedPixels": 7766,
+      "sha256": "e04808676ab7fadddc24f86360353aa097f7fd3864f1432ffc921f060a3ee661",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 40,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7780,
+      "canonicalChangedPixels": 7777,
+      "sha256": "54169c173aee74f58ba760f7f1a4356d7b0030ec39bac3311fa969a5b71790e1",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 41,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7807,
+      "canonicalChangedPixels": 7804,
+      "sha256": "5c10141bd2794b19605fd4569deeb65a435953f6041bba6c0edf2a6eac65cf82",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 42,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7814,
+      "canonicalChangedPixels": 7811,
+      "sha256": "a162794e7e01f670b78bc8fdf0e5a39822c2eb7367a52602583969b1f370ac39",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 43,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7859,
+      "canonicalChangedPixels": 7856,
+      "sha256": "272f284004ebee510ecad9d1bb42210f7abafee52382dce96e828065d030223d",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 44,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7865,
+      "canonicalChangedPixels": 7863,
+      "sha256": "5439558a4fcc93450627e9d7493323f7ca65f144ca31498ed0f1a45b87f722b2",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 45,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7922,
+      "canonicalChangedPixels": 7920,
+      "sha256": "b8cd6a35ccbaec98bfd8074f29be215d75a94ebcba03d44af06964a44a6c65dd",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 46,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7960,
+      "canonicalChangedPixels": 7958,
+      "sha256": "250a96139000fb678e4ca13cf38f436df4cb72646ed897e5cd4c6a76d77d5b99",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 47,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 7991,
+      "canonicalChangedPixels": 7989,
+      "sha256": "5b86e3781090078cca159b02ced2c164d57e87f95990b886bca19975b85724ee",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 48,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8013,
+      "canonicalChangedPixels": 8011,
+      "sha256": "342376da8c45dba24ab079b1cb5369075568e7a83cf5468fea91049e4e802bed",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 49,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8038,
+      "canonicalChangedPixels": 8036,
+      "sha256": "9b2b132824e9bb61e616c2a48f2122ab500f0e20945ddc72a8e227e482c1f735",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 50,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8076,
+      "canonicalChangedPixels": 8075,
+      "sha256": "89fefb5e68965fea6a09aee949ccf31e945cdedba24382f052389474c15d080a",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 51,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8093,
+      "canonicalChangedPixels": 8092,
+      "sha256": "cad6c7fe4c9ab382c2962034004e7d57f51b1cc1c0aa5adb57544a3e8a69b7fc",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 52,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8110,
+      "canonicalChangedPixels": 8109,
+      "sha256": "4475bc556310b533950bc9741aed4d68ba72d477cec3c86b74b8012523a14822",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 53,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8110,
+      "canonicalChangedPixels": 8109,
+      "sha256": "2016234072e3b4a63d98cbf5e40099d0753d235ae2a1272b07e66655051091fd",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 54,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8109,
+      "canonicalChangedPixels": 8108,
+      "sha256": "b82e2e2b92cf65ff76322c5c3b8886b5e6232bec26572895c6e4df8d0ecfb068",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 55,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8116,
+      "canonicalChangedPixels": 8115,
+      "sha256": "1749cc2d74d3029794450ce15d328ffa3daf9e8e7545253964103f475e924476",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 56,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8117,
+      "canonicalChangedPixels": 8116,
+      "sha256": "808b396f1a34887846fb13432134784e878f45bbe7130bf2628d62fc96c4e20f",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 57,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8132,
+      "canonicalChangedPixels": 8131,
+      "sha256": "daf913b2a4ee153216b444bc43606517527cad6cd059c80cb0657c51baf1b60a",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 58,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8137,
+      "canonicalChangedPixels": 8136,
+      "sha256": "7d0d753bb011c91efcfa7d107dd225b59e2a3db35b1c45dcf9e6b67a9ba6683f",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 59,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8135,
+      "canonicalChangedPixels": 8134,
+      "sha256": "1ec7e8a7339cb75fcee9e4dd62bfa9edde0936f32764466329c9be7f069a02d2",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 60,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8145,
+      "canonicalChangedPixels": 8144,
+      "sha256": "428b903b8f4cbe6f729a11605036cf6dec76b0c08adde157e625beca55b171db",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 61,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8141,
+      "canonicalChangedPixels": 8140,
+      "sha256": "7202e26e7cc58e2df220a1d567029e55b1ae62cfa1a3df29857abdabfeca52bc",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 62,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8156,
+      "canonicalChangedPixels": 8155,
+      "sha256": "55e6aae0aa00f55a893cbe7f434f8c6ee32af44c45b35c20ff24c9c5e9fd373e",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 63,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8151,
+      "canonicalChangedPixels": 8150,
+      "sha256": "08b4071f6793c626d0528b1e719797bb7e2ca53e9cc080a094fe122c76c9dfe0",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 64,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8150,
+      "canonicalChangedPixels": 8149,
+      "sha256": "f0cf9e9735536429bf77549342e127aa18f6ba8cf4930dce7532b2a388a0e031",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 65,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8152,
+      "canonicalChangedPixels": 8151,
+      "sha256": "69fe0a65e4a77294f5a5e52d6b6059286d14749613a356b8a96f92cb93bb6216",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 66,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8151,
+      "canonicalChangedPixels": 8150,
+      "sha256": "7d3357f568ff08ecdcaa3a48b339db1a7085eab97762a503a66267c77352aaa2",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 67,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8157,
+      "canonicalChangedPixels": 8156,
+      "sha256": "12426fa15f5c130d66894e12a5536c093b5259088dc85afe115096e9d22b2dc4",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 68,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8155,
+      "canonicalChangedPixels": 8154,
+      "sha256": "df704ad4c93f3556872d32e9a248eab15d92ad0d1d842e284e9435e9c0c4ffb1",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 69,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8150,
+      "canonicalChangedPixels": 8149,
+      "sha256": "1e42e4a7c856ae0dc5bd79e2ee40f717a139bd13b73356ff331e79245811e022",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 70,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8146,
+      "canonicalChangedPixels": 8145,
+      "sha256": "5b742a8834b9380c4ef8989516bf4fbfa9d0d73fb117a1b3438b26a18951dd9d",
+      "validatedAgainstShippedAtlas": true
+    },
+    {
+      "frame": 71,
+      "fullOpaquePixels": 190912,
+      "staticChangedPixels": 0,
+      "heldOutdoorChangedPixels": 0,
+      "paintedNativePixels": 8149,
+      "canonicalChangedPixels": 8148,
+      "sha256": "7517b3565313ecc4045148a4835007206f7cf17ea90676f3df7541d237d92635",
+      "validatedAgainstShippedAtlas": true
+    }
+  ],
+  "provenance": "The canonical studio environment is pre-existing approved project artwork. Newly added leaf/twig geometry is agent-authored native parametric vector artwork. No generated raster cels, third-party sprites, prior atlases or bitmap foliage transforms were used. Canonical occlusion definitions and root coordinates are retained from v6."
+}

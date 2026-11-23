@@ -1,0 +1,125 @@
+{
+  "group": "General animation principles and official raster-animation worked examples",
+  "date": "2026-11-22 America/Los_Angeles",
+  "count": 7,
+  "counting_rule": "Seven distinct worked examples. The two Becker entries are separate official videos with different concrete exercises, each counted once. No single compilation is counted by its number of principles.",
+  "project_scope": "Research only. No application code, assets, Git state, publication, or deployment changed. Recommendations refer to the existing v6 foreground leaf/twig rig over the static canonical canopy.",
+  "limits": "Animation Mentor article prose was available through web reading; browser access to the main blog could be Cloudflare-blocked, while direct official illustrations loaded. The linked Sir Wade Vimeo example was privacy-blocked and is not counted. A Nathaniel Seymour video seek failed; it is not counted. Richard Williams and Pixar in a Box catalog descriptions were located but their worked media were not inspected and are not counted. No external artwork was imported into the site.",
+  "entries": [
+    {
+      "id": "principles-01",
+      "url": "https://www.animationmentor.com/blog/slow-in-and-slow-out-the-12-basic-principles-of-animation/",
+      "URL": "https://www.animationmentor.com/blog/slow-in-and-slow-out-the-12-basic-principles-of-animation/",
+      "title": "Three frame-1-to-frame-17 spacing charts",
+      "creator": "Kevin Koch / Animation Mentor",
+      "evidence": {
+        "asset": "https://www.animationmentor.com/wp-content/uploads/2017/06/SloInSloOut.jpg",
+        "observed": "Read the article and inspected its actual spacing drawing. Three charts use the same numbered endpoints but different clustering of intermediate marks: symmetric, slower departure, and a much quicker arrival. This is a worked timing drawing, not an inspected moving clip.",
+        "moves_and_holds": "The drawing specifies progressive spacing; it does not show an object, fixed root, overlap, or a loop.",
+        "visual_density": "Sparse timing marks make unequal spacing easy to compare."
+      },
+      "lesson": "An equal total duration can still have a different acceleration profile. Smoothness requires meaningful progression of spacing.",
+      "application": "For the v6 foreground rig, author a gust envelope with a quiet interval, progressive departure, a readable bend, and shrinking recovery. Track native-pixel tip positions to reject one-frame speed spikes. Keep the canonical canopy static. Change the generated poses and exposure plan; do not reorder existing cels.",
+      "inspectionlevel": "Primary article read; actual static illustration inspected in isolated Playwright browser. No source video claimed."
+    },
+    {
+      "id": "principles-02",
+      "url": "https://www.animationmentor.com/blog/arc-the-12-basic-principles-of-animation/",
+      "URL": "https://www.animationmentor.com/blog/arc-the-12-basic-principles-of-animation/",
+      "title": "Bouncing-ball and rotating-arm arc drawing",
+      "creator": "Anthony Wong / Animation Mentor",
+      "evidence": {
+        "asset": "https://www.animationmentor.com/wp-content/uploads/2017/06/Image-1-Arc.jpg",
+        "observed": "Read the article and inspected the actual illustrated ball-and-arm example. Diminishing ball bounces follow connected curved paths above a held ground. Three hand orientations follow a curved sweep. These are static drawn positions, not live playback.",
+        "moves_and_holds": "The ball changes height; the ground holds. The arm drawing presents a sweep; no loop or overlap timing is established.",
+        "visual_density": "The path and few key positions remain readable."
+      },
+      "lesson": "Track the visible extremity along an intentional curve; a smooth control value alone does not prove a smooth visible path.",
+      "application": "Trace selected v6 leaf tips and midrib bends through chronological poses. Hold each twig root, use a small arc around its support, and make recovery continue coherently through the loop boundary. Inspect pixel-quantized tip paths so contour steps do not become lateral jitter. Do not move the entire canonical canopy.",
+      "inspectionlevel": "Primary article read; actual static ball/arm drawing inspected in isolated Playwright browser. Embedded film examples were not counted."
+    },
+    {
+      "id": "principles-03",
+      "url": "https://www.youtube.com/watch?v=4OxphYV8W3E",
+      "URL": "https://www.youtube.com/watch?v=4OxphYV8W3E",
+      "title": "Head with a flexible antenna: follow-through, overlap, and drag",
+      "creator": "Alan Becker / verified AlanBeckerTutorials channel",
+      "evidence": {
+        "asset": "https://www.youtube.com/watch?v=4OxphYV8W3E",
+        "observed": "Inspected muted normal-playback samples around 00:20–00:41 of the separate follow-through tutorial. A moving head carries a curved antenna with a ball tip; labelled comparisons show different tip positions and lag relative to the head. Red guides compare the attachment-to-tip relationship.",
+        "moves_and_holds": "The antenna stays attached while its curve and tip respond differently from the driving head. The sampled passage is explanatory, not a verified seamless loop.",
+        "visual_density": "One appendage isolates the cause and response."
+      },
+      "lesson": "The attachment drives the action; flexible extremities respond later and continue through a reversal.",
+      "application": "Make a small number of v6 sprays legible before adding more. Separate twig bending, petiole response, midrib curvature, and final tip turn. Give distal parts a short delayed peak and smaller settling response, with fixed root and persistent leaf identity. Preserve canonical depth and avoid lockstep leaf motion.",
+      "inspectionlevel": "Actual official video playback sampled at approximately 00:20–00:41; screenshots inspected. Not the full 2:32 video and not twelve examples from the compilation."
+    },
+    {
+      "id": "principles-04",
+      "url": "https://www.animationmentor.com/blog/solid-drawing-the-12-basic-principles-of-animation/",
+      "URL": "https://www.animationmentor.com/blog/solid-drawing-the-12-basic-principles-of-animation/",
+      "title": "Sebastian: two contrasting line-of-action poses",
+      "creator": "Jay Jackson / Animation Mentor; his animated scene from The Little Mermaid",
+      "evidence": {
+        "asset": [
+          "https://www.animationmentor.com/wp-content/uploads/2017/07/Sebastian01.jpg",
+          "https://www.animationmentor.com/wp-content/uploads/2017/07/Sebastian02.png"
+        ],
+        "observed": "Read Jackson’s explanation and inspected both actual annotated Sebastian images. One pose follows a tall curved action line; the other spreads into a low horizontal curve. The claws, torso, and face support a coherent whole-body pose rather than an unchanged silhouette moved elsewhere.",
+        "moves_and_holds": "Two posed drawings were compared. Their intermediate spacing, attachment registration, overlap timing, and loop were not observed.",
+        "visual_density": "The yellow action curve exposes the main gesture despite detailed character drawing."
+      },
+      "lesson": "A new pose should change the form coherently, with readable silhouette and depth.",
+      "application": "Draw a few explicit v6 leaf key shapes: broad light-facing blade, curved bend, narrow edge-on turn, and partial underside. Change near/far lobe overlaps and the visible surface plane while keeping blade identity and attachment. Use action curves to unify each spray; do not merely rotate the same contour.",
+      "inspectionlevel": "Primary creator article read; actual pair of annotated still drawings visually compared in isolated Playwright browser. No continuous scene playback claimed."
+    },
+    {
+      "id": "principles-05",
+      "url": "https://www.youtube.com/watch?v=BarOk2p38LQ",
+      "URL": "https://www.youtube.com/watch?v=BarOk2p38LQ",
+      "title": "Blimp versus jet: different spacing establishes different motion",
+      "creator": "Alan Becker / verified AlanBeckerTutorials channel",
+      "evidence": {
+        "asset": "https://www.youtube.com/watch?v=BarOk2p38LQ",
+        "observed": "Inspected muted normal-playback samples around 00:20–00:27 in the separate timing tutorial. A blimp and jet traverse the screen with differently spaced ghosted positions. Later samples at roughly 00:40–00:46 showed a head movement and begin/end timing markers. Only this blimp/jet worked comparison is counted here.",
+        "moves_and_holds": "Aircraft travel across a plain held background; no fixed joint, appendage overlap, or seamless loop is demonstrated in the sample.",
+        "visual_density": "Ghosted drawings are an analysis aid, not finished-scene detail."
+      },
+      "lesson": "Spacing and duration establish perceived mass and energy; more drawings alone do not create a calmer action.",
+      "application": "Give the room a calm gust rhythm: a longer quiet phase, short coherent response, and restrained recovery. Use denser poses only where curvature or orientation changes require them. Judge one live five-second cycle at room scale before increasing frame count; keep trails and analysis marks out of the runtime.",
+      "inspectionlevel": "Actual official video playback sampled at approximately 00:20–00:27 and 00:40–00:46; screenshots inspected. Not the full 2:42 video."
+    },
+    {
+      "id": "principles-06",
+      "url": "https://docs.krita.org/en/user_manual/animation.html",
+      "URL": "https://docs.krita.org/en/user_manual/animation.html",
+      "title": "Krita’s four-frame drawn walk cycle",
+      "creator": "Krita Documentation / Krita contributors",
+      "evidence": {
+        "asset": "https://docs.krita.org/en/_images/animation_walkcycle_2021_4_frames.gif",
+        "observed": "Read the worked walk-cycle instructions and inspected live GIF samples showing bent passing legs and extended contact poses over a fixed ground line. The instructions build opposing leg phases and erase conflicting lines to clarify which leg is in front. The GIF was sampled repeatedly; its individual encoded frames were not extracted.",
+        "moves_and_holds": "The body and legs change pose while the ground holds. The cyclic example repeats; no leaf-like fixed root is implied.",
+        "visual_density": "Simple line drawing makes pose and front/back order clear."
+      },
+      "lesson": "Key poses, onion comparisons, and explicit overlap order should precede drawing cleanup.",
+      "application": "Block the v6 leaf action in sparse silhouette poses first. Compare adjacent and opposite extremes using persistent IDs; clarify which blade or lobe passes in front. Draw new intermediate contours where that order changes. Inspect the last-to-first pair as an ordinary adjacent pose pair over the unchanged canopy.",
+      "inspectionlevel": "Official worked instructions read; actual four-frame GIF viewed through multiple live normal-playback samples in isolated Playwright browser."
+    },
+    {
+      "id": "principles-07",
+      "url": "https://aseprite.org/docs/onion-skinning/",
+      "URL": "https://aseprite.org/docs/onion-skinning/",
+      "title": "Aseprite’s ball on a curved slope: onion-skin comparison",
+      "creator": "Aseprite Documentation / Igara Studio",
+      "evidence": {
+        "asset": "https://aseprite.org/docs/animation/enable-onion-skinning.gif",
+        "observed": "Read the official instructions and sampled the actual UI GIF repeatedly. A small white ball occupies different positions on an orange curved slope. At one selected timeline frame, gray neighboring ball positions are visible on either side; later samples show the current ball lower on the curve.",
+        "moves_and_holds": "The slope holds while ball positions change. The sample demonstrates neighboring-frame reference, not attachment mechanics or a verified seamless action loop.",
+        "visual_density": "Only a small number of neighboring silhouettes are overlaid."
+      },
+      "lesson": "Neighboring frames expose path and spacing errors that unique frame hashes cannot reveal.",
+      "application": "Add an authoring-only comparison of v6 leaf contours at frames n−1, n, and n+1, plus the 59→0 boundary. Mark the same root and tip and distinguish near/far surfaces. Reject popping lobes, changing leaf count, root drift, and unrelated pixel sparkle. The runtime still displays exactly one clean cel.",
+      "inspectionlevel": "Official documentation read; actual onion-skin UI GIF sampled in normal live playback in isolated Playwright browser."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "before": {
+    "windowWind": "",
+    "windPlaying": "false",
+    "windTime": "0",
+    "windFrame": "0",
+    "windMode": "still",
+    "windSource": "still",
+    "windReady": "true"
+  },
+  "after": {
+    "windowWind": "",
+    "windPlaying": "false",
+    "windTime": "0",
+    "windFrame": "0",
+    "windMode": "still",
+    "windSource": "still",
+    "windReady": "true"
+  },
+  "held": true
+}

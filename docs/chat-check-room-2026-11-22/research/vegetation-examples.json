@@ -1,0 +1,167 @@
+{
+  "date": "2026-11-22",
+  "scope": "Seven distinct 3D/procedural vegetation demonstrations; primary creator or technical sources only. Study references, with no runtime asset reuse.",
+  "inspection_method": "Source prose/code opened and read. Referenced images and normal-speed media sampled visually in a separately created Playwright browser context named vegetation-study-20261122. Sampling timestamps are media positions, not an FPS benchmark.",
+  "baseline": {
+    "rig": "public/portfolio/assets/room/window-foliage-v6/foliage-rig.json",
+    "generator": "scripts/build-window-anchored.mjs",
+    "facts": "V6 has 18 rooted sprays and 144 persistent leaves over fixed canonical deeper scenery. Twig bend, leaf yaw and cup share a 5-second waveform with phase delays. Each spray uses one repeated leaf-site arrangement and a shared contour family.",
+    "meaning": "These are source-code observations, not a new visual quality or browser performance certification."
+  },
+  "examples": [
+    {
+      "id": "vegetation-01",
+      "title": "Crysis main bending and leaf detail bending",
+      "creator": "Tiago Sousa / Crytek",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iii-rendering/chapter-16-vegetation-procedural-animation-and-shading-crysis",
+      "inspection_level": "Read prose/code; inspected still diagrams, no playback",
+      "evidence": "Read sections 16.1–16.1.1. Figures 16-1–16-3 visibly separate whole-plant bend, per-leaf phase/stiffness masks, and differently paced edge versus whole-leaf waves.",
+      "lesson": "Separate the supporting motion from leaf-surface detail.",
+      "application": "Give native twig bend and leaf turning distinct frequency bands; retain rooted geometry and orientation-dependent contour changes.",
+      "media": [
+        "https://developer.download.nvidia.com/books/gpugems3/16fig01.jpg",
+        "https://developer.download.nvidia.com/books/gpugems3/16fig02.jpg",
+        "https://developer.download.nvidia.com/books/gpugems3/16fig03.jpg"
+      ],
+      "limit": "3D deformation formulas are reference concepts; no bitmap deformation is proposed."
+    },
+    {
+      "id": "vegetation-02",
+      "title": "EA/DICE procedural tree hierarchy and wind response",
+      "creator": "Renaldas Zioma / Electronic Arts, Digital Illusions CE",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-i-geometry/chapter-6-gpu-generated-procedural-wind-animations-trees",
+      "inspection_level": "Read prose/algorithm; inspected still diagrams, no playback",
+      "evidence": "Read sections 6.3–6.5. Figures 6-1–6-6 show connected branch hierarchy, contrasting stiffness curves, and different responses for windward, leeward and perpendicular branches.",
+      "lesson": "Related branches inherit motion; stiffness and exposure change their response.",
+      "application": "Use parent groups and restrained correlated delays. Keep thick approved supports fixed; vary smaller twigs by length, orientation and shelter.",
+      "media": [
+        "https://developer.download.nvidia.com/books/gpugems3/06fig01.jpg",
+        "https://developer.download.nvidia.com/books/gpugems3/06fig02.jpg",
+        "https://developer.download.nvidia.com/books/gpugems3/06fig03.jpg",
+        "https://developer.download.nvidia.com/books/gpugems3/06fig04.jpg",
+        "https://developer.download.nvidia.com/books/gpugems3/06fig05.jpg",
+        "https://developer.download.nvidia.com/books/gpugems3/06fig06.jpg"
+      ],
+      "limit": "A diagram study cannot establish the implementation's live timing."
+    },
+    {
+      "id": "vegetation-03",
+      "title": "SpeedTree Wind v6.2.3 white birch demonstration",
+      "creator": "SpeedTree / IDV",
+      "url": "https://www.youtube.com/watch?v=jA3yMnVzrdw",
+      "additional_sources": [
+        "https://docs9.speedtree.com/modeler/doku.php?id=windgames",
+        "https://docs9.speedtree.com/modeler/doku.php?id=windlegacy"
+      ],
+      "inspection_level": "Read creator description and official docs; sampled normal playback",
+      "evidence": "At 0.01, 6.10, 12.23, 18.56 and 24.97 seconds, the rooted birch retains its branch structure while smaller leaf surfaces flutter. Official Games/Legacy docs distinguish slow shared sway, faster branches and faster leaf motion.",
+      "lesson": "Frequency hierarchy and changing surface exposure matter more than adding random phases.",
+      "application": "Use a slow common gust plus small faster leaf oscillations. Avoid copying this demonstration's stronger wind amplitude.",
+      "media": [
+        "https://docs9.speedtree.com/modeler/lib/exe/fetch.php?media=wind_overlay.jpg"
+      ],
+      "playback_samples_seconds": [
+        0.01457,
+        6.101343,
+        12.229393,
+        18.555074,
+        24.973844
+      ],
+      "limit": "Docs explicitly describe continuous, non-looping simulation; a portfolio loop needs separately designed periodic closure."
+    },
+    {
+      "id": "vegetation-04",
+      "title": "Book of the Dead forest and three wind rig types",
+      "creator": "Julien Heijmans, Torbjorn Laedre / Unity Demo Team",
+      "url": "https://legacy-activation-v2.unity3d.com/blog/industry/book-of-the-dead-quixel-wind-scene-building-and-content-optimization-tricks",
+      "inspection_level": "Read creator production article; inspected normal GIF playback and diagram",
+      "evidence": "Read Wind section. Three forest GIF samples show broad coordinated vegetation movement. A separate GIF identifies hierarchy-pivot, single-pivot and procedural rigs; the vertex-color diagram marks tree structure.",
+      "lesson": "Choose rig structure by plant anatomy and coordinate the scene's gust.",
+      "application": "Group connected native sprays into coherent canopy masses, with quieter sheltered/deeper regions and fixed substantial supports.",
+      "media": [
+        "https://cdn.sanity.io/images/fuvbjjlp/production/311487a25997963699a83a77e00c4813e59092f3-800x294.gif",
+        "https://cdn.sanity.io/images/fuvbjjlp/production/98d7f2b3101982beb67bb2949bb4f28443c75f9e-1200x388.gif",
+        "https://cdn.sanity.io/images/fuvbjjlp/production/4a6cf0c3d62fc03a9ada30a08f73744324f62845-465x685.png"
+      ],
+      "limit": "The three-rig GIF toggles structure overlays; that alone is not evidence of wind timing."
+    },
+    {
+      "id": "vegetation-05",
+      "title": "Pivot Painter 2.0 Content Examples foliage",
+      "creator": "Epic Games; Jonathan Lindquist, tool creator",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/pivot-painter-tool-2.0-in-unreal-engine",
+      "additional_sources": [
+        "https://vimeo.com/266619974"
+      ],
+      "inspection_level": "Read official technical page and creator description; inspected still images, playback unavailable",
+      "evidence": "Inspected the Content Examples scene, pivot/hierarchy editor image and per-level wind controls. Official text describes child motion inherited from parents and rotated surface normals.",
+      "lesson": "A leaf needs a real attachment hierarchy and a matching visible surface orientation.",
+      "application": "Persist twig/petiole/leaf relationships. Turn the front/back seam and shading with the contour; review overlap changes without disconnecting leaf roots.",
+      "media": [
+        "https://d1iv7db44yhgxn.cloudfront.net/documentation/images/7d186812-6645-4b74-a661-a17ffd8f6595/ce_pivotpainter2map.png",
+        "https://d1iv7db44yhgxn.cloudfront.net/documentation/images/f81cd8ba-2b62-4ded-b42c-b9cf051afb69/scriptmotion_ui.png",
+        "https://d1iv7db44yhgxn.cloudfront.net/documentation/images/456d640c-0fcf-4ae0-9a1e-62a0f7c289ac/enablewindsettings.png"
+      ],
+      "limit": "Epic live page returned 403; linked images loaded separately. Vimeo playback was unavailable. No claim that the demo animation was watched."
+    },
+    {
+      "id": "vegetation-06",
+      "title": "Roystan Unity Grass Shader worked scene",
+      "creator": "Erik Roystan Ross",
+      "url": "https://roystan.net/articles/grass-shader/",
+      "inspection_level": "Read code/tutorial; sampled normal video playback; inspected grounding error diagram",
+      "evidence": "Read Wind and Blade curvature. Final scene video samples at 0.00, 1.91, 3.51 and 5.09 seconds show coordinated grass bending beneath a fixed bench. The error diagram explicitly exposes detached blade bases.",
+      "lesson": "Sample one spatial wind field and keep bases outside bend transforms.",
+      "application": "Pin native spray roots, derive gust phase from world position, and bend the editable stem progressively toward its tip.",
+      "media": [
+        "https://i.imgur.com/U9FysDt.mp4",
+        "https://roystan.net/media/tutorials/grass/blade-intersection-error.png"
+      ],
+      "playback_samples_seconds": [
+        0.0037,
+        1.9134,
+        3.51,
+        5.0911
+      ],
+      "limit": "The article's older Gfycat wind embed was not needed; the creator's embedded final video played."
+    },
+    {
+      "id": "vegetation-07",
+      "title": "AMD GPUOpen procedural grass meadow",
+      "creator": "Carsten Faber, Bastian Kuth, Quirin Meyer, Max Oberberger",
+      "url": "https://gpuopen.com/learn/mesh_shaders/mesh_shaders-procedural_grass_rendering/",
+      "inspection_level": "Read algorithm/code; sampled normal video playback",
+      "evidence": "Read curve construction and Wind animation. Top-down meadow playback shows broad travelling light/dark wind regions. The separate patch clip rotates the camera, so its changing silhouette mixes wind and viewpoint.",
+      "lesson": "Spatial coherence can coexist with restrained local variation.",
+      "application": "Use a travelling periodic gust across nearby native clusters, then small fixed per-leaf deviations; preserve projected mass and stable pixel clusters.",
+      "media": [
+        "https://gpuopen.com/_astro/mesh_shaders-html-images-grass-wind-top-down.DmV-P294.webm",
+        "https://gpuopen.com/_astro/mesh_shaders-html-images-grass-rotating-grass-wind.Bh0iHxj3.webm"
+      ],
+      "playback_samples_seconds": [
+        0.0443,
+        3.4771,
+        7.1731,
+        11.9831,
+        5.0483
+      ],
+      "limit": "Media wrapped during normal playback. No inference of FPS, physical accuracy or exact loop continuity was made."
+    }
+  ],
+  "recommended_actions": [
+    "Keep the native editable rig. Build one spatially coherent periodic gust envelope with a short rise, readable bend, delayed tip response, longer recovery and a quiet interval. A 6-second/72-frame/12-fps candidate is reasonable authoring scope, not a reference-derived optimum.",
+    "Separate frequency and phase: low-frequency common forcing, slower supporting-twig response, and tiny faster leaf flutter. Phase offsets alone retain one oscillation frequency. All added components must be periodic over the chosen export duration.",
+    "Make connected sprays share a parent response and vary exposure by orientation/shelter. Keep approved substantial supports, architecture and foreground occluders registered.",
+    "Replace repeated rosette-like site patterns with authored branch-specific arrangements and a few related irregular leaf-contour variants. Preserve each leaf's identity, attachment, approximate area and palette across poses. Let leaves overlap naturally.",
+    "Show actual orientation through width, cupping, front/back-plane area and overlap. Keep light-facing highlights attached to the turning surface. Avoid arbitrary brightness noise, periodic color swaps and detached clusters.",
+    "Check both position and velocity across the last-to-first pair. An identical synthetic pose at t=T does not by itself prove a smooth sampled 71-to-0 transition. Inspect the rendered native pixels and normal-speed room playback.",
+    "Retain the scene's quieter deeper canopy and fixed supports. Judge foreground motion at real display scale so faster detail does not become pixel sparkle or a sharp new layer floating over the painting."
+  ],
+  "rejected_shortcuts": [
+    "No deformation of old bitmap foliage.",
+    "No TSP/cel reordering.",
+    "No third-party art or downloaded reference media in runtime.",
+    "No FPS/performance claims from reference playback."
+  ],
+  "browser_cleanup": "Closed the one owned isolated Playwright context after final source inspection. Other browser contexts remained open; no main preview page was used."
+}

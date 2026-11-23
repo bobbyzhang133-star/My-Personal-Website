@@ -1,0 +1,32 @@
+{
+  "rate": 1,
+  "mediaDuration": 6.421144,
+  "wallDuration": 6549.699999988079,
+  "decodedFrames": 72,
+  "samples": [
+    {
+      "slot": 0,
+      "time": 0.238
+    },
+    {
+      "slot": 1,
+      "time": 1.254
+    },
+    {
+      "slot": 2,
+      "time": 2.421
+    },
+    {
+      "slot": 3,
+      "time": 3.672
+    },
+    {
+      "slot": 4,
+      "time": 4.838
+    },
+    {
+      "slot": 5,
+      "time": 6.254
+    }
+  ]
+}

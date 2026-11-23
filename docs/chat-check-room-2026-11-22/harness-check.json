@@ -1,0 +1,204 @@
+{
+  "date": "2026-11-22 America/Los_Angeles",
+  "scope": "Docs-only review harness. Current integrated Room navigation, lighting and complete category flows are verified separately by the root agent.",
+  "method": "Playwright MCP; isolated context room-review-harness-final; actual UI controls, native canvas observation and byte comparisons. No internal application state forced.",
+  "url": "http://127.0.0.1:4189/docs/chat-check-room-2026-11-22/index.html",
+  "source": {
+    "version": "v7",
+    "moduleSha256": "677936ac38c0b2626c815372a2515823d2ed51ac78ec7b54893ba45b01c51731",
+    "servedModuleMatchesManifest": true,
+    "atlasDimensions": [
+      7536,
+      1824
+    ],
+    "frames": 72,
+    "fps": 12,
+    "loopMs": 6000,
+    "decodedAtlasBytes": 54982656,
+    "decodedAtlasMiB": 52.435546875,
+    "exactCopy": true
+  },
+  "motion": {
+    "observedFrames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "elapsedMs": 6032.7,
+    "visuallyInspectedSampleFrames": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      60
+    ],
+    "exactLiveCell": {
+      "frame": 22,
+      "differingRGBABytes": 0
+    },
+    "limitation": "This confirms playback and actual cell identity. It does not by itself establish the artistic quality of every native cel or the integrated Room."
+  },
+  "controls": {
+    "pause": {
+      "heldFrame": 22,
+      "heldTimeMs": 55914,
+      "sampleDelayMs": 350,
+      "clockAndFrameHeld": true
+    },
+    "resume": {
+      "nextObservedFrame": 23,
+      "advanced": true
+    },
+    "simulatedReducedMotion": {
+      "frame": 0,
+      "source": "still",
+      "playing": false,
+      "differingRGBABytes": 0
+    },
+    "systemReducedMotion": {
+      "frame": 0,
+      "source": "still",
+      "playing": false
+    },
+    "keyboard": {
+      "key": "Space",
+      "pausePressed": "true",
+      "resumePressed": "false"
+    }
+  },
+  "responsive": [
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "documentWidth": 1280,
+      "canvasBacking": [
+        628,
+        304
+      ],
+      "displayWidth": 578,
+      "badImages": 0,
+      "minimumControlHeight": 44
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "documentWidth": 390,
+      "canvasBacking": [
+        628,
+        304
+      ],
+      "displayWidth": 344,
+      "badImages": 0,
+      "minimumControlHeight": 44
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "documentWidth": 844,
+      "canvasBacking": [
+        628,
+        304
+      ],
+      "displayWidth": 628,
+      "badImages": 0,
+      "minimumControlHeight": 44
+    }
+  ],
+  "links": {
+    "README": 200,
+    "manifest": 200,
+    "integrationExcerpts": 200,
+    "researchIndex": 200,
+    "sourceDisclosureWorks": true
+  },
+  "diagnostics": {
+    "pageExceptions": 0,
+    "consoleErrors": 0,
+    "failedRequests": 0,
+    "httpErrors": 0,
+    "warning": "One Chromium Canvas2D readback performance hint arose from test-only getImageData calls; clean initial page load had no errors or warnings."
+  },
+  "checks": {
+    "scopedESLint": "pass",
+    "javascriptSyntax": "pass",
+    "pythonServerSyntax": "pass",
+    "exactSourceCopies": "pass"
+  },
+  "finalIntegratedRoomEvidence": "Pending root verification and selected evidence; manifest remains draft."
+}

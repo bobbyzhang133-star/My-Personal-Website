@@ -1,0 +1,129 @@
+{
+  "columns": [
+    "broad/rest",
+    "gust turn/follow-through",
+    "recovery"
+  ],
+  "chronologicalFrames": [
+    0,
+    35,
+    51
+  ],
+  "registration": "Fresh native point-sampled source geometry aligned by each leaf attachment; red root crosses are review-only.",
+  "leaves": [
+    {
+      "id": "R02-leaf-08",
+      "frame": 0,
+      "sourceRoot": [
+        522.129,
+        96.755
+      ],
+      "registeredRoot": [
+        14,
+        24
+      ],
+      "yaw": 0.115,
+      "projectedWidth": 11.118,
+      "cup": 0.189,
+      "surfaceNames": [
+        "R02-leaf-08-outline",
+        "R02-leaf-08-turned-plane"
+      ]
+    },
+    {
+      "id": "R02-leaf-08",
+      "frame": 35,
+      "sourceRoot": [
+        523.768,
+        97.351
+      ],
+      "registeredRoot": [
+        14,
+        24
+      ],
+      "yaw": 0.513,
+      "projectedWidth": 9.684,
+      "cup": 0.267,
+      "surfaceNames": [
+        "R02-leaf-08-outline",
+        "R02-leaf-08-turned-plane"
+      ]
+    },
+    {
+      "id": "R02-leaf-08",
+      "frame": 51,
+      "sourceRoot": [
+        522.561,
+        96.912
+      ],
+      "registeredRoot": [
+        14,
+        24
+      ],
+      "yaw": 0.271,
+      "projectedWidth": 10.757,
+      "cup": 0.217,
+      "surfaceNames": [
+        "R02-leaf-08-outline",
+        "R02-leaf-08-turned-plane"
+      ]
+    },
+    {
+      "id": "R08-leaf-06",
+      "frame": 0,
+      "sourceRoot": [
+        564.891,
+        209.738
+      ],
+      "registeredRoot": [
+        14,
+        24
+      ],
+      "yaw": -0.11,
+      "projectedWidth": 10.878,
+      "cup": 0.188,
+      "surfaceNames": [
+        "R08-leaf-06-outline",
+        "R08-leaf-06-turned-plane"
+      ]
+    },
+    {
+      "id": "R08-leaf-06",
+      "frame": 35,
+      "sourceRoot": [
+        565.412,
+        209.927
+      ],
+      "registeredRoot": [
+        14,
+        24
+      ],
+      "yaw": 0.226,
+      "projectedWidth": 10.646,
+      "cup": 0.252,
+      "surfaceNames": [
+        "R08-leaf-06-outline",
+        "R08-leaf-06-turned-plane"
+      ]
+    },
+    {
+      "id": "R08-leaf-06",
+      "frame": 51,
+      "sourceRoot": [
+        565.042,
+        209.793
+      ],
+      "registeredRoot": [
+        14,
+        24
+      ],
+      "yaw": 0.046,
+      "projectedWidth": 10.937,
+      "cup": 0.217,
+      "surfaceNames": [
+        "R08-leaf-06-outline",
+        "R08-leaf-06-turned-plane"
+      ]
+    }
+  ]
+}
