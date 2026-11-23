@@ -1,0 +1,53 @@
+{
+  "category": {
+    "windowWind": "",
+    "windPlaying": "false",
+    "windTime": "205958",
+    "windFrame": "23",
+    "windMode": "drawn",
+    "windSource": "atlas",
+    "windReady": "true",
+    "windCopy": "true"
+  },
+  "copies": [
+    {
+      "fromHash": "cecb5f3b",
+      "toHash": "cecb5f3b",
+      "from": {
+        "windowWind": "",
+        "windPlaying": "false",
+        "windTime": "205958",
+        "windFrame": "23",
+        "windMode": "drawn",
+        "windSource": "atlas",
+        "windReady": "true"
+      },
+      "state": "ROOM_EXITING",
+      "path": "/ai/"
+    }
+  ],
+  "returnPaints": [
+    {
+      "hash": "cecb5f3b",
+      "data": {
+        "windowWind": "",
+        "windPlaying": "false",
+        "windTime": "205958",
+        "windFrame": "0",
+        "windMode": "still",
+        "windSource": "canonical",
+        "windReady": "true"
+      },
+      "state": "ROOM_ENTERING"
+    }
+  ],
+  "room": {
+    "windowWind": "",
+    "windPlaying": "true",
+    "windTime": "206008",
+    "windFrame": "24",
+    "windMode": "drawn",
+    "windSource": "atlas",
+    "windReady": "true"
+  }
+}

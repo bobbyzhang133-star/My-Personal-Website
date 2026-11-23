@@ -1,0 +1,16 @@
+{
+  "unchanged": {
+    "wind": true,
+    "motion": true,
+    "parents": true,
+    "occlusion": true,
+    "underpainting": true,
+    "palette": true,
+    "spray_support_motion": true,
+    "leaf_ids_and_motion": true,
+    "wind_and_pose_source_code": true
+  },
+  "v7MotionSourceSha256": "e9e3df0ddae8379c11f1c7dc1b60429ad80aaea0cb7a566a0b50eb90f6ea5355",
+  "v8MotionSourceSha256": "e9e3df0ddae8379c11f1c7dc1b60429ad80aaea0cb7a566a0b50eb90f6ea5355",
+  "note": "The exact gust/parent/pose mathematical source is identical to v7. Geometry and persistent drawing order change; no timing/forcing rewrite."
+}

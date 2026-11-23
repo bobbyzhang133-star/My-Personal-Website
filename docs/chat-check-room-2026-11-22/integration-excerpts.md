@@ -2,15 +2,15 @@
 
 These excerpts describe the current local application. They are documentation, not a complete file, an apply-ready patch, or a claim that the older main GitHub checkout reproduces the local Room. Local cache-version strings identify that local source; they are not a release identifier for this review packet.
 
-- public/portfolio/assets/js/scenes/room.js · SHA-256 7b102ba2c4682b096069aa787ad30ed9b8d14afc7f5e9bd2da670975a2dc34a6
-- public/portfolio/assets/js/scenes/camera-live.js · SHA-256 71fca25f6e2628d10b9ede8e0deabfd06215e077eb5c7a1df1f5dea59e931097
+- public/portfolio/assets/js/scenes/room.js · SHA-256 e86283b82f72017489fe0c4b8cbf9131e1fe9e609ea0ee1c809fde991f85034b
+- public/portfolio/assets/js/scenes/camera-live.js · SHA-256 adc7411ab544d992c1d1b8f382773c7fd9ff2ba2deeca5f3526d84015ea69a7b
 - public/portfolio/assets/css/game-shell.css · SHA-256 162135847e1a403c4bd0c2b5a8d99333210dcf79edda452e1566c5212507f647
 
 ## Wind and lighting imports, preparation and exact-copy hooks
 
 ```js
-import { createWindowWind, prepareWindowWind, copyWindowWind } from './window-wind.js?v=7b4e2590651c';
-import { renderRoomLighting, renderRoomSupportShadows } from './room-lighting.js?v=7b4e2590651c';
+import { createWindowWind, prepareWindowWind, copyWindowWind } from './window-wind.js?v=249462b8cfaf';
+import { renderRoomLighting, renderRoomSupportShadows } from './room-lighting.js?v=249462b8cfaf';
   return Promise.all([prepareRoomJournal(root,options),prepareRoomCamera(root,options),prepareWindowWind(root,options)]);
   copyWindowWind(source,target);
   const windowWind=createWindowWind(root,{signal});

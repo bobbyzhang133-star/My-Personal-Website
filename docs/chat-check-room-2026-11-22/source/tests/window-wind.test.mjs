@@ -11,8 +11,8 @@ test('Outdoor foliage frames retain the approved window registration with twelve
   assert.deepEqual(WINDOW_WIND.box,[350,0,628,304]);
   assert.deepEqual(WINDOW_WIND.panes,[[362,0,125,49],[520,0,266,49],[820,0,147,49],[362,78,126,214],[520,78,266,215],[820,78,147,214]]);
   assert.deepEqual(WINDOW_WIND.fixed,[[395,214,194,122],[515,90,145,176],[837,259,406,257]]);
-  assert.equal(WINDOW_WIND.source,'/assets/room/window-foliage-v7/foliage-frames.webp');
-  assert.equal(WINDOW_WIND.still,'/assets/room/window-foliage-v7/foliage-still.webp');
+  assert.equal(WINDOW_WIND.source,'/assets/room/window-foliage-v8/foliage-frames.webp');
+  assert.equal(WINDOW_WIND.still,'/assets/room/window-foliage-v8/foliage-still.webp');
   assert.equal(WINDOW_WIND.fps,12);assert.equal(WINDOW_WIND.frames,72);
   assert.equal(WINDOW_WIND.columns,12);assert.equal(WINDOW_WIND.rows,6);
   assert.equal(WINDOW_WIND.frames/WINDOW_WIND.fps*1000,6000);
@@ -22,10 +22,10 @@ test('Outdoor foliage frames retain the approved window registration with twelve
 });
 
 test('Outdoor animation exports seventy-two chronological opaque whole-scene cels and a clean still',async()=>{
-  const manifest=JSON.parse(await readFile(new URL('assets/room/window-foliage-v7/provenance.json',root),'utf8'));
+  const manifest=JSON.parse(await readFile(new URL('assets/room/window-foliage-v8/provenance.json',root),'utf8'));
   const atlas=await readFile(new URL(WINDOW_WIND.source.slice(1),root));
   const still=await readFile(new URL(WINDOW_WIND.still.slice(1),root));
-  assert.equal(manifest.version,7);assert.equal(manifest.format,'opaque-window-cels');
+  assert.equal(manifest.version,8);assert.equal(manifest.format,'opaque-window-cels');
   assert.deepEqual(manifest.sourceBox,WINDOW_WIND.box);assert.deepEqual(manifest.frameSize,[628,304]);
   assert.deepEqual(manifest.dimensions,[WINDOW_WIND.columns*628,WINDOW_WIND.rows*304]);
   assert.equal(manifest.frames,WINDOW_WIND.frames);assert.equal(manifest.columns,WINDOW_WIND.columns);assert.equal(manifest.rows,WINDOW_WIND.rows);assert.equal(manifest.fps,WINDOW_WIND.fps);
@@ -35,7 +35,7 @@ test('Outdoor animation exports seventy-two chronological opaque whole-scene cel
   const geometry=manifest.sourceGeometry,chronology=manifest.chronologicalPose,support=manifest.anchoredSupport;
   const rigBytes=await readFile(new URL(geometry.editableRig,repoRoot)),rig=JSON.parse(rigBytes);
   assert.equal(createHash('sha256').update(rigBytes).digest('hex'),geometry.rigSha256,'the provenance must identify the exact editable geometry shipped with the frames');
-  assert.equal(rig.version,7);assert.equal(rig.kind,'native-editable-foliage-rig');assert.deepEqual(rig.frameSize,[628,304]);
+  assert.equal(rig.version,8);assert.equal(rig.kind,'native-editable-foliage-rig');assert.deepEqual(rig.frameSize,[628,304]);
   assert.equal(rig.motion.frames,WINDOW_WIND.frames);assert.equal(rig.motion.fps,WINDOW_WIND.fps);assert.equal(rig.motion.loopMs,6000);
   const leaves=rig.sprays.flatMap(spray=>spray.leaves),leafIds=leaves.map(leaf=>leaf.id),twigIds=rig.sprays.map(spray=>`${spray.id}-twig`);
   assert(rig.sprays.length>0&&leaves.length>0,'wind motion needs persistent source geometry');
@@ -70,7 +70,7 @@ test('Outdoor animation exports seventy-two chronological opaque whole-scene cel
 });
 
 test('Spatial gust hierarchy retains fixed attachments, designed recovery and sampled loop continuity',async()=>{
-  const manifest=JSON.parse(await readFile(new URL('assets/room/window-foliage-v7/provenance.json',root),'utf8'));
+  const manifest=JSON.parse(await readFile(new URL('assets/room/window-foliage-v8/provenance.json',root),'utf8'));
   const rig=JSON.parse(await readFile(new URL(manifest.sourceGeometry.editableRig,repoRoot),'utf8'));
   const {geometryAudit:audit}=manifest.hierarchy;
   assert(manifest.combinedDecodedBytes<64*1024*1024,'atlas and fallback together must stay within the native decode budget');
@@ -95,6 +95,23 @@ test('Spatial gust hierarchy retains fixed attachments, designed recovery and sa
   assert(audit.boundary.incomingVelocityChange<=audit.boundary.maxInteriorVelocityChange);
   assert(audit.boundary.outgoingVelocityChange<=audit.boundary.maxInteriorVelocityChange);
   assert.equal(manifest.lastFirstMotionCheck.from,71);assert.equal(manifest.lastFirstMotionCheck.to,0);
+});
+
+test('The Chat Check art pass preserves the approved gust timing, attachments and response hierarchy',async()=>{
+  const prior=JSON.parse(await readFile(new URL('assets/room/window-foliage-v7/foliage-rig.json',root),'utf8'));
+  const current=JSON.parse(await readFile(new URL('assets/room/window-foliage-v8/foliage-rig.json',root),'utf8'));
+  assert.deepEqual(current.wind,prior.wind,'art integration cannot silently retime the shared gust');
+  assert.deepEqual(current.parents,prior.parents,'related supports retain their response hierarchy');
+  assert.deepEqual(current.drawing.palette,prior.drawing.palette,'the room palette stays authoritative');
+  assert.equal(current.sprays.length,prior.sprays.length);
+  for(const [i,spray]of current.sprays.entries()){
+    const old=prior.sprays[i];assert.equal(spray.id,old.id);assert.deepEqual(spray.anchor,old.anchor);
+    for(const field of ['parent','amplitude','stiffness'])assert.equal(spray[field],old[field]);
+    assert.deepEqual(spray.leaves.map(l=>l.id),old.leaves.map(l=>l.id),'polish changes overlap, not leaf identity/count');
+    for(const [j,leaf]of spray.leaves.entries())for(const field of ['petioleLag','midribLag','tipLag','flutterCycles','flutterPhase']){
+      assert.equal(leaf[field],old.leaves[j][field],`${leaf.id}: preserve ${field}`);
+    }
+  }
 });
 
 function windCanvasFixture({image,frames,still,loadFrames,loadStill,copy=false}={}) {

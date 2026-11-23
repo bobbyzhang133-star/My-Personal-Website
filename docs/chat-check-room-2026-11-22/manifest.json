@@ -1,6 +1,6 @@
 {
   "status": "final-evidence-attached",
-  "refreshed": "2026-11-23T01:49:07.704Z",
+  "refreshed": "2026-11-23T03:50:02.046Z",
   "baseCommit": "91df757",
   "scope": "Exact current wind module/native assets and docs review harness; selected current local integration excerpts, not a complete local-application snapshot.",
   "player": {
@@ -14,8 +14,8 @@
     "frames": 72,
     "columns": 12,
     "rows": 6,
-    "source": "/assets/room/window-foliage-v7/foliage-frames.webp",
-    "still": "/assets/room/window-foliage-v7/foliage-still.webp",
+    "source": "/assets/room/window-foliage-v8/foliage-frames.webp",
+    "still": "/assets/room/window-foliage-v8/foliage-still.webp",
     "panes": [
       [
         362,
@@ -76,17 +76,61 @@
     ]
   },
   "candidate": {
-    "version": "v7",
+    "version": "v8",
     "decodedAtlasBytes": 54982656,
     "decodedAtlasMiB": 52.435546875,
-    "expectedNativeV7": true
+    "nativeLayoutValid": true,
+    "expectedNativeV7": false,
+    "expectedNativeV8": true
   },
+  "nativeBuilder": {
+    "path": "source/scripts/build-window-gust-polish.mjs",
+    "originalPath": "scripts/build-window-gust-polish.mjs"
+  },
+  "retainedBaselines": [
+    {
+      "version": "v7",
+      "status": "previous reviewed snapshot retained unchanged",
+      "sources": [
+        {
+          "path": "source/scripts/build-window-gust.mjs",
+          "bytes": 35785,
+          "sha256": "a113b9acee93fc78de01fca0377c1bcf37e9a8b2f0674cad0c79d5b520b8429e",
+          "retainedBaseline": true
+        },
+        {
+          "path": "source/assets/room/window-foliage-v7/foliage-rig.json",
+          "bytes": 100878,
+          "sha256": "cb6d3d9d1af8fa39281bc9b74f93e7ad29f80c0da566cf3a668eb1cb4fbd3acd",
+          "retainedBaseline": true
+        },
+        {
+          "path": "source/assets/room/window-foliage-v7/provenance.json",
+          "bytes": 52311,
+          "sha256": "9d12f6527f7388a2a36583a79233fe0efe3779cd55f63071c3bbb6d073e6001f",
+          "retainedBaseline": true
+        },
+        {
+          "path": "source/assets/room/window-foliage-v7/foliage-frames.webp",
+          "bytes": 4147798,
+          "sha256": "a59f8f415820843c770d7fc6c0334da13ea4478f5c0cdb8e5c708c375f13f355",
+          "retainedBaseline": true
+        },
+        {
+          "path": "source/assets/room/window-foliage-v7/foliage-still.webp",
+          "bytes": 202552,
+          "sha256": "57d713c79ee7b30ce3db167169e3663776372236967cede5c8de33df49ed1948",
+          "retainedBaseline": true
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "originalPath": "public/portfolio/assets/js/scenes/window-wind.js",
       "path": "source/assets/js/scenes/window-wind.js",
       "bytes": 6896,
-      "sha256": "677936ac38c0b2626c815372a2515823d2ed51ac78ec7b54893ba45b01c51731",
+      "sha256": "25de93ffb2a8dadfeddb975a86506b4c0c452f9ca967896d0a64b2465f5149ed",
       "exactCopy": true
     },
     {
@@ -111,56 +155,56 @@
       "exactCopy": true
     },
     {
-      "originalPath": "scripts/build-window-gust.mjs",
-      "path": "source/scripts/build-window-gust.mjs",
-      "bytes": 35785,
-      "sha256": "a113b9acee93fc78de01fca0377c1bcf37e9a8b2f0674cad0c79d5b520b8429e",
+      "originalPath": "scripts/build-window-gust-polish.mjs",
+      "path": "source/scripts/build-window-gust-polish.mjs",
+      "bytes": 32834,
+      "sha256": "c938bb72b1973b025dae490fdafc8f7cf25b59765971d477857df622a6e7ff72",
       "exactCopy": true
     },
     {
       "originalPath": "tests/window-wind.test.mjs",
       "path": "source/tests/window-wind.test.mjs",
-      "bytes": 29527,
-      "sha256": "ed4f411f6c8f4747b50d60948ace10a237b1cb8d5166311975e472ff7a9ba0fd",
+      "bytes": 30848,
+      "sha256": "a31536c193ae0acbb61e70221055322f1e83b58213571fccd9bd9cdc92e61a44",
       "exactCopy": true
     },
     {
-      "originalPath": "public/portfolio/assets/room/window-foliage-v7/foliage-frames.webp",
-      "path": "source/assets/room/window-foliage-v7/foliage-frames.webp",
-      "bytes": 4147798,
-      "sha256": "a59f8f415820843c770d7fc6c0334da13ea4478f5c0cdb8e5c708c375f13f355",
+      "originalPath": "public/portfolio/assets/room/window-foliage-v8/foliage-frames.webp",
+      "path": "source/assets/room/window-foliage-v8/foliage-frames.webp",
+      "bytes": 4001666,
+      "sha256": "632b810c1da0b2db6230309d5023abece27b910d2528a2b2b0acff39c57c682e",
       "exactCopy": true
     },
     {
-      "originalPath": "public/portfolio/assets/room/window-foliage-v7/foliage-still.webp",
-      "path": "source/assets/room/window-foliage-v7/foliage-still.webp",
-      "bytes": 202552,
-      "sha256": "57d713c79ee7b30ce3db167169e3663776372236967cede5c8de33df49ed1948",
+      "originalPath": "public/portfolio/assets/room/window-foliage-v8/foliage-still.webp",
+      "path": "source/assets/room/window-foliage-v8/foliage-still.webp",
+      "bytes": 202960,
+      "sha256": "1a499e8dc8e7b0e1584f5737fcdbacf97c61e95416425f0188900b13fdd34668",
       "exactCopy": true
     },
     {
-      "originalPath": "public/portfolio/assets/room/window-foliage-v7/foliage-rig.json",
-      "path": "source/assets/room/window-foliage-v7/foliage-rig.json",
-      "bytes": 100878,
-      "sha256": "cb6d3d9d1af8fa39281bc9b74f93e7ad29f80c0da566cf3a668eb1cb4fbd3acd",
+      "originalPath": "public/portfolio/assets/room/window-foliage-v8/foliage-rig.json",
+      "path": "source/assets/room/window-foliage-v8/foliage-rig.json",
+      "bytes": 104585,
+      "sha256": "db8ec532733e959a77a46af4315ecc3e283823756f379b11a0f2b03a47f4435b",
       "exactCopy": true
     },
     {
-      "originalPath": "public/portfolio/assets/room/window-foliage-v7/provenance.json",
-      "path": "source/assets/room/window-foliage-v7/provenance.json",
-      "bytes": 52311,
-      "sha256": "9d12f6527f7388a2a36583a79233fe0efe3779cd55f63071c3bbb6d073e6001f",
+      "originalPath": "public/portfolio/assets/room/window-foliage-v8/provenance.json",
+      "path": "source/assets/room/window-foliage-v8/provenance.json",
+      "bytes": 52332,
+      "sha256": "ed902104b812f2cdc8acb538f50d966829c9c0750ac86579aabf284c467ac511",
       "exactCopy": true
     }
   ],
   "localIntegrationSources": [
     {
       "path": "public/portfolio/assets/js/scenes/room.js",
-      "sha256": "7b102ba2c4682b096069aa787ad30ed9b8d14afc7f5e9bd2da670975a2dc34a6"
+      "sha256": "e86283b82f72017489fe0c4b8cbf9131e1fe9e609ea0ee1c809fde991f85034b"
     },
     {
       "path": "public/portfolio/assets/js/scenes/camera-live.js",
-      "sha256": "71fca25f6e2628d10b9ede8e0deabfd06215e077eb5c7a1df1f5dea59e931097"
+      "sha256": "adc7411ab544d992c1d1b8f382773c7fd9ff2ba2deeca5f3526d84015ea69a7b"
     },
     {
       "path": "public/portfolio/assets/css/game-shell.css",
@@ -266,14 +310,158 @@
       "sha256": "2a4a21ea0f446f0f120685e00470c9417990a3423249a508cfa2616ea04b053e"
     },
     {
-      "title": "verification",
-      "path": "evidence/verification.md",
+      "title": "route regressions",
+      "path": "evidence/route-regressions.json",
+      "bytes": 16821,
+      "sha256": "9e42ea5b80b13388f15f42decaa78131402dff2da88d4d69045c579d99539cc7"
+    },
+    {
+      "title": "v7 verification",
+      "path": "evidence/v7-verification.md",
       "bytes": 3931,
       "sha256": "9eba226cdc741f46d59b2b47c9d390294656ba974499a71fff44638a2f2cafc4"
+    },
+    {
+      "title": "v8/actual native cycle",
+      "path": "evidence/v8/actual-native-cycle.png",
+      "bytes": 1300735,
+      "sha256": "65d2577ccef494478cc229048dc4cbd980ef6631aad48d55c78ccd46692edfed"
+    },
+    {
+      "title": "v8/actual window cycle",
+      "path": "evidence/v8/actual-window-cycle.webm",
+      "bytes": 414572,
+      "sha256": "0e0cdf3a711e1af624a76dbeaff809dc83ced7c8ec2bf8af22073be1f9de6b49"
+    },
+    {
+      "title": "v8/boundary right native",
+      "path": "evidence/v8/boundary-right-native.png",
+      "bytes": 50845,
+      "sha256": "5109f6c5fa4991c297b4402c9153dc36efc7ee3bab15ff4270dde5929fc32648"
+    },
+    {
+      "title": "v8/browser results",
+      "path": "evidence/v8/browser-results.json",
+      "bytes": 9495,
+      "sha256": "bd44d2d64d65c683f045b07bbbf98344cf1ee5d3111ad9caa3907caab1da9dbb"
+    },
+    {
+      "title": "v8/computer edge",
+      "path": "evidence/v8/computer-edge.png",
+      "bytes": 80668,
+      "sha256": "ecc6af6115693570ed9f8f16262dcea49e90feedccec0cde419837f84adde1c3"
+    },
+    {
+      "title": "v8/desktop",
+      "path": "evidence/v8/desktop.png",
+      "bytes": 1051539,
+      "sha256": "259892216c627684499611af58f3dc03ef6058e3066f989c2d9c143a7b062fbb"
+    },
+    {
+      "title": "v8/geometry polish comparison",
+      "path": "evidence/v8/geometry-polish-comparison.json",
+      "bytes": 9128,
+      "sha256": "857824ac98bf67e6dbcd9f87d1555d64097153b29c633d3ca618003d03921f4f"
+    },
+    {
+      "title": "v8/geometry validation",
+      "path": "evidence/v8/geometry-validation.json",
+      "bytes": 676,
+      "sha256": "f1c5d34097bbe1e49d84cb6e954200c3b8d9899bc874d4424529219f19849897"
+    },
+    {
+      "title": "v8/handoff",
+      "path": "evidence/v8/handoff.json",
+      "bytes": 1108,
+      "sha256": "a96402c0c14531c0032299a0be243339fecac2a4e3f5802b27172d91c6ba12c3"
+    },
+    {
+      "title": "v8/landscape",
+      "path": "evidence/v8/landscape.png",
+      "bytes": 430896,
+      "sha256": "a92e7de1e5df4e1883613158569ef3506302e10ad09ab10da13abd31a3db7fa4"
+    },
+    {
+      "title": "v8/leaf form 6x",
+      "path": "evidence/v8/leaf-form-6x.png",
+      "bytes": 748,
+      "sha256": "d5d146a0cb8e2f202e6dad848b1edffecd8032f569de3afc844b5435e3e16bec"
+    },
+    {
+      "title": "v8/leaf form review",
+      "path": "evidence/v8/leaf-form-review.json",
+      "bytes": 2392,
+      "sha256": "0df87181ad1c436df2f9862f616174a6c2a158fc83b4d0c06f0814847a20fb58"
+    },
+    {
+      "title": "v8/normal repeated",
+      "path": "evidence/v8/normal-repeated.png",
+      "bytes": 1813957,
+      "sha256": "eb83728e639e85c3839862338344e78c31c7fbd90c168922300d3a4c765da68b"
+    },
+    {
+      "title": "v8/pixel checks",
+      "path": "evidence/v8/pixel-checks.json",
+      "bytes": 7848,
+      "sha256": "2851d48e43b86e5a39b3bacedd8a0eadc26365bd97e73138be30e71f5c9069c8"
+    },
+    {
+      "title": "v8/playback review",
+      "path": "evidence/v8/playback-review.json",
+      "bytes": 1057,
+      "sha256": "84e9e918c7fac0495e8472e5374af41e2bceb3834b93f93f131af5b89c3e2698"
+    },
+    {
+      "title": "v8/portrait",
+      "path": "evidence/v8/portrait.png",
+      "bytes": 354027,
+      "sha256": "0ca374a9f93744b9770be90735838de4a16647d5f1a9216f1f0dd6cc54356965"
+    },
+    {
+      "title": "v8/quarter speed",
+      "path": "evidence/v8/quarter-speed.png",
+      "bytes": 1813957,
+      "sha256": "eb83728e639e85c3839862338344e78c31c7fbd90c168922300d3a4c765da68b"
+    },
+    {
+      "title": "v8/route regressions",
+      "path": "evidence/v8/route-regressions.json",
+      "bytes": 25173,
+      "sha256": "d655b7069b5db5820205bc85e1fb2304f2868b1f8909c0c3ad9db9f19b0caa8b"
+    },
+    {
+      "title": "v8/v7 v8 native comparison",
+      "path": "evidence/v8/v7-v8-native-comparison.png",
+      "bytes": 303671,
+      "sha256": "4ec1322aa4b321ab1c8b576c342f61115285dc9571a4f065cde03594af69931f"
+    },
+    {
+      "title": "v8/wind source unchanged",
+      "path": "evidence/v8/wind-source-unchanged.json",
+      "bytes": 601,
+      "sha256": "11fa23548077905721b4181f81e6d6568f682846fd994f1f2ff08c8db26561a2"
+    },
+    {
+      "title": "verification",
+      "path": "evidence/verification.md",
+      "bytes": 5500,
+      "sha256": "a3b58d6a79fea8c1e675787d8d6fdb5c626ace420c77090abd60b3b4ce4f1804"
     }
   ],
-  "verification": "See evidence/verification.md: integrated local v7 browser motion/pixels/responsive/handoff, 165 Node regressions, scoped lint/build/release; not a whole-application GitHub snapshot.",
+  "verification": "Current v8 checks, actual execution and limits are recorded in evidence/verification.md; this is not a whole-application GitHub snapshot.",
   "verificationReceipt": "evidence/verification.md",
+  "evidenceCandidateVersion": "v8",
+  "testCandidateVersion": "v8",
+  "focusedRegressionCount": 16,
+  "routeReceipt": {
+    "path": "evidence/v8/route-regressions.json",
+    "release": "249462b8cfaf",
+    "status": "pass",
+    "requiredFlowsPassed": 9,
+    "requiredFlowCount": 9,
+    "optionalFilmsBack": "pass",
+    "optionalFilmsForward": "pass"
+  },
   "limits": [
     "Main GitHub application baseline differs from the current local Room.",
     "The harness exercises the actual wind player and native window field, not all Room transitions or lighting.",

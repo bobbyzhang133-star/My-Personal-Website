@@ -1,0 +1,70 @@
+[
+  {
+    "rate": 1,
+    "requestedCycles": 2,
+    "wraps": 1,
+    "decodedFrames": 156,
+    "mediaDuration": 6.430598,
+    "wallDuration": 12938.59999999404,
+    "samples": [
+      {
+        "slot": 0,
+        "time": 0.18
+      },
+      {
+        "slot": 1,
+        "time": 1.247
+      },
+      {
+        "slot": 2,
+        "time": 2.431
+      },
+      {
+        "slot": 3,
+        "time": 3.682
+      },
+      {
+        "slot": 4,
+        "time": 4.848
+      },
+      {
+        "slot": 5,
+        "time": 6.264
+      }
+    ]
+  },
+  {
+    "rate": 0.25,
+    "requestedCycles": 1,
+    "wraps": 0,
+    "decodedFrames": 77,
+    "mediaDuration": 6.430598,
+    "wallDuration": 25698.5,
+    "samples": [
+      {
+        "slot": 0,
+        "time": 0.18
+      },
+      {
+        "slot": 1,
+        "time": 1.247
+      },
+      {
+        "slot": 2,
+        "time": 2.431
+      },
+      {
+        "slot": 3,
+        "time": 3.682
+      },
+      {
+        "slot": 4,
+        "time": 4.848
+      },
+      {
+        "slot": 5,
+        "time": 6.264
+      }
+    ]
+  }
+]

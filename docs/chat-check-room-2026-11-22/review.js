@@ -23,7 +23,7 @@ for(const [label,value] of [['Artwork',version],['Cels',WINDOW_WIND.frames],['Ra
 metadata.firstElementChild?.remove();
 
 function availability(){
-  document.documentElement.dataset.motion=reduced.checked?'reduced':'full';
+  document.documentElement.dataset.motion=reduced.checked||media.matches?'reduced':'full';
   view.setAvailable(!paused&&!document.hidden);
   pause.setAttribute('aria-pressed',String(paused));
   pause.textContent=paused?'Resume animation':'Pause animation';

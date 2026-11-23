@@ -1,0 +1,829 @@
+{
+  "date": "2026-11-22",
+  "timezone": "America/Los_Angeles",
+  "preview": "http://127.0.0.1:4174/",
+  "release": "249462b8cfaf",
+  "tool": "Playwright MCP",
+  "isolatedContext": "v8-route-regressions",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "status": "pass",
+  "groupedChecks": 9,
+  "passed": 9,
+  "scope": "Final-release route regression after v8 runtime integration. Actual direct details, visible links/buttons, normal category/detail return, professional menu return, supported browser history, and keyboard entry/return. Root task owns normal/quarter-speed motion, responsive/static-all72, exact AI-copy, Node/build/release verification.",
+  "flows": [
+    {
+      "id": "direct-games",
+      "family": "games",
+      "status": "pass",
+      "steps": [
+        "Direct load /games/one-last-bird.html",
+        "Visible ← Characters link → /games/",
+        "Visible Room button → /"
+      ],
+      "room": {
+        "url": "http://127.0.0.1:4174/",
+        "title": "Creative Room — Bobby Zhang",
+        "settled": true,
+        "waitedMs": 0,
+        "release": "http://127.0.0.1:4174/assets/js/site.js?v=249462b8cfaf",
+        "objects": [
+          {
+            "name": "Games",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Films",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Research",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Music",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "AI",
+            "found": true,
+            "visible": true
+          }
+        ],
+        "wind": {
+          "width": 628,
+          "height": 304,
+          "dataset": {
+            "windowWind": "",
+            "windPlaying": "true",
+            "windTime": "2717",
+            "windFrame": "32",
+            "windMode": "drawn",
+            "windSource": "atlas",
+            "windReady": "true"
+          }
+        },
+        "failedImages": [],
+        "windResources": [
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp",
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp"
+        ]
+      },
+      "checks": {
+        "roomUrl": true,
+        "settled": true,
+        "releaseCurrent": true,
+        "fiveObjects": true,
+        "atlasReady": true,
+        "windPlaying": true,
+        "v8Asset": true,
+        "noImageFailures": true
+      }
+    },
+    {
+      "id": "direct-films",
+      "family": "films",
+      "status": "pass",
+      "steps": [
+        "Direct load /films/air-dynamics.html",
+        "Visible ← Back to films link → /films/",
+        "Visible Room button → /"
+      ],
+      "room": {
+        "url": "http://127.0.0.1:4174/",
+        "title": "Creative Room — Bobby Zhang",
+        "settled": true,
+        "waitedMs": 0,
+        "release": "http://127.0.0.1:4174/assets/js/site.js?v=249462b8cfaf",
+        "objects": [
+          {
+            "name": "Games",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Films",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Research",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Music",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "AI",
+            "found": true,
+            "visible": true
+          }
+        ],
+        "wind": {
+          "width": 628,
+          "height": 304,
+          "dataset": {
+            "windowWind": "",
+            "windPlaying": "true",
+            "windTime": "283",
+            "windFrame": "3",
+            "windMode": "drawn",
+            "windSource": "atlas",
+            "windReady": "true"
+          }
+        },
+        "windResources": [
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp",
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp"
+        ],
+        "failedImages": []
+      },
+      "checks": {
+        "roomUrl": true,
+        "settled": true,
+        "releaseCurrent": true,
+        "fiveObjects": true,
+        "atlasReady": true,
+        "windPlaying": true,
+        "v8Asset": true,
+        "noImageFailures": true
+      }
+    },
+    {
+      "id": "direct-research",
+      "family": "research",
+      "status": "pass",
+      "steps": [
+        "Direct load /research/gamification.html",
+        "Visible ← Back to Field Notes link → /research/",
+        "Visible Room button → /"
+      ],
+      "room": {
+        "url": "http://127.0.0.1:4174/",
+        "title": "Creative Room — Bobby Zhang",
+        "settled": true,
+        "waitedMs": 0,
+        "release": "http://127.0.0.1:4174/assets/js/site.js?v=249462b8cfaf",
+        "objects": [
+          {
+            "name": "Games",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Films",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Research",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Music",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "AI",
+            "found": true,
+            "visible": true
+          }
+        ],
+        "wind": {
+          "width": 628,
+          "height": 304,
+          "dataset": {
+            "windowWind": "",
+            "windPlaying": "true",
+            "windTime": "833",
+            "windFrame": "9",
+            "windMode": "drawn",
+            "windSource": "atlas",
+            "windReady": "true"
+          }
+        },
+        "windResources": [
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp",
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp"
+        ],
+        "failedImages": []
+      },
+      "checks": {
+        "roomUrl": true,
+        "settled": true,
+        "releaseCurrent": true,
+        "fiveObjects": true,
+        "atlasReady": true,
+        "windPlaying": true,
+        "v8Asset": true,
+        "noImageFailures": true
+      }
+    },
+    {
+      "id": "direct-music",
+      "family": "music",
+      "status": "pass",
+      "steps": [
+        "Direct load /music/that-girl.html",
+        "Visible ← Back to music link → /music/",
+        "Visible Room button → /"
+      ],
+      "room": {
+        "url": "http://127.0.0.1:4174/",
+        "title": "Creative Room — Bobby Zhang",
+        "settled": true,
+        "waitedMs": 0,
+        "release": "http://127.0.0.1:4174/assets/js/site.js?v=249462b8cfaf",
+        "objects": [
+          {
+            "name": "Games",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Films",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Research",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Music",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "AI",
+            "found": true,
+            "visible": true
+          }
+        ],
+        "wind": {
+          "width": 628,
+          "height": 304,
+          "dataset": {
+            "windowWind": "",
+            "windPlaying": "true",
+            "windTime": "1700",
+            "windFrame": "20",
+            "windMode": "drawn",
+            "windSource": "atlas",
+            "windReady": "true"
+          }
+        },
+        "windResources": [
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp",
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp"
+        ],
+        "failedImages": []
+      },
+      "checks": {
+        "roomUrl": true,
+        "settled": true,
+        "releaseCurrent": true,
+        "fiveObjects": true,
+        "atlasReady": true,
+        "windPlaying": true,
+        "v8Asset": true,
+        "noImageFailures": true
+      }
+    },
+    {
+      "id": "direct-ai",
+      "family": "ai",
+      "status": "pass",
+      "steps": [
+        "Direct load /ai/game-builder-free.html",
+        "Visible ← Back to AI link → /ai/",
+        "Visible Room button → /"
+      ],
+      "room": {
+        "url": "http://127.0.0.1:4174/",
+        "title": "Creative Room — Bobby Zhang",
+        "settled": true,
+        "waitedMs": 1,
+        "release": "http://127.0.0.1:4174/assets/js/site.js?v=249462b8cfaf",
+        "objects": [
+          {
+            "name": "Games",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Films",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Research",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Music",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "AI",
+            "found": true,
+            "visible": true
+          }
+        ],
+        "wind": {
+          "width": 628,
+          "height": 304,
+          "dataset": {
+            "windowWind": "",
+            "windPlaying": "true",
+            "windTime": "2533",
+            "windFrame": "30",
+            "windMode": "drawn",
+            "windSource": "atlas",
+            "windReady": "true"
+          }
+        },
+        "windResources": [
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp",
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp"
+        ],
+        "failedImages": []
+      },
+      "checks": {
+        "roomUrl": true,
+        "settled": true,
+        "releaseCurrent": true,
+        "fiveObjects": true,
+        "atlasReady": true,
+        "windPlaying": true,
+        "v8Asset": true,
+        "noImageFailures": true
+      }
+    }
+  ],
+  "additionalChecks": [
+    {
+      "id": "normal-games-detail-return",
+      "status": "pass",
+      "steps": [
+        "Room Games object → /games/",
+        "Visible Open One Last Bird link → /games/one-last-bird.html",
+        "Visible ← Characters link → /games/",
+        "Visible Room button → /"
+      ],
+      "room": {
+        "url": "http://127.0.0.1:4174/",
+        "title": "Creative Room — Bobby Zhang",
+        "settled": true,
+        "waitedMs": 0,
+        "release": "http://127.0.0.1:4174/assets/js/site.js?v=249462b8cfaf",
+        "objects": [
+          {
+            "name": "Games",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Films",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Research",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Music",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "AI",
+            "found": true,
+            "visible": true
+          }
+        ],
+        "wind": {
+          "width": 628,
+          "height": 304,
+          "dataset": {
+            "windowWind": "",
+            "windPlaying": "true",
+            "windTime": "1633",
+            "windFrame": "19",
+            "windMode": "drawn",
+            "windSource": "atlas",
+            "windReady": "true"
+          }
+        },
+        "failedImages": [],
+        "windResources": [
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp",
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp"
+        ]
+      },
+      "checks": {
+        "roomUrl": true,
+        "settled": true,
+        "releaseCurrent": true,
+        "fiveObjects": true,
+        "atlasReady": true,
+        "windPlaying": true,
+        "v8Asset": true,
+        "noImageFailures": true
+      }
+    },
+    {
+      "id": "professional-projects-menu-return",
+      "status": "pass",
+      "steps": [
+        "Room Menu → Projects Mission Board",
+        "Projects Player Menu → Return to Room Creative Studio"
+      ],
+      "room": {
+        "url": "http://127.0.0.1:4174/",
+        "title": "Creative Room — Bobby Zhang",
+        "settled": true,
+        "waitedMs": 0,
+        "release": "http://127.0.0.1:4174/assets/js/site.js?v=249462b8cfaf",
+        "objects": [
+          {
+            "name": "Games",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Films",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Research",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Music",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "AI",
+            "found": true,
+            "visible": true
+          }
+        ],
+        "wind": {
+          "width": 628,
+          "height": 304,
+          "dataset": {
+            "windowWind": "",
+            "windPlaying": "true",
+            "windTime": "3366",
+            "windFrame": "40",
+            "windMode": "drawn",
+            "windSource": "atlas",
+            "windReady": "true"
+          }
+        },
+        "windResources": [
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp",
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp"
+        ],
+        "failedImages": []
+      },
+      "checks": {
+        "roomUrl": true,
+        "settled": true,
+        "releaseCurrent": true,
+        "fiveObjects": true,
+        "atlasReady": true,
+        "windPlaying": true,
+        "v8Asset": true,
+        "noImageFailures": true
+      }
+    },
+    {
+      "id": "films-browser-back-forward",
+      "status": "pass",
+      "steps": [
+        "Room Films link → /films/; waited for Films · Archive scene active",
+        "Visible Room button → /",
+        "Actual Playwright page.goBack() → /films/; waited for settled archive status",
+        "Actual Playwright page.goForward() → /; awaited five visible objects and playing v8 atlas"
+      ],
+      "method": "Supported browser-history APIs; no page keyboard shortcut or app-internal state manipulation.",
+      "before": {
+        "url": "http://127.0.0.1:4174/",
+        "title": "Creative Room — Bobby Zhang",
+        "settled": true,
+        "waitedMs": 0,
+        "release": "http://127.0.0.1:4174/assets/js/site.js?v=249462b8cfaf",
+        "objects": [
+          {
+            "name": "Games",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Films",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Research",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Music",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "AI",
+            "found": true,
+            "visible": true
+          }
+        ],
+        "wind": {
+          "width": 628,
+          "height": 304,
+          "dataset": {
+            "windowWind": "",
+            "windPlaying": "true",
+            "windTime": "8250",
+            "windFrame": "26",
+            "windMode": "drawn",
+            "windSource": "atlas",
+            "windReady": "true"
+          }
+        },
+        "windResources": [
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp",
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp"
+        ],
+        "failedImages": []
+      },
+      "after": {
+        "url": "http://127.0.0.1:4174/",
+        "title": "Creative Room — Bobby Zhang",
+        "settled": true,
+        "waitedMs": 0,
+        "release": "http://127.0.0.1:4174/assets/js/site.js?v=249462b8cfaf",
+        "objects": [
+          {
+            "name": "Games",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Films",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Research",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Music",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "AI",
+            "found": true,
+            "visible": true
+          }
+        ],
+        "wind": {
+          "width": 628,
+          "height": 304,
+          "dataset": {
+            "windowWind": "",
+            "windPlaying": "true",
+            "windTime": "15549",
+            "windFrame": "42",
+            "windMode": "drawn",
+            "windSource": "atlas",
+            "windReady": "true"
+          }
+        },
+        "windResources": [
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp",
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp"
+        ],
+        "failedImages": []
+      },
+      "checks": {
+        "roomUrl": true,
+        "settled": true,
+        "releaseCurrent": true,
+        "fiveObjects": true,
+        "atlasReady": true,
+        "windPlaying": true,
+        "v8Asset": true,
+        "noImageFailures": true
+      }
+    },
+    {
+      "id": "keyboard-research-return",
+      "status": "pass",
+      "steps": [
+        "From focused Films object, Tab focused Research (verified name).",
+        "Enter → /research/; waited for Research · Field Notes scene active.",
+        "Shift+Tab focused ↙ Room button (verified name).",
+        "Enter returned to settled Room."
+      ],
+      "room": {
+        "url": "http://127.0.0.1:4174/",
+        "title": "Creative Room — Bobby Zhang",
+        "settled": true,
+        "waitedMs": 0,
+        "release": "http://127.0.0.1:4174/assets/js/site.js?v=249462b8cfaf",
+        "objects": [
+          {
+            "name": "Games",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Films",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Research",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "Music",
+            "found": true,
+            "visible": true
+          },
+          {
+            "name": "AI",
+            "found": true,
+            "visible": true
+          }
+        ],
+        "wind": {
+          "width": 628,
+          "height": 304,
+          "dataset": {
+            "windowWind": "",
+            "windPlaying": "true",
+            "windTime": "65197",
+            "windFrame": "62",
+            "windMode": "drawn",
+            "windSource": "atlas",
+            "windReady": "true"
+          }
+        },
+        "windResources": [
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp",
+          "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp"
+        ],
+        "failedImages": []
+      },
+      "checks": {
+        "roomUrl": true,
+        "settled": true,
+        "releaseCurrent": true,
+        "fiveObjects": true,
+        "atlasReady": true,
+        "windPlaying": true,
+        "v8Asset": true,
+        "noImageFailures": true
+      }
+    }
+  ],
+  "diagnostics": {
+    "unexpectedConsoleOrPageErrors": [],
+    "knownSeparate": [
+      {
+        "type": "favicon_404",
+        "count": 8,
+        "url": "http://127.0.0.1:4174/favicon.ico"
+      },
+      {
+        "type": "games_view_transition",
+        "count": 2,
+        "message": "Transition was aborted because of invalid state. ViewTransition opt-in disabled",
+        "impact": "Observed around Games navigation. Both direct and normal Games flows completed; retained separately from unexpected regressions."
+      }
+    ],
+    "consoleTotalErrors": 10,
+    "rawConsole": "### Result\nTotal messages: 10 (Errors: 10, Warnings: 0)\n\n[ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4174/favicon.ico:0\n[ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4174/favicon.ico:0\n[ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4174/favicon.ico:0\n[ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4174/favicon.ico:0\n[ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4174/favicon.ico:0\n[ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4174/favicon.ico:0\n[ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4174/favicon.ico:0\n[ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4174/favicon.ico:0\nTransition was aborted because of invalid state. ViewTransition opt-in disabled\nTransition was aborted because of invalid state. ViewTransition opt-in disabled",
+    "network": {
+      "failedOrHttpErrorRows": [],
+      "v8AtlasAndStillResponses": [
+        "702. [GET] http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp => [200] OK",
+        "703. [GET] http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp => [200] OK",
+        "864. [GET] http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp => [200] OK",
+        "865. [GET] http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp => [200] OK",
+        "1029. [GET] http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp => [200] OK",
+        "1030. [GET] http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp => [200] OK",
+        "1198. [GET] http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp => [200] OK",
+        "1199. [GET] http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp => [200] OK"
+      ],
+      "note": "Reported network rows show v8 atlas/still HTTP200. Console favicon404 diagnostics remain explicitly retained even though the returned network list had no failed rows."
+    },
+    "baselineContentObservation": {
+      "route": "/projects/",
+      "text": "${projects.length} primary showcase items across five creative paths. Filter for a fast professional overview.",
+      "classification": "Pre-existing non-routing content defect, outside Home-animation scope.",
+      "baselineEvidence": "Root independently confirmed the literal in HEAD professional-pages.js missionBoard(), line18, before this Home update; baseline parent91df / doc-only313 confirmation supplied in collaboration.",
+      "routeImpact": "None: all19 project cards and Projects Player Menu → Room navigation worked.",
+      "action": "Recorded; not changed by this route audit."
+    }
+  },
+  "blockedCases": [],
+  "finalRoom": {
+    "url": "http://127.0.0.1:4174/",
+    "title": "Creative Room — Bobby Zhang",
+    "settled": true,
+    "waitedMs": 0,
+    "release": "http://127.0.0.1:4174/assets/js/site.js?v=249462b8cfaf",
+    "objects": [
+      {
+        "name": "Games",
+        "found": true,
+        "visible": true
+      },
+      {
+        "name": "Films",
+        "found": true,
+        "visible": true
+      },
+      {
+        "name": "Research",
+        "found": true,
+        "visible": true
+      },
+      {
+        "name": "Music",
+        "found": true,
+        "visible": true
+      },
+      {
+        "name": "AI",
+        "found": true,
+        "visible": true
+      }
+    ],
+    "wind": {
+      "width": 628,
+      "height": 304,
+      "dataset": {
+        "windowWind": "",
+        "windPlaying": "true",
+        "windTime": "65197",
+        "windFrame": "62",
+        "windMode": "drawn",
+        "windSource": "atlas",
+        "windReady": "true"
+      }
+    },
+    "windResources": [
+      "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-frames.webp",
+      "http://127.0.0.1:4174/assets/room/window-foliage-v8/foliage-still.webp"
+    ],
+    "failedImages": []
+  },
+  "assertions": {
+    "allFiveDirectFamiliesPassed": true,
+    "allFourAdditionalGroupsPassed": true,
+    "allReturnsCurrentReleaseAndV8Atlas": true,
+    "noFailedImages": true
+  },
+  "cleanup": {
+    "ownedContextClosed": true,
+    "rootPreviewPageUsed": false,
+    "runtimeEdited": false,
+    "onlyAuthoredReport": "artifacts/window-gust-v8-qa/route-regressions.json"
+  },
+  "limits": [
+    "Desktop Chromium1280×720, not physical-device certification.",
+    "This route-only check does not replace the root task's motion quality, precise pixel-copy, responsive or static coverage evidence.",
+    "Known favicon/Games diagnostics and baseline Projects text are separated rather than hidden."
+  ]
+}

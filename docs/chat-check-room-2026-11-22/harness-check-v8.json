@@ -1,0 +1,379 @@
+{
+  "date": "2026-11-22 America/Los_Angeles",
+  "scope": "Docs-only exact-copy v8 harness. Full Room motion, lighting and routes are separately documented in evidence/verification.md at local runtime 249462b8cfaf.",
+  "tool": "Playwright MCP",
+  "isolatedContext": "room-review-harness-v8",
+  "url": "http://127.0.0.1:4189/docs/chat-check-room-2026-11-22/index.html",
+  "source": {
+    "runtime": "249462b8cfaf",
+    "candidate": {
+      "version": "v8",
+      "decodedAtlasBytes": 54982656,
+      "decodedAtlasMiB": 52.435546875,
+      "nativeLayoutValid": true,
+      "expectedNativeV7": false,
+      "expectedNativeV8": true
+    },
+    "module": {
+      "bytes": 6896,
+      "sha256": "25de93ffb2a8dadfeddb975a86506b4c0c452f9ca967896d0a64b2465f5149ed"
+    },
+    "atlas": {
+      "bytes": 4001666,
+      "sha256": "632b810c1da0b2db6230309d5023abece27b910d2528a2b2b0acff39c57c682e"
+    },
+    "still": {
+      "bytes": 202960,
+      "sha256": "1a499e8dc8e7b0e1584f5737fcdbacf97c61e95416425f0188900b13fdd34668"
+    },
+    "allServedHashesMatchManifest": true,
+    "exactCopiesMatchLocal": true,
+    "focusedRegressionCount": 16,
+    "onlyCurrentV8ResourcesRequested": [
+      "http://127.0.0.1:4189/assets/room/window-foliage-v8/foliage-still.webp",
+      "http://127.0.0.1:4189/assets/room/window-foliage-v8/foliage-frames.webp"
+    ],
+    "retainedV7Atlas": {
+      "path": "source/assets/room/window-foliage-v7/foliage-frames.webp",
+      "bytes": 4147798,
+      "sha256": "a59f8f415820843c770d7fc6c0334da13ea4478f5c0cdb8e5c708c375f13f355",
+      "retainedBaseline": true
+    },
+    "currentAtlasDiffersFromV7": true
+  },
+  "motion": {
+    "observedFrames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "elapsedMs": 6041.600000023842,
+    "visuallyComparedFrames": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      60
+    ],
+    "exactAtlas": {
+      "frame": 53,
+      "differingRGBABytes": 0,
+      "atlasDimensions": [
+        7536,
+        1824
+      ]
+    },
+    "limitation": "Normal playback and six native samples inspected; this harness check does not independently re-certify every full Room art/lifecycle/route claim."
+  },
+  "controls": {
+    "pause": {
+      "windowWind": "",
+      "windTime": "317",
+      "windFrame": "3",
+      "windMode": "drawn",
+      "windSource": "atlas",
+      "windReady": "true",
+      "windPlaying": "false"
+    },
+    "pauseHeld": {
+      "windowWind": "",
+      "windTime": "317",
+      "windFrame": "3",
+      "windMode": "drawn",
+      "windSource": "atlas",
+      "windReady": "true",
+      "windPlaying": "false"
+    },
+    "pauseSampleDelayMs": 200,
+    "resumeAdvancedInEarlierCheck": {
+      "windowWind": "",
+      "windTime": "46865",
+      "windFrame": "58",
+      "windMode": "drawn",
+      "windSource": "atlas",
+      "windReady": "true",
+      "windPlaying": "true"
+    },
+    "simulatedReduced": {
+      "dataset": {
+        "windowWind": "",
+        "windTime": "0",
+        "windFrame": "0",
+        "windMode": "still",
+        "windSource": "still",
+        "windReady": "true",
+        "windPlaying": "false"
+      },
+      "differingRGBABytes": 0
+    },
+    "finalSimulatedState": {
+      "windowWind": "",
+      "windTime": "0",
+      "windFrame": "0",
+      "windMode": "still",
+      "windSource": "still",
+      "windReady": "true",
+      "windPlaying": "false"
+    },
+    "systemReduced": {
+      "windowWind": "",
+      "windTime": "0",
+      "windFrame": "0",
+      "windMode": "still",
+      "windSource": "still",
+      "windReady": "true",
+      "windPlaying": "false"
+    },
+    "systemHeld": {
+      "windowWind": "",
+      "windTime": "0",
+      "windFrame": "0",
+      "windMode": "still",
+      "windSource": "still",
+      "windReady": "true",
+      "windPlaying": "false"
+    },
+    "systemHoldSampleDelayMs": 350,
+    "finalSystemRecheck": {
+      "windowWind": "",
+      "windTime": "0",
+      "windFrame": "0",
+      "windMode": "still",
+      "windSource": "still",
+      "windReady": "true",
+      "windPlaying": "false"
+    },
+    "finalSystemHeld": {
+      "windowWind": "",
+      "windTime": "0",
+      "windFrame": "0",
+      "windMode": "still",
+      "windSource": "still",
+      "windReady": "true",
+      "windPlaying": "false"
+    },
+    "keyboardPause": "true",
+    "keyboardResume": "false"
+  },
+  "resolvedHarnessIssue": {
+    "problem": "During one system-preference transition, the still painted while old playing/time metadata persisted; the settled-state wait timed out.",
+    "fix": "The docs review wrapper now includes its own media.matches when setting the explicit data-motion flag. The exact copied player and main runtime are unchanged.",
+    "verification": "Fresh reload plus two system preference toggles selected frame/time0, playing=false and matching still; held states and normal resume verified."
+  },
+  "responsive": [
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "documentWidth": 1280,
+      "clientWidth": 1280,
+      "canvasBacking": [
+        [
+          628,
+          304
+        ],
+        [
+          628,
+          304
+        ]
+      ],
+      "canvasDisplays": [
+        [
+          578,
+          279.78125
+        ],
+        [
+          578,
+          279.78125
+        ]
+      ],
+      "minimumControlHeight": 44,
+      "badImages": [],
+      "metadata": "Artwork: v8\nCels: 72\nRate: 12 fps\nLoop: 6 seconds\nAtlas: 12 × 6\nDecoded atlas: 52.44 MiB"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "documentWidth": 390,
+      "clientWidth": 390,
+      "canvasBacking": [
+        [
+          628,
+          304
+        ],
+        [
+          628,
+          304
+        ]
+      ],
+      "canvasDisplays": [
+        [
+          344,
+          166.515625
+        ],
+        [
+          344,
+          166.515625
+        ]
+      ],
+      "minimumControlHeight": 44,
+      "badImages": [],
+      "metadata": "Artwork: v8\nCels: 72\nRate: 12 fps\nLoop: 6 seconds\nAtlas: 12 × 6\nDecoded atlas: 52.44 MiB"
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "documentWidth": 844,
+      "clientWidth": 844,
+      "canvasBacking": [
+        [
+          628,
+          304
+        ],
+        [
+          628,
+          304
+        ]
+      ],
+      "canvasDisplays": [
+        [
+          628,
+          304
+        ],
+        [
+          628,
+          304
+        ]
+      ],
+      "minimumControlHeight": 44,
+      "badImages": [],
+      "metadata": "Artwork: v8\nCels: 72\nRate: 12 fps\nLoop: 6 seconds\nAtlas: 12 × 6\nDecoded atlas: 52.44 MiB"
+    }
+  ],
+  "links": {
+    "checks": [
+      {
+        "text": "Packet scope and checks",
+        "href": "http://127.0.0.1:4189/docs/chat-check-room-2026-11-22/README.md",
+        "status": 200
+      },
+      {
+        "text": "Exact source manifest",
+        "href": "http://127.0.0.1:4189/docs/chat-check-room-2026-11-22/manifest.json",
+        "status": 200
+      },
+      {
+        "text": "Current local integration excerpts",
+        "href": "http://127.0.0.1:4189/docs/chat-check-room-2026-11-22/integration-excerpts.md",
+        "status": 200
+      },
+      {
+        "text": "21 inspected examples",
+        "href": "http://127.0.0.1:4189/docs/chat-check-room-2026-11-22/research/index.md",
+        "status": 200
+      }
+    ],
+    "sourceDisclosureWorks": true
+  },
+  "diagnostics": {
+    "pageExceptions": 0,
+    "consoleErrors": 0,
+    "failedRequests": 0,
+    "httpErrors": 0,
+    "testOnlyWarning": "Chromium Canvas2D readback performance hint from pixel comparisons.",
+    "resolvedTestFailure": "Initial system-preference settled-state timeout was investigated and fixed in the docs wrapper; final tests passed."
+  },
+  "checks": {
+    "scopedESLint": "pass",
+    "javascriptSyntax": "pass",
+    "sourceCopyHashes": "pass"
+  },
+  "rootEvidence": {
+    "receipt": "evidence/verification.md",
+    "candidateV8ReceiptRead": true,
+    "reportedSiteAndWindTests": 166,
+    "routeReceipt": "evidence/v8/route-regressions.json",
+    "reportedGroupedRoutesPassed": 9,
+    "reportedGroupedRouteCount": 9,
+    "filmsBackForward": "pass in v8 receipt; earlier v7 Forward remains historical/unverified"
+  },
+  "limits": [
+    "Chromium viewport emulation, not physical-device or screen-reader certification.",
+    "No Git mutation, public deployment or additional Chat Check message."
+  ]
+}

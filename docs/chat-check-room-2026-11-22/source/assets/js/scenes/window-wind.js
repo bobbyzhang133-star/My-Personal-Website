@@ -1,12 +1,12 @@
-import { isReducedMotion } from '../utils.js?v=7b4e2590651c';
+import { isReducedMotion } from '../utils.js?v=249462b8cfaf';
 
 // Opaque outdoor scene cels, registered to the approved 1672 × 941 room.
 // Each cel paints its revealed background as well as the changing foliage.
 // Sample whole drawings; never move separate cutouts, warp or crossfade them.
 export const WINDOW_WIND=Object.freeze({
   box:[350,0,628,304],fps:12,frames:72,columns:12,rows:6,
-  source:'/assets/room/window-foliage-v7/foliage-frames.webp',
-  still:'/assets/room/window-foliage-v7/foliage-still.webp',
+  source:'/assets/room/window-foliage-v8/foliage-frames.webp',
+  still:'/assets/room/window-foliage-v8/foliage-still.webp',
   // QA landmarks only. Cels retain the canonical underpainting and anchors;
   // persistent leaf and twig geometry supplies chronological foliage poses;
   // the authoritative AI sprite above the canvas supplies the laptop outline.

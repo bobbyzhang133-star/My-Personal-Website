@@ -1,17 +1,34 @@
-# Pre-Chat-Check local verification
+# Final local verification after Chat Check
 
-Local runtime: `7b4e2590651c`, http://127.0.0.1:4174/ . This is local-only; no public deployment was made.
+Candidate: v8
+Local runtime: `249462b8cfaf` · [Studio](http://127.0.0.1:4174/?v=249462b8cfaf)
 
-- Research completed before redraw:21 distinct worked examples (7 decoded GIF-frame comparisons,8 normal-playback sample studies,6 worked still/diagram studies). This is not21 fully watched videos. Sources, actual inspection and application notes are in `../research/`.
-- Original native v7 redraw:72 chronological cels at12fps over6seconds, with18 fixed roots/144 persistent leaves,8 related parent groups,3 related contour variants, shared spatial gust, smaller faster response, attachment-to-tip lag and quiet recovery. Original deeper canopy and thick supports remain still. No third-party artwork/code, bitmap warps, reordered frames or crossfades.
-- Art iteration: rejected the first v7 draft's isolated tiny leaf tokens/spokes. Broadened asymmetric overlapping groups, buried support ribbons beneath leaves and varied angular native contours. Compared canonical/v6/v7 at native and actual Room size. Selected exposed tip shapes remain individually readable by design.
-- Native export: exact lossless WebP readback; all72 frame hashes unique; every frame opaque. Protected architecture/fern/laptop/cottage/wood pixels unchanged. Combined decode55,746,304bytes (<64MiB). Root drift0; polygon simplicity and exact pose72/0 geometry/raster closure pass. Maximum adjacent tip travel0.545native pixels. Sampled71→0=0.026px; incoming/outgoing velocity changes0.013/0.011 versus max interior0.120.
-- Playwright MCP integrated Room:1280×720 desktop,390×844 portrait,844×390 landscape. All72 live cels observed in each; desktop11.97changes/second. No broken visible images, grounding failures or outer overflow. Maximum canvas registration error<0.016source pixel.
-- Pixel verification in the actual browser: all72 cels checked against canonical static/support masks; every protected difference0 and full opaque coverage throughout.
-- Actual6.42-second canvas recording replayed at rate1;72 decoded frames and six timed samples inspected. Native live-cel sheet, seam states, representative root-aligned leaf turns, desktop/portrait/landscape and laptop edge compared. Observed restrained related foliage response and recovery; no former branch-anatomy morph, background crack or soft laptop duplicate. Frame-count/opacity measurements alone were not used as visual acceptance.
-- Menu pause held frame/time. Reduced motion selected the exact matching still (0 different bytes); settled frame/time0 and playing=false held. The initial browser-results snapshot caught a transient metadata state before the Room media callback; `reduced-settled.json` records the settled state.
-- Home→AI→Room: source and copied canvas hash `f3beedd` match; phase158394ms/frame28 survives category entry and first return paint. The return draw wrapper samples dataset metadata before drawImage's caller updates it; pixel hash and final settled phase establish continuity.
--150 existing site Node regressions +15 focused wind regressions pass (165total). Scoped ESLint, production build, synchronized release and whitespace checks pass. Broader direct-route/history report is attached separately when complete; it distinguishes known favicon/Games ViewTransition diagnostics.
-- Docs-only comparison harness: exact-copy module/assets verified by hash; all72 frames, pause/resume, keyboard and simulated/system reduced motion pass. Byte comparison to atlas/still0differences. Three viewports without horizontal overflow or failed assets. See `../harness-check.json`.
+## Research and review
 
-This packet uploads exact source/evidence of the scoped local work. The older main GitHub application remains a different snapshot; the provided independent harness reproduces this window animation. This is not a claim of physical-device testing, screen-reader certification or whole-canopy animation. Public hosting remains unchanged.
+Before redrawing,21 distinct primary-source worked examples were inspected:7 decoded GIF comparisons,8 normal-playback sample studies,6 worked still/diagram studies. This is not21 fully watched videos. Research URLs, observations, limitations and project-specific applications are in `../research/`.
+
+The [Chat Check](../chat-check.md) request was sent and its completed response read. It approved preserving v7's gust, player, roots, loop and lifecycle. Its supported remaining issue was a repeated individually exposed leaf-token rhythm over the painted canopy. The reviewer could inspect source/stills/data but could not play the WebM. Local motion review remains the evidence for timing.
+
+V8 applies that scoped art correction: overlapping uneven masses, partial occlusion, varied exposed blade area, six related contour families and joined existing olive/ochre tones. Fine supports stay behind foliage. No additional leaves, particles, camera/object/UI or other-page design changes. Existing18roots/144leaves/8parent groups retain identity. All wind/lag/flutter/yaw/cup/parent values and the exact mathematical pose source are unchanged; both motion-source SHA-256 values are `e9e3df0ddae8379c11f1c7dc1b60429ad80aaea0cb7a566a0b50eb90f6ea5355`. Native coverage is5334–5548pixels,67.82–68.94% of matching v7 poses, due to more overlap and quieter internal boundaries, without broadening masks or obscuring the cottage. A few selected edge leaves remain individually legible intentionally; they no longer form the dominant repeated rhythm at Room scale.
+
+Original project native vector geometry is rendered into72 chronological opaque cels at12fps over6seconds. The canonical deeper canopy and substantial supports remain still. No reference sprite/image/video/shader code, generated raster cels, bitmap warps, reordered frames, crossfades or blur is used. V6/v7 artwork and the original Chat Check evidence remain preserved.
+
+## Export and actual-browser pixels
+
+The exact shipped lossless atlas/still decode matches every source native pixel; combined decode55,746,304bytes (<64MiB). All72 hashes unique and all frames opaque. Root drift0; polygons simple. Exact pose72/0 geometry/raster closure. Max adjacent tip travel0.386native px;71→0=.026px/9changed pixels, boundary velocity changes.013/.011 versus max interior.082. See `v8/geometry-validation.json` and `v8/wind-source-unchanged.json`.
+
+Playwright MCP checked the actual integrated Room at1280×720,390×844 and844×390. All72 live cels observed in each; desktop12.09changes/second. Registration error<0.016source px; no outer overflow, broken visible images or grounding failures. Every protected static/support pixel was compared against the approved canonical image in all72 actual live cels: zero changed pixels and full opaque coverage. Laptop/window/cottage/fern/woody supports remain exact. See `v8/browser-results.json` and `v8/pixel-checks.json`.
+
+## Motion and lifecycle
+
+The actual6.430598-second recording was replayed twice at rate1 (12.94s wall,156decoded frames, one wrap), then once at0.25× (25.70s wall,77decoded frames). All actual native cels, repeated/quarter-speed samples, v7→v8 comparison, boundary and representative leaf planes were inspected. Related leaf groups retain identity, bend/turn and recover quietly. No supported exceptional seam jump, branch-anatomy morph, independent pixel chatter, crack, ghosted laptop edge or new motion defect appeared; no timing/flutter parameter was changed. Measurements/stills were not treated as a substitute for the actual recorded playback. See `v8/actual-window-cycle.webm`, `v8/playback-review.json`, `v8/normal-repeated.png`, `v8/quarter-speed.png`.
+
+Menu pause holds time/frame. Reduced motion uses the exact matching still (0different bytes), with settled time/frame0 and playing=false held. Home→AI→Room retains source/copy/first-return pixel hash `cecb5f3b` and first-return phase205958ms/frame23; later resumed frames advance normally. Instrumented drawImage captures metadata before its caller finishes updating it, so the return row's stale appearance labels are not the delivered bitmap. See `v8/handoff.json`.
+
+## Automated and route checks
+
+166 Node regressions pass:150 existing site+16 focused wind tests, including exact preservation of v7 wind/parents/anchors/palette/leaf IDs and response delays during v8 art polish. Scoped ESLint, production build, release consistency and whitespace checks pass. The runtime release remains content-derived and synchronized across every entry document/module.
+
+Final Playwright MCP route audit:9/9 grouped checks pass, including all five direct detail/category/Room families, full normal Games flow, keyboard Research, supported Films Back/Forward and professional Projects return. See `v8/route-regressions.json`. No unexpected failures or broken visible images. Known favicon404/Games ViewTransition diagnostics and the HEAD-baseline Projects count-placeholder text are recorded separately. Earlier v7 six-flow evidence remains historical. Physical devices and screen readers were not tested.
+
+This docs-only packet contains exact current source/assets plus independent harness evidence. The older main GitHub application is not a full snapshot of the current local Room. No public deployment or additional Chat Check message was made.

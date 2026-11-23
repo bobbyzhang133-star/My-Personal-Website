@@ -1,0 +1,24 @@
+{
+  "frames": 72,
+  "allPolygonsSimple": true,
+  "rootsFixed": true,
+  "rootDrift": 0,
+  "anchorsProtected": true,
+  "persistentLeafIds": 144,
+  "exactGeometryClosure": true,
+  "exactRasterClosure": true,
+  "maxAdjacentLeafTipTravel": 0.386,
+  "lastFirstTipTravel": 0.026,
+  "boundary": {
+    "precedingTravel": 0.032,
+    "lastFirstTravel": 0.026,
+    "followingTravel": 0.018,
+    "incomingVelocityChange": 0.013,
+    "outgoingVelocityChange": 0.011,
+    "maxInteriorVelocityChange": 0.082,
+    "comparedUsing": "Unrounded modeled leaf tips, native pixels per chronological exposure."
+  },
+  "parentGroups": 8,
+  "contourVariants": 6,
+  "twigRibbonsBehindEveryLeaf": true
+}

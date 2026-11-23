@@ -1,0 +1,537 @@
+{
+  "unchanged": {
+    "wind": true,
+    "motion": true,
+    "parents": true,
+    "occlusion": true,
+    "underpainting": true,
+    "palette": true,
+    "roots": true,
+    "leaf_motion_parameters": true,
+    "ids": true
+  },
+  "coverage": [
+    {
+      "frame": 0,
+      "v7": 8149,
+      "v8": 5539,
+      "ratio": 0.6797,
+      "deltaPixels": -2610
+    },
+    {
+      "frame": 1,
+      "v7": 8150,
+      "v8": 5541,
+      "ratio": 0.6799,
+      "deltaPixels": -2609
+    },
+    {
+      "frame": 2,
+      "v7": 8150,
+      "v8": 5543,
+      "ratio": 0.6801,
+      "deltaPixels": -2607
+    },
+    {
+      "frame": 3,
+      "v7": 8148,
+      "v8": 5542,
+      "ratio": 0.6802,
+      "deltaPixels": -2606
+    },
+    {
+      "frame": 4,
+      "v7": 8146,
+      "v8": 5539,
+      "ratio": 0.68,
+      "deltaPixels": -2607
+    },
+    {
+      "frame": 5,
+      "v7": 8147,
+      "v8": 5541,
+      "ratio": 0.6801,
+      "deltaPixels": -2606
+    },
+    {
+      "frame": 6,
+      "v7": 8146,
+      "v8": 5540,
+      "ratio": 0.6801,
+      "deltaPixels": -2606
+    },
+    {
+      "frame": 7,
+      "v7": 8147,
+      "v8": 5543,
+      "ratio": 0.6804,
+      "deltaPixels": -2604
+    },
+    {
+      "frame": 8,
+      "v7": 8147,
+      "v8": 5542,
+      "ratio": 0.6803,
+      "deltaPixels": -2605
+    },
+    {
+      "frame": 9,
+      "v7": 8143,
+      "v8": 5544,
+      "ratio": 0.6808,
+      "deltaPixels": -2599
+    },
+    {
+      "frame": 10,
+      "v7": 8144,
+      "v8": 5544,
+      "ratio": 0.6807,
+      "deltaPixels": -2600
+    },
+    {
+      "frame": 11,
+      "v7": 8146,
+      "v8": 5545,
+      "ratio": 0.6807,
+      "deltaPixels": -2601
+    },
+    {
+      "frame": 12,
+      "v7": 8143,
+      "v8": 5545,
+      "ratio": 0.681,
+      "deltaPixels": -2598
+    },
+    {
+      "frame": 13,
+      "v7": 8144,
+      "v8": 5545,
+      "ratio": 0.6809,
+      "deltaPixels": -2599
+    },
+    {
+      "frame": 14,
+      "v7": 8145,
+      "v8": 5548,
+      "ratio": 0.6812,
+      "deltaPixels": -2597
+    },
+    {
+      "frame": 15,
+      "v7": 8152,
+      "v8": 5545,
+      "ratio": 0.6802,
+      "deltaPixels": -2607
+    },
+    {
+      "frame": 16,
+      "v7": 8153,
+      "v8": 5541,
+      "ratio": 0.6796,
+      "deltaPixels": -2612
+    },
+    {
+      "frame": 17,
+      "v7": 8149,
+      "v8": 5540,
+      "ratio": 0.6798,
+      "deltaPixels": -2609
+    },
+    {
+      "frame": 18,
+      "v7": 8143,
+      "v8": 5537,
+      "ratio": 0.68,
+      "deltaPixels": -2606
+    },
+    {
+      "frame": 19,
+      "v7": 8147,
+      "v8": 5530,
+      "ratio": 0.6788,
+      "deltaPixels": -2617
+    },
+    {
+      "frame": 20,
+      "v7": 8130,
+      "v8": 5538,
+      "ratio": 0.6812,
+      "deltaPixels": -2592
+    },
+    {
+      "frame": 21,
+      "v7": 8115,
+      "v8": 5537,
+      "ratio": 0.6823,
+      "deltaPixels": -2578
+    },
+    {
+      "frame": 22,
+      "v7": 8097,
+      "v8": 5540,
+      "ratio": 0.6842,
+      "deltaPixels": -2557
+    },
+    {
+      "frame": 23,
+      "v7": 8097,
+      "v8": 5531,
+      "ratio": 0.6831,
+      "deltaPixels": -2566
+    },
+    {
+      "frame": 24,
+      "v7": 8054,
+      "v8": 5522,
+      "ratio": 0.6856,
+      "deltaPixels": -2532
+    },
+    {
+      "frame": 25,
+      "v7": 8023,
+      "v8": 5506,
+      "ratio": 0.6863,
+      "deltaPixels": -2517
+    },
+    {
+      "frame": 26,
+      "v7": 7975,
+      "v8": 5479,
+      "ratio": 0.687,
+      "deltaPixels": -2496
+    },
+    {
+      "frame": 27,
+      "v7": 7933,
+      "v8": 5444,
+      "ratio": 0.6862,
+      "deltaPixels": -2489
+    },
+    {
+      "frame": 28,
+      "v7": 7905,
+      "v8": 5414,
+      "ratio": 0.6849,
+      "deltaPixels": -2491
+    },
+    {
+      "frame": 29,
+      "v7": 7862,
+      "v8": 5396,
+      "ratio": 0.6863,
+      "deltaPixels": -2466
+    },
+    {
+      "frame": 30,
+      "v7": 7835,
+      "v8": 5375,
+      "ratio": 0.686,
+      "deltaPixels": -2460
+    },
+    {
+      "frame": 31,
+      "v7": 7813,
+      "v8": 5352,
+      "ratio": 0.685,
+      "deltaPixels": -2461
+    },
+    {
+      "frame": 32,
+      "v7": 7801,
+      "v8": 5340,
+      "ratio": 0.6845,
+      "deltaPixels": -2461
+    },
+    {
+      "frame": 33,
+      "v7": 7800,
+      "v8": 5334,
+      "ratio": 0.6838,
+      "deltaPixels": -2466
+    },
+    {
+      "frame": 34,
+      "v7": 7794,
+      "v8": 5343,
+      "ratio": 0.6855,
+      "deltaPixels": -2451
+    },
+    {
+      "frame": 35,
+      "v7": 7786,
+      "v8": 5338,
+      "ratio": 0.6856,
+      "deltaPixels": -2448
+    },
+    {
+      "frame": 36,
+      "v7": 7781,
+      "v8": 5350,
+      "ratio": 0.6876,
+      "deltaPixels": -2431
+    },
+    {
+      "frame": 37,
+      "v7": 7782,
+      "v8": 5353,
+      "ratio": 0.6879,
+      "deltaPixels": -2429
+    },
+    {
+      "frame": 38,
+      "v7": 7772,
+      "v8": 5355,
+      "ratio": 0.689,
+      "deltaPixels": -2417
+    },
+    {
+      "frame": 39,
+      "v7": 7769,
+      "v8": 5356,
+      "ratio": 0.6894,
+      "deltaPixels": -2413
+    },
+    {
+      "frame": 40,
+      "v7": 7780,
+      "v8": 5362,
+      "ratio": 0.6892,
+      "deltaPixels": -2418
+    },
+    {
+      "frame": 41,
+      "v7": 7807,
+      "v8": 5366,
+      "ratio": 0.6873,
+      "deltaPixels": -2441
+    },
+    {
+      "frame": 42,
+      "v7": 7814,
+      "v8": 5371,
+      "ratio": 0.6874,
+      "deltaPixels": -2443
+    },
+    {
+      "frame": 43,
+      "v7": 7859,
+      "v8": 5367,
+      "ratio": 0.6829,
+      "deltaPixels": -2492
+    },
+    {
+      "frame": 44,
+      "v7": 7865,
+      "v8": 5387,
+      "ratio": 0.6849,
+      "deltaPixels": -2478
+    },
+    {
+      "frame": 45,
+      "v7": 7922,
+      "v8": 5405,
+      "ratio": 0.6823,
+      "deltaPixels": -2517
+    },
+    {
+      "frame": 46,
+      "v7": 7960,
+      "v8": 5424,
+      "ratio": 0.6814,
+      "deltaPixels": -2536
+    },
+    {
+      "frame": 47,
+      "v7": 7991,
+      "v8": 5435,
+      "ratio": 0.6801,
+      "deltaPixels": -2556
+    },
+    {
+      "frame": 48,
+      "v7": 8013,
+      "v8": 5459,
+      "ratio": 0.6813,
+      "deltaPixels": -2554
+    },
+    {
+      "frame": 49,
+      "v7": 8038,
+      "v8": 5481,
+      "ratio": 0.6819,
+      "deltaPixels": -2557
+    },
+    {
+      "frame": 50,
+      "v7": 8076,
+      "v8": 5495,
+      "ratio": 0.6804,
+      "deltaPixels": -2581
+    },
+    {
+      "frame": 51,
+      "v7": 8093,
+      "v8": 5513,
+      "ratio": 0.6812,
+      "deltaPixels": -2580
+    },
+    {
+      "frame": 52,
+      "v7": 8110,
+      "v8": 5519,
+      "ratio": 0.6805,
+      "deltaPixels": -2591
+    },
+    {
+      "frame": 53,
+      "v7": 8110,
+      "v8": 5530,
+      "ratio": 0.6819,
+      "deltaPixels": -2580
+    },
+    {
+      "frame": 54,
+      "v7": 8109,
+      "v8": 5533,
+      "ratio": 0.6823,
+      "deltaPixels": -2576
+    },
+    {
+      "frame": 55,
+      "v7": 8116,
+      "v8": 5537,
+      "ratio": 0.6822,
+      "deltaPixels": -2579
+    },
+    {
+      "frame": 56,
+      "v7": 8117,
+      "v8": 5535,
+      "ratio": 0.6819,
+      "deltaPixels": -2582
+    },
+    {
+      "frame": 57,
+      "v7": 8132,
+      "v8": 5534,
+      "ratio": 0.6805,
+      "deltaPixels": -2598
+    },
+    {
+      "frame": 58,
+      "v7": 8137,
+      "v8": 5531,
+      "ratio": 0.6797,
+      "deltaPixels": -2606
+    },
+    {
+      "frame": 59,
+      "v7": 8135,
+      "v8": 5545,
+      "ratio": 0.6816,
+      "deltaPixels": -2590
+    },
+    {
+      "frame": 60,
+      "v7": 8145,
+      "v8": 5537,
+      "ratio": 0.6798,
+      "deltaPixels": -2608
+    },
+    {
+      "frame": 61,
+      "v7": 8141,
+      "v8": 5528,
+      "ratio": 0.679,
+      "deltaPixels": -2613
+    },
+    {
+      "frame": 62,
+      "v7": 8156,
+      "v8": 5532,
+      "ratio": 0.6783,
+      "deltaPixels": -2624
+    },
+    {
+      "frame": 63,
+      "v7": 8151,
+      "v8": 5528,
+      "ratio": 0.6782,
+      "deltaPixels": -2623
+    },
+    {
+      "frame": 64,
+      "v7": 8150,
+      "v8": 5531,
+      "ratio": 0.6787,
+      "deltaPixels": -2619
+    },
+    {
+      "frame": 65,
+      "v7": 8152,
+      "v8": 5530,
+      "ratio": 0.6784,
+      "deltaPixels": -2622
+    },
+    {
+      "frame": 66,
+      "v7": 8151,
+      "v8": 5532,
+      "ratio": 0.6787,
+      "deltaPixels": -2619
+    },
+    {
+      "frame": 67,
+      "v7": 8157,
+      "v8": 5532,
+      "ratio": 0.6782,
+      "deltaPixels": -2625
+    },
+    {
+      "frame": 68,
+      "v7": 8155,
+      "v8": 5537,
+      "ratio": 0.679,
+      "deltaPixels": -2618
+    },
+    {
+      "frame": 69,
+      "v7": 8150,
+      "v8": 5536,
+      "ratio": 0.6793,
+      "deltaPixels": -2614
+    },
+    {
+      "frame": 70,
+      "v7": 8146,
+      "v8": 5538,
+      "ratio": 0.6798,
+      "deltaPixels": -2608
+    },
+    {
+      "frame": 71,
+      "v7": 8149,
+      "v8": 5537,
+      "ratio": 0.6795,
+      "deltaPixels": -2612
+    }
+  ],
+  "contourFamilies": 6,
+  "meaning": "Native painted union area, including authored supports. Overlap and shared tones alter visible mass without adding leaves.",
+  "all72Coverage": {
+    "v7Range": [
+      7769,
+      8157
+    ],
+    "v8Range": [
+      5334,
+      5548
+    ],
+    "ratioRange": [
+      0.6782,
+      0.6894
+    ],
+    "noCoverageIncrease": true,
+    "cottageAndFixedPixelsChanged": 0
+  }
+}
