@@ -1,0 +1,112 @@
+Current local release abe3819a1cdd. Selected excerpts, with source file and line numbers.
+
+public/portfolio/assets/js/game-shell.js, lines 1–14
+export function renderGameShell() {
+  return `<a class="skip-link" href="#main">Skip to active scene</a>
+    <div class="game-shell" data-game-shell data-shell-state="BOOTING" aria-busy="true">
+      <header class="game-hud" data-game-hud aria-label="Game controls">
+        <div class="game-hud-group">
+          <button class="menu-button game-control" type="button" aria-expanded="false" aria-controls="player-menu"><span aria-hidden="true">ESC</span> Menu</button>
+          <button class="room-return game-control" type="button" data-room-return hidden><span aria-hidden="true">↙</span> Room</button>
+        </div>
+      </header>
+      <p class="visually-hidden" data-scene-announcer aria-live="polite"></p>
+      <div class="room-backdrop" data-room-backdrop aria-hidden="true" inert></div>
+      <div class="scene-host" data-scene-host></div>
+      <div class="transition-layer" data-transition-layer aria-hidden="true"></div>
+    </div>`;
+
+public/portfolio/assets/js/scene-manager.js, lines 35–74
+    const busy = ![SHELL_STATES.ROOM_IDLE, SHELL_STATES.SCENE_ACTIVE].includes(state);
+    this.shell.setAttribute('aria-busy', String(busy));
+    this.host.inert = busy;
+    this.shell.querySelector('.game-hud').inert = busy;
+  }
+
+  mount(route) {
+    this.lifecycle?.cleanup?.();
+    const scene = this.registry[route];
+    this.host.innerHTML = scene.render();
+    const root = this.host.querySelector('[data-scene]');
+    this.lifecycle = scene.mount(root) || null;
+    this.activeRoute = route;
+    document.body.dataset.page = route;
+    document.title = `${scene.title} — Bobby Zhang`;
+    this.shell.dataset.scene = route;
+    this.shell.querySelector('[data-room-return]').hidden = route === 'home';
+    this.shell.querySelector('[data-scene-announcer]').textContent = `${scene.title} scene active`;
+    this.audio?.setAmbienceActive?.(route === 'home');
+    return root;
+  }
+
+  start(route = routeFromPath()) {
+    const initial = this.registry[route] ? route : 'home';
+    this.mount(initial);
+    if (initial === 'home') this.transition.clearBackdrop();
+    else {
+      this.transition.prepareBackdrop(initial);
+      this.transition.watchSceneAlignment(initial);
+    }
+    this.enteredFromRoom = false;
+    history.replaceState({ scene: initial, enteredFromRoom: false }, '', this.registry[initial].path);
+    this.setState(initial === 'home' ? SHELL_STATES.ROOM_IDLE : SHELL_STATES.SCENE_ACTIVE);
+    this.host.inert = false;
+    requestAnimationFrame(() => this.host.querySelector('[data-scene]')?.focus({ preventScroll: true }));
+    document.addEventListener('click', this.handleClick);
+    addEventListener('popstate', this.handlePopState);
+    this.shell.querySelector('[data-room-return]').addEventListener('click', () => this.returnToRoom());
+  }
+
+
+public/portfolio/assets/js/scene-manager.js, lines 92–96
+  returnToRoom() {
+    if (this.activeRoute === 'home' || this.locked || this.historyReturnPending) return;
+    // Room is a destination, not a synonym for browser Back.
+    // History may contain detail, professional, or previously cached pages.
+    this.navigate('home');
+
+public/portfolio/assets/css/game-shell.css, lines 25–36
+/* Minimal game controls stay above the world without taking layout space. */
+.game-hud { position: fixed; inset: max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) auto max(12px,env(safe-area-inset-left)); z-index: 35; display: flex; justify-content: space-between; align-items: center; pointer-events: none; }
+.game-hud-group { display: flex; gap: 8px; }
+.game-control { min-width: 44px; min-height: 44px !important; padding: 9px 12px; border: 2px solid rgba(183,255,242,.72); border-radius: 3px; background: rgba(21,30,49,.88); color: #e5fff9; box-shadow: 3px 3px 0 rgba(7,13,27,.48),0 0 16px rgba(101,242,255,.14); backdrop-filter: blur(8px); cursor: pointer; pointer-events: auto; font: 600 11px/1 'JetBrains Mono',monospace; letter-spacing: .06em; text-transform: uppercase; transition: transform var(--motion-fast),background var(--motion-fast),box-shadow var(--motion-fast); }
+.game-control span { color: #ffc77c; }
+.game-control:hover { transform: translateY(-2px); background: rgba(36,44,92,.96); box-shadow: 3px 5px 0 rgba(7,13,27,.48),0 0 18px rgba(101,242,255,.3); }
+.game-control:focus-visible { outline-color: #fff; }
+.game-control.sound-button { min-width: 116px; }
+.game-control.sound-button[aria-pressed="true"] { border-color: #7fe9c6; background: rgba(37,91,78,.9); color: #dffff6; }
+.game-hud .menu-button::after { content: none; }
+.game-shell[aria-busy="true"] .game-hud { opacity: .72; }
+.game-shell[aria-busy="true"] .game-control { pointer-events: none; }
+
+public/portfolio/assets/css/game-shell.css, lines 354–359
+
+@media (max-width: 700px) {
+  .game-hud { inset: max(8px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) auto max(8px,env(safe-area-inset-left)); }
+  .game-control { padding: 8px 9px; font-size: 9px; }
+  .game-control.sound-button { min-width: 46px; font-size: 0; }
+  .game-control.sound-button span { font-size: 14px; }
+
+public/portfolio/assets/css/game-shell.css, lines 553–564
+.game-shell[data-scene="games"] .game-hud .game-control {
+  background: #142126ec !important;
+  border-color: #d4e1d382 !important;
+  color: #fff0d9 !important;
+  border-radius: 0;
+  box-shadow: none;
+}
+.game-shell[data-scene="games"] .game-hud .game-control:is(:hover,:focus-visible) {
+  border-color: #efd194 !important;
+  background: #283b3e !important;
+}
+.game-shell[data-scene="games"] .game-hud .game-control span { color: #efd194; }
+
+public/portfolio/assets/css/game-shell.css, lines 985–988
+.player-menu[data-menu-style="studio"] .menu-panel:focus-visible { outline: 2px dashed var(--studio-ui-focus); outline-offset: 4px; }
+body.game-mode[data-page="home"] .game-control { border-color: #aa7c52; border-top-color: #d6b27b; border-radius: 0; background: #20393e; color: #f6edcf; font: 500 15px/1.1 var(--studio-ui-pixel); box-shadow: 2px 2px 0 #282426; backdrop-filter: none; }
+body.game-mode[data-page="home"] .game-control:hover { transform: none; background: #2c494a; box-shadow: 2px 2px 0 #282426; }
+body.game-mode[data-page="home"] .game-hud .menu-button { border-color: #bc9460 !important; background: #e9d3a2 !important; color: #203b3b !important; }
+
+public/portfolio/assets/css/game-shell.css, lines 1289–1290
+.film-playback-screen .film-frame-tools :is(button,a):focus-visible { outline:2px dashed #ffe1aa; outline-offset:2px; }
+.game-shell:has(.film-gate-session[data-playback]) .game-hud { display:none; }

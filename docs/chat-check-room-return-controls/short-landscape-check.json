@@ -1,0 +1,107 @@
+{
+  "viewport": "844x390",
+  "initialEntry": "Room",
+  "reducedMotion": "reduce",
+  "sceneResults": [
+    {
+      "scene": "games",
+      "x": 106.09375,
+      "y": 12,
+      "width": 71.609375,
+      "height": 44,
+      "background": "rgba(20, 33, 38, 0.925)",
+      "border": "rgba(212, 225, 211, 0.51)",
+      "foreground": "rgb(255, 240, 217)",
+      "focusable": true,
+      "keyboardFocus": true,
+      "focusOutline": [
+        "solid",
+        "3px",
+        "rgb(255, 255, 255)"
+      ],
+      "returned": true,
+      "focusRestored": true
+    },
+    {
+      "scene": "films",
+      "x": 106.09375,
+      "y": 12,
+      "width": 71.609375,
+      "height": 44,
+      "background": "rgba(21, 30, 49, 0.88)",
+      "border": "rgba(183, 255, 242, 0.72)",
+      "foreground": "rgb(229, 255, 249)",
+      "focusable": true,
+      "keyboardFocus": true,
+      "focusOutline": [
+        "solid",
+        "3px",
+        "rgb(255, 255, 255)"
+      ],
+      "returned": true,
+      "focusRestored": true
+    },
+    {
+      "scene": "research",
+      "x": 106.09375,
+      "y": 12,
+      "width": 71.609375,
+      "height": 44,
+      "background": "rgba(21, 30, 49, 0.88)",
+      "border": "rgba(183, 255, 242, 0.72)",
+      "foreground": "rgb(229, 255, 249)",
+      "focusable": true,
+      "keyboardFocus": true,
+      "focusOutline": [
+        "solid",
+        "3px",
+        "rgb(255, 255, 255)"
+      ],
+      "returned": true,
+      "focusRestored": true
+    },
+    {
+      "scene": "music",
+      "x": 114.015625,
+      "y": 12,
+      "width": 71.609375,
+      "height": 44,
+      "background": "rgba(21, 30, 49, 0.88)",
+      "border": "rgba(183, 255, 242, 0.72)",
+      "foreground": "rgb(229, 255, 249)",
+      "focusable": true,
+      "keyboardFocus": true,
+      "focusOutline": [
+        "solid",
+        "3px",
+        "rgb(255, 255, 255)"
+      ],
+      "returned": true,
+      "focusRestored": true
+    },
+    {
+      "scene": "ai",
+      "x": 106.09375,
+      "y": 12,
+      "width": 71.609375,
+      "height": 44,
+      "background": "rgba(21, 30, 49, 0.88)",
+      "border": "rgba(183, 255, 242, 0.72)",
+      "foreground": "rgb(229, 255, 249)",
+      "focusable": true,
+      "keyboardFocus": true,
+      "focusOutline": [
+        "solid",
+        "3px",
+        "rgb(255, 255, 255)"
+      ],
+      "returned": true,
+      "focusRestored": true
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "homeHTTP": 200,
+  "browserBack": "/ai/",
+  "browserForward": "/"
+}
